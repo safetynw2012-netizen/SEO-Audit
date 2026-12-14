@@ -52,7 +52,7 @@
    - Respiratory (4.5%) and Head Protection (5.4%) under-convert relative to their traffic.
 7. **Waste.** *(observed)*
    - 1,049 sitemap URLs had no measurable activity: 686 reviews, 296 products, 27 collections, 18 comparisons and 9 buying guides.
-   - 1,928 product pages and review posts share a handle, i.e. near-duplicate pairs.
+   - 1,928 product pages have a review post with the same handle, giving two URLs per product for the same query. A live sample (see `../wcsafety-google-forensics-2026-12/`) found only 0–4% text overlap, so these are intent overlaps, not copied text.
    - Comparison-query cannibalization: the 3M 60921/60923/60926 cluster has 4 URLs competing.
 
 ## Deliverables
