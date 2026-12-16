@@ -308,6 +308,33 @@ How to read this:
   registered as event-scoped custom dimensions in GA4 Admin, and
   `affiliate_click` counts as a conversion only if it is marked as a
   key event there. Both are owner checks in the GA4 property.
+- `[REPORTED, then CONFIRMED]` **Reject-then-accept bug.** A visitor
+  who clicks "Reject", then reopens "Cookie settings" and clicks
+  "Accept" on the same page is not tracked for the rest of that page
+  view. Rejecting sets `window['ga-disable-G-VH40CKQGX2'] = true` and
+  accepting never clears it, so `gtag.js` loads and sends nothing: the
+  page view and any affiliate click on that page are lost. Tracking
+  recovers on the next page load. The earlier test above missed this
+  because it ran reject and accept in separate browser sessions.
+
+  Fix, one line in the consent handler (tested against the live page
+  with the script patched in the browser; the flag clears and GA4
+  starts):
+
+  ```js
+  // before
+  if (c === 'yes') { start(); return; }
+  // after
+  if (c === 'yes') { window['ga-disable-' + GA4_ID] = false; start(); return; }
+  ```
+
+  Impact is small: it affects only visitors who change their answer
+  without leaving the page.
+- `[REPORTED]` The owner's follow-up check found `affiliate_click` is
+  already a key event and `product` is reporting, but `placement` is
+  not available in GA4. Register `placement` as an event-scoped custom
+  dimension in GA4 Admin; no site change is needed, the event already
+  sends it.
 
 ---
 

@@ -55,6 +55,18 @@ three pages above no longer contains `best-ffp3-mask`.
 **Check:** the `tags` line printed by `extract.py` shows a single tag,
 and it is the one Amazon UK reports clicks against.
 
+### 2a. Consent handler: clear the GA disable flag on accept (audit 4)
+
+- In the consent click handler, change
+  `if (c === 'yes') { start(); return; }` to
+  `if (c === 'yes') { window['ga-disable-' + GA4_ID] = false; start(); return; }`.
+- In GA4 Admin, register `placement` as an event-scoped custom
+  dimension (owner action; the site already sends it).
+
+**Check:** on any page, click Reject, then "Cookie settings", then
+Accept. In the browser console `window['ga-disable-G-VH40CKQGX2']` is
+`false` and a request to `google-analytics.com/g/collect` appears.
+
 ### 3. Direct product links (audit 3.3)
 
 - Add an optional `asin` field to the product data. Render
