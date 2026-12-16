@@ -291,6 +291,23 @@ How to read this:
   That is correct for UK privacy rules, and it means GA4 sessions and
   affiliate-click events are a floor, not a count. Use Search Console
   clicks and Amazon's own click report as the traffic record.
+- `[NEW]` The on-page tracking code works as written. Tested in
+  headless Chromium (iPhone 13 profile) against the live site, with
+  Google's hosts stubbed because they are not reachable from here:
+
+  | Step | Result |
+  | --- | --- |
+  | First visit, no choice made | Banner shown; no Google request, no cookie, no `dataLayer` |
+  | Buy button clicked before a choice | Nothing recorded |
+  | "Accept", then a buy button | `gtag.js` requested for `G-VH40CKQGX2`; `affiliate_click` pushed with `page_path`, `product` and `placement` |
+  | Next page | Banner stays hidden; GA4 starts without asking again |
+  | "Reject" | No Google request, no `dataLayer` |
+
+  What this does not show is whether GA4 stores and reports the event.
+  `product` and `placement` appear in GA4 reports only if they are
+  registered as event-scoped custom dimensions in GA4 Admin, and
+  `affiliate_click` counts as a conversion only if it is marked as a
+  key event there. Both are owner checks in the GA4 property.
 
 ---
 
