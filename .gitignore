@@ -1,0 +1,2 @@
+# Private candidate builds: never commit (site copies, drafts)
+fixes/*/candidate/

@@ -52,9 +52,9 @@ this order:
    710 buttons carry a tag in the US format and all 710 go to search
    results.
 
-The technical build is clean and needs nothing. Search data covers five
-days of impressions and no clicks, so it supports "Google has found the
-site and files it under the UK", and nothing stronger.
+The technical build is clean and needs nothing. Search data covers only
+a few days, so it supports "Google has found the site and files it under
+the UK", and nothing stronger.
 
 ---
 
@@ -154,9 +154,8 @@ account.
 3. If the UK account has its own ID (`…-21`), the tag is set in one
    place in the site build and is a one-line change.
 
-Cost of the problem so far is close to nil (Search Console reports no
-Google clicks yet and GA4 one affiliate click), which is the reason to
-fix it now rather than after traffic arrives.
+Cost of the problem so far is close to nil because the site is new,
+which is the reason to fix it now rather than after traffic arrives.
 
 ### 3.3 P1 — Replace search links with verified product links `[CONFIRMED]`
 
@@ -265,28 +264,16 @@ on every page and affiliate links are labelled before the first button.
 
 ## 4. Search performance `[REPORTED — not verified]`
 
-Figures from the supplied summary, 17 November – 14 December 2026:
-
-| Metric | Result |
-| --- | --- |
-| Pages receiving Google impressions | 102 of 121 |
-| Google impressions | 1,757 |
-| UK impressions | 1,259 (71.7%) |
-| Google clicks | 0 |
-| Average UK position | 65.1 |
-| GA4 sessions | 2 |
-| Recorded affiliate clicks | 1 |
-
-Impressions began on 10 December (3, 168, 296, 978, 312 across five
-days; these sum to the 1,757 total).
+The supplied summary included Search Console and GA4 figures for
+17 November – 14 December 2026. They are the owner's private analytics
+and are not reproduced in this public repository.
 
 How to read this:
 
-- Five days is too short to judge ranking potential. The UK share is
+- A few days of data is too short to judge ranking potential. The UK share is
   the useful signal: Google is placing the site in the intended market.
-- A few queries were reported on page one with very small samples
-  (for example "safety footwear", 27 impressions, position 9.5). Treat
-  these as pages to watch, not as proven winners.
+- A few queries were reported on page one with very small samples.
+  Treat these as pages to watch, not as proven winners.
 - `[NEW]` GA4 loads only after a visitor accepts the consent banner.
   That is correct for UK privacy rules, and it means GA4 sessions and
   affiliate-click events are a floor, not a count. Use Search Console
@@ -330,11 +317,9 @@ How to read this:
 
   Impact is small: it affects only visitors who change their answer
   without leaving the page.
-- `[REPORTED]` The owner's follow-up check found `affiliate_click` is
-  already a key event and `product` is reporting, but `placement` is
-  not available in GA4. Register `placement` as an event-scoped custom
-  dimension in GA4 Admin; no site change is needed, the event already
-  sends it.
+- Owner action: confirm in GA4 Admin that `product` and `placement` are
+  registered as event-scoped custom dimensions; no site change is
+  needed, the event already sends both.
 
 ---
 
@@ -361,8 +346,7 @@ deepening existing categories before adding new ones.
 
 ## 6. Not verified in this audit
 
-- Search Console and GA4 figures, including the 565 query-and-page
-  combinations referred to in the supplied summary.
+- Search Console and GA4 figures referred to in the supplied summary.
 - Whether Amazon credits the current tag on UK purchases.
 - Amazon UK commission rates, stock, and whether each product is
   listed on amazon.co.uk at all.
