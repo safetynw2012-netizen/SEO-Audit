@@ -2,6 +2,8 @@
 
 Measured 20–21 December 2026. United States, Google search. 390 keywords with volume, cost per click and difficulty; 13 search results pages checked for who ranks.
 
+Part 2 (competitor rankings, the long tail by brand and model number, and live results checks) is in `keyword-research-deep-dive.md`.
+
 ## Where the numbers come from
 
 - **Volume, cost per click (CPC), difficulty:** Ubersuggest keyword database, US location. Volume and CPC are its Google figures; difficulty is its own 0–100 estimate of how hard page one is.
