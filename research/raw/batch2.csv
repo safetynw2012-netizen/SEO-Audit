@@ -1,0 +1,56 @@
+keyword,group,volume,cpc,sd,intent
+k cups bulk,break room coffee,260,3.01,22,Transactional
+office coffee,break room coffee,720,10.56,16,Informational
+coffee creamer bulk,break room coffee,320,2.54,20,Transactional
+office coffee machines,break room coffee,3600,6.70,32,Transactional
+best office coffee system,break room coffee,1300,4.57,22,Commercial
+office coffee services,break room services,1300,28.28,27,Navigational
+office coffee service,break room services,880,28.44,24,Commercial
+office coffee station,break room coffee,720,1.56,30,Transactional
+commercial office coffee machines,break room coffee,590,10.77,16,Transactional
+office coffee bar,break room coffee,590,2.44,31,Navigational
+commercial office coffee maker,break room coffee,480,12.98,18,Transactional
+paper plates bulk,break room disposables,1000,1.50,37,Transactional
+paper cups bulk,break room disposables,260,5.31,24,Transactional
+plastic utensils bulk,break room disposables,140,2.22,36,Transactional
+paper plates bulk cheap,break room disposables,260,1.26,43,Transactional
+water cooler dispenser,break room water,12100,1.90,33,Transactional
+office water delivery,break room services,390,21.24,41,Transactional
+water cooler dispenser 5 gallon,break room water,27100,2.26,44,
+water cooler dispenser bottleless,break room water,8100,3.54,28,Transactional
+countertop water cooler dispenser,break room water,6600,2.08,19,Transactional
+home water cooler dispenser,break room water,1900,2.14,36,
+avalon bottom loading water cooler dispenser,break room water,1600,0.40,26,Transactional
+breakroom or break room,break room,1600,0.00,26,Informational
+hand soap refill,restroom soap,6600,1.73,18,Transactional
+foam soap dispenser,restroom soap,22200,0.87,33,Transactional
+urinal screens,restroom consumables,3600,6.68,17,Transactional
+foaming hand soap refill,restroom soap,5400,1.42,23,Transactional
+foam hand soap refill,restroom soap,4400,1.71,31,Transactional
+foam soap dispenser refill,restroom soap,2900,1.42,36,Transactional
+dial hand soap refill,restroom soap,1300,1.54,25,Transactional
+auto foam soap dispenser,restroom soap,1000,1.95,33,Transactional
+urinal screens deodorizer,restroom consumables,880,3.47,44,
+toilet seat covers,restroom consumables,22200,0.73,20,Transactional
+air freshener dispenser,restroom consumables,880,2.57,25,Transactional
+hand dryer,restroom equipment,5400,13.21,35,Transactional
+disposable toilet seat covers,restroom consumables,8100,0.60,27,Transactional
+dyson hand dryer,restroom equipment,3600,15.56,32,Transactional
+xlerator hand dryer,restroom equipment,2900,34.81,12,Transactional
+hand dryer dyson airblade,restroom equipment,2400,10.57,36,
+hand dryer bathroom,restroom equipment,2400,11.03,36,Transactional
+dyson airblade hand dryer,restroom equipment,1900,17.75,23,Transactional
+auto air freshener dispenser,restroom consumables,1600,1.88,33,Transactional
+paper toilet seat covers,restroom consumables,1600,0.72,29,Transactional
+toilet seat covers and dispenser,restroom dispensers,1300,10.54,16,Transactional
+hand dryer wall guard,restroom equipment,1300,5.43,14,Transactional
+tork paper towels,restroom paper,1300,11.54,26,Transactional
+enmotion paper towels,restroom paper,590,4.92,24,Transactional
+paper towel dispenser refill,restroom paper,140,4.42,18,Transactional
+tork paper towel dispenser refill,restroom paper,210,8.62,28,Transactional
+georgia pacific paper towel dispenser refill,restroom paper,140,4.23,16,Transactional
+san jamar paper towel dispenser refill,restroom paper,140,5.52,29,Transactional
+enmotion paper towels dispenser,restroom dispensers,110,8.36,23,Transactional
+kimberly clark paper towel dispenser refill,restroom paper,90,7.37,23,Transactional
+enmotion paper towels 89460,restroom paper,90,4.05,16,Transactional
+cintas paper towel dispenser refill,restroom paper,70,9.10,20,Transactional
