@@ -1,0 +1,260 @@
+{
+  "brand": "Kimberly-Clark Professional (Scott, Scott Pro, Scott Essential, Kleenex, MOD, ICON dispensers)",
+  "manufacturer_domains": [
+    "kcprofessional.com",
+    "marketplace.kcprofessional.com",
+    "contenthubext.kimberly-clark.com"
+  ],
+  "documentation": {
+    "a_refill_compatibility": {
+      "status": "yes",
+      "url": "https://www.kcprofessional.com/en-ca/products/dispensers/paper-towel-dispensers/hard-roll/kimberly-clark-professional-icon-automatic-hard-roll-towel-dispenser/53691",
+      "example": "ICON automatic hard roll towel dispenser page (53691; same wording seen on 58750) says: 'The paper towels that fit this ICON dispenser are Scott and Kleenex Hard Roll Towel SKUS: 43959; 53925; 25702; 25637; 54471'. Depth varies by model: most other dispenser pages name only a core system in the title (e.g. 34346 'for Blue Core Scott Pro Roll Towels', 46253 'for Purple Core', 47091 'for Orange Core', 09990 'for Universal 1.5\" Core') and the matching SKU is found on the refill page instead (e.g. 25702 'for Blue Core Dispensers'; Kleenex 50606 page lists 09996 as a compatible product per search snippet)."
+    },
+    "b_replacement_keys": {
+      "status": "partial",
+      "url": "https://www.kcprofessional.com/en-us/support/product-support",
+      "example": "US Product Support FAQ says replacement keys and parts are ordered through the 'Dispenser Support' site / Contact Us form option 'Replacement Key/Part'; no per-model key part number seen on US model pages. Key part numbers do appear in a parts table on the MOD/Scott Pro stainless recessed housing page (https://www.kcprofessional.com/en-us/products/paper-towels-dispensers/dispensers/31498): 774074 (stainless key) and 774134 (right-angle extra-long key). The Australian site lists a letter 'Dispenser Key Code' per dispenser (https://www.kcprofessional.com/en-au/products/dispenser-keys, e.g. product 70240 = key code A, 4950 = key code C). The widely sold third-party key numbers 770301 and 770767 were NOT found on any manufacturer domain."
+    },
+    "c_battery": {
+      "status": "yes",
+      "url": "https://www.contenthubext.kimberly-clark.com/ePIM/ImageStore/public/201921022.pdf",
+      "example": "Electronic towel dispenser manuals (Scott Pro Electronic Roll Towel Dispenser Owner's Manual 201921022.pdf; Scott Essential / Kimberly-Clark Professional electronic manual https://www.kcprofessional.com/en-ca/-/media/global/content-hub/documents/204496139_pdf.pdf) specify four D-size alkaline cells ('LR20' designation, other types not acceptable), 'change all 4 batteries at the same time, do not mix types or brand', rechargeables not recommended. Which exact sentence comes from which PDF was not verified (PDF fetch blocked in this session; text is from search snippets)."
+    },
+    "d_indicator_lights": {
+      "status": "yes",
+      "url": "https://www.kcprofessional.com/en-ca/-/media/global/content-hub/documents/204496139_pdf.pdf",
+      "example": "Scott Essential / Kimberly-Clark Professional electronic hard roll manual: ready light flashes once after batteries are installed and cover is closed (powered on/initialised); LED flashes once every 1.5 seconds continuously when batteries need replacement. Another KC module manual (contenthubext PDFs 202675309 / 202039371 / 202485988 group): red low-battery light flashes when power is low and glows red constantly at end of battery life."
+    },
+    "e_troubleshooting": {
+      "status": "yes",
+      "url": "https://www.kcprofessional.com/en-us/support/product-support",
+      "example": "Manual troubleshooting: if LED is flashing replace batteries; if not, confirm batteries present and oriented correctly, remove and reinstall, check paper is loaded correctly. Support hub says 'most issues are caused by incorrect refills, improper loading or buildup inside the dispenser' and offers a self-service diagnostic tool. A troubleshooting table PDF exists for model 35370 (https://www.kcprofessional.com/-/media/images/feature/products/resources/na/201802121.pdf)."
+    },
+    "f_opening_loading": {
+      "status": "yes",
+      "url": "https://www.kcprofessional.com/en-us/support/product-support/09990",
+      "example": "Per-model support page 'Sanitouch Manual Hard Roll Towel Dispenser Maintenance' (09990) offers installation instructions and a refill guide; the 09990 product page documents section includes separate installation and loading instruction files. Spec sheet says choice of key-activated spring lock or push-button operation. Loading PDFs are public, e.g. https://www.contenthubext.kimberly-clark.com/ePIM/ImageStore/public/202495361.pdf."
+    },
+    "g_installation_mounting": {
+      "status": "yes",
+      "url": "https://www.contenthubext.kimberly-clark.com/ePIM/ImageStore/public/201921210.pdf",
+      "example": "Kimberly-Clark Professional Manual Hard Roll spec sheet (09990/09991/09996): suggested mounting height 48\" from the floor or 12\" above a counter to the bottom of the dispenser; ADA note; mounting template referenced on the support page. Same sheet also at https://www.kcprofessional.com/en-us/-/media/global/content-hub/documents/204495555_pdf.pdf."
+    },
+    "h_manual_pdfs": {
+      "status": "yes",
+      "url": "https://www.kcprofessional.com/en-us/-/media/global/content-hub/documents/204495572_pdf.pdf",
+      "example": "'Automatic Roll Towel Dispenser User Guide' PDF. PDFs live under kcprofessional.com/-/media/... and contenthubext.kimberly-clark.com/ePIM/ImageStore/public/<id>.pdf, appear in search results with no login. File names are numeric IDs, not model numbers, so they are found via the model's product/support page or by searching text."
+    },
+    "i_parts_lists": {
+      "status": "partial",
+      "url": "https://www.kcprofessional.com/en-us/products/paper-towels-dispensers/dispensers/31498",
+      "example": "MOD stainless recessed narrow housing (31498) page carries a parts table with 774xxx part numbers (774074 stainless key, 774134 right-angle extra-long key; some rows flagged obsolete/close-out). For most models the manuals say only 'For available spare parts contact your sales representative' (e.g. https://www.contenthubext.kimberly-clark.com/ePIM/ImageStore/public/202835111.pdf). No exploded parts diagram per model was found."
+    },
+    "j_discontinued_successors": {
+      "status": "yes",
+      "url": "https://www.kcprofessional.com/en-us/products/dispensers/paper-towel-dispensers/hard-roll/scott-pro-automatic-hard-roll-towel-dispenser--obsolete-replaced-with-34349/34369",
+      "example": "Obsolete models stay online with the successor in the URL/title and a 'Recommended Substitute SKU' field: 34369 (grey core automatic) -> 34349; 34364 / 35612 (manual) -> 34346; 47071 (pink core Slimroll) -> 47091; 47261 -> 47259; modules 34379 / 31499 -> 34361; 35609 -> 53691 (ICON)."
+    }
+  },
+  "documentation_notes": "All findings come from search-result snippets: direct fetch of www.kcprofessional.com and www.contenthubext.kimberly-clark.com was blocked by this session's network allowlist (hosts would need to be allowed to verify page text). Manufacturer pages are well indexed: per-SKU product pages, per-model support pages (/en-us/support/product-support/<model>), a support hub with FAQ and self-service diagnostic tool, collection brochures (Scott Pro 204502247, Scott Essential 204502249, ICON 204502248) and public PDFs. Weak spots on the manufacturer side: key part numbers and parts lists are mostly behind a contact form; refill compatibility is usually expressed as a core colour/size system rather than a SKU list on the dispenser page; the same SKU appears under several URL variants (en-us, en-ca, origin., www1., www2., marketplace.) with slightly different titles; several product pages showed 'coming soon' instead of purchase details.",
+  "models": [
+    {
+      "model": "09990",
+      "name": "Kimberly-Clark Professional Sanitouch Manual Hard Roll Paper Towel Dispenser, Black, for Universal 1.5\" Core Roll Towels (white version is 09991)",
+      "type": "manual hard roll paper towel dispenser",
+      "refills": [
+        {"sku": "01040", "name": "Scott Essential Universal Hard Roll Towels, 1.5\" core, 800 ft, 12 rolls/case (core-size match; 1.5\" core stated in Amazon listing title, manufacturer page for 01040 not seen)", "source_url": "https://www.amazon.com/Scott-Essential-Paper-Towels-01040/dp/B00375LQJ4"},
+        {"sku": "01000", "name": "Scott Essential Universal High-Capacity Hard Roll Towels, 1.5\" core, 1,000 ft, 12 rolls/case (core-size match; page does not name 09990 in snippet)", "source_url": "https://www.kcprofessional.com/en-us/products/restroom-and-hygiene/paper-towels/hard-roll/01000/01000"},
+        {"sku": "01005", "name": "Scott Essential Universal High-Capacity Hard Roll Towels, 1.5\" core, 1,000 ft, 6 rolls/case (core-size match)", "source_url": "https://www.kcprofessional.com/en-us/products/restroom-and-hygiene/paper-towels/hard-roll/scott-essential-universal-high-capacity-hard-roll-towels/01005"},
+        {"sku": "02068", "name": "Scott Essential Universal Hard Roll Towels, 1.5\" core, 400 ft, 12 rolls/case (core-size match)", "source_url": "https://www.kcprofessional.com/en-us/products/restroom-and-hygiene/paper-towels/hard-roll/scott%C2%AE-essential-universal-hard-roll-towels/02068"},
+        {"sku": "04142", "name": "Scott Universal 100% Recycled Fiber Hard Roll Towels, brown, 1.5\" core, 800 ft, 12 rolls/case ('compatible with many Kimberly-Clark Professional hard roll paper towel dispensers')", "source_url": "https://www.kcprofessional.com/en-us/products/restroom-and-hygiene/paper-towels/hard-roll/scott-universal-hard-roll-towels/04142"}
+      ],
+      "source_url": "https://www.kcprofessional.com/en-us/products/dispensers/paper-towel-dispensers/hard-roll/kimberly-clark-professional-sanitouch-manual-hard-roll-towel-dispenser/09990"
+    },
+    {
+      "model": "09996",
+      "name": "Kimberly-Clark Professional Sanitouch Manual Hard Roll Paper Towel Dispenser, Black, for Universal 1.75\" Core Roll Towels",
+      "type": "manual hard roll paper towel dispenser",
+      "refills": [
+        {"sku": "50606", "name": "Kleenex Universal Hard Roll Paper Towels, 1.75\" core, 600 ft, 6 rolls/case (page lists 09996 as a compatible product, per search snippet)", "source_url": "https://www.kcprofessional.com/en-ca/en-ca/products/restroom-and-hygiene/paper-towels/hard-roll/kleenex%C2%AE-hard-roll-paper-towels/50606"},
+        {"sku": "02000", "name": "Scott Essential Universal High Capacity Hard Roll Towels, 1.75\" core, 950 ft, 6 rolls/case (core-size match; page does not name 09996 in snippet)", "source_url": "https://www.kcprofessional.com/en-us/products/restroom-and-hygiene/paper-towels/hard-roll/scott%C2%AE-essential-universal-high-capacity-hard-roll-towels/02000"}
+      ],
+      "source_url": "https://www.kcprofessional.com/en-us/products/dispensers/paper-towel-dispensers/hard-roll/kimberly-clark-professional%E2%84%A2-sanitouch-manual-hard-roll-towel-dispenser/09996"
+    },
+    {
+      "model": "34346",
+      "name": "Scott Pro Manual Hard Roll Paper Towel Dispenser, Black, for Blue Core Scott Pro Roll Towels (white version 34347; module only 34359)",
+      "type": "manual hard roll paper towel dispenser (Scott Pro / MOD system)",
+      "refills": [
+        {"sku": "25702", "name": "Scott Pro High-Capacity Hard Roll Towels, for Blue Core Dispensers, 1,150 ft, 6 rolls/case", "source_url": "https://www.kcprofessional.com/en-us/products/restroom-and-hygiene/paper-towels/hard-roll/scott-pro-high-capacity-hard-roll-towels-color-core-system/25702"},
+        {"sku": "43959", "name": "Scott Pro Hard Roll Towels, for Blue Core Dispensers, 900 ft, 6 rolls/case", "source_url": "https://www.kcprofessional.com/en-us/products/restroom-and-hygiene/paper-towels/hard-roll/scott-pro-white-hard-roll-towels-color-core-system/43959"},
+        {"sku": "53925", "name": "Scott Pro High-Capacity Hard Roll Towels, for Blue Core Dispensers, 700 ft, 6 rolls/case", "source_url": "https://www.kcprofessional.com/en-us/products/restroom-and-hygiene/paper-towels/hard-roll/scott-pro-high-capacity-hard-roll-towels-color-core-system/53925"}
+      ],
+      "source_url": "https://www.kcprofessional.com/en-us/products/dispensers/paper-towel-dispensers/hard-roll/scott-pro-hard-roll-towel-dispenser/34346"
+    },
+    {
+      "model": "34349",
+      "name": "Scott Pro Automatic Hard Roll Towel Dispenser, White, for Blue Core Scott Pro Roll Towels (module only 34361)",
+      "type": "automatic (battery) hard roll paper towel dispenser",
+      "refills": [
+        {"sku": "25702", "name": "Scott Pro High-Capacity Hard Roll Towels, Blue Core, 1,150 ft", "source_url": "https://www.kcprofessional.com/en-us/products/restroom-and-hygiene/paper-towels/hard-roll/scott-pro-high-capacity-hard-roll-towels-color-core-system/25702"},
+        {"sku": "43959", "name": "Scott Pro Hard Roll Towels, Blue Core, 900 ft", "source_url": "https://www.kcprofessional.com/en-us/products/restroom-and-hygiene/paper-towels/hard-roll/scott-pro-white-hard-roll-towels-color-core-system/43959"},
+        {"sku": "53925", "name": "Scott Pro High-Capacity Hard Roll Towels, Blue Core, 700 ft", "source_url": "https://www.kcprofessional.com/en-us/products/restroom-and-hygiene/paper-towels/hard-roll/scott-pro-high-capacity-hard-roll-towels-color-core-system/53925"}
+      ],
+      "source_url": "https://www.kcprofessional.com/en-us/products/dispensers/paper-towel-dispensers/hard-roll/scott-pro-hard-roll-towel-dispenser/34349"
+    },
+    {
+      "model": "53691",
+      "name": "Kimberly-Clark Professional ICON Automatic Hard Roll Towel Dispenser (silver faceplate; other faceplate SKUs 58710/58720/58730/58750/58780; module 54254; recessed housing 53697)",
+      "type": "automatic hard roll paper towel dispenser (ICON)",
+      "refills": [
+        {"sku": "43959", "name": "Scott Pro Hard Roll Towels (Blue Core)", "source_url": "https://www.kcprofessional.com/en-ca/products/dispensers/paper-towel-dispensers/hard-roll/kimberly-clark-professional-icon-automatic-hard-roll-towel-dispenser/53691"},
+        {"sku": "53925", "name": "Scott Pro High-Capacity Hard Roll Towels (Blue Core)", "source_url": "https://www.kcprofessional.com/en-ca/products/dispensers/paper-towel-dispensers/hard-roll/kimberly-clark-professional-icon-automatic-hard-roll-towel-dispenser/53691"},
+        {"sku": "25702", "name": "Scott Pro High-Capacity Hard Roll Towels (Blue Core)", "source_url": "https://www.kcprofessional.com/en-ca/products/dispensers/paper-towel-dispensers/hard-roll/kimberly-clark-professional-icon-automatic-hard-roll-towel-dispenser/53691"},
+        {"sku": "25637", "name": "Scott/Kleenex hard roll towel (name not seen in snippet)", "source_url": "https://www.kcprofessional.com/en-ca/products/dispensers/paper-towel-dispensers/hard-roll/kimberly-clark-professional-icon-automatic-hard-roll-towel-dispenser/53691"},
+        {"sku": "54471", "name": "Scott/Kleenex hard roll towel (name not seen in snippet)", "source_url": "https://www.kcprofessional.com/en-ca/products/dispensers/paper-towel-dispensers/hard-roll/kimberly-clark-professional-icon-automatic-hard-roll-towel-dispenser/53691"}
+      ],
+      "source_url": "https://www.kcprofessional.com/en-ca/products/dispensers/paper-towel-dispensers/hard-roll/kimberly-clark-professional-icon-automatic-hard-roll-towel-dispenser/53691"
+    },
+    {
+      "model": "46253",
+      "name": "Scott Essential Manual Hard Roll Paper Towel Dispenser, Black, for Purple Core Scott Roll Towels (white version 46254)",
+      "type": "manual hard roll paper towel dispenser",
+      "refills": [
+        {"sku": "02001", "name": "Scott Essential High-Capacity Hard Roll Towels, for Purple Core Dispensers, 950 ft, 6 rolls/case", "source_url": "https://www.kcprofessional.com/en-us/products/restroom-and-hygiene/paper-towels/hard-roll/scott%C2%AE-essential-proprietary-system-hard-roll-towels/02001"},
+        {"sku": "54038", "name": "Scott Essential 100% Recycled Brown Hard Roll Towels, for Purple Core Dispensers, 700 ft, 6 rolls/case", "source_url": "https://www.kcprofessional.com/en-us/Products/Restroom-and-Hygiene/Paper-Towels/Hard-Roll/Scott-Essential-Proprietary-System-Hard-Roll-Towels/54038"}
+      ],
+      "source_url": "https://www.kcprofessional.com/en-us/products/dispensers/paper-towel-dispensers/hard-roll/scott%C2%AE-essential-hard-roll-towel-dispenser/46253"
+    },
+    {
+      "model": "47091",
+      "name": "Scott Pro Slimroll Manual Roll Paper Towel Dispenser, White, for Orange Core Scott Slimroll Towels (black version 47092; replaces pink-core 47071)",
+      "type": "manual compact hard roll paper towel dispenser",
+      "refills": [
+        {"sku": "47035", "name": "Scott Pro Slimroll Hard Roll Towels, for Orange Core Dispensers, 580 ft, 6 rolls/case", "source_url": "https://www.kcprofessional.com/en-us/products/restroom-and-hygiene/paper-towels/hard-roll/scott-pro-slimroll-towels/47035"}
+      ],
+      "source_url": "https://www.kcprofessional.com/en-us/products/dispensers/paper-towel-dispensers/hard-roll/scott-pro-slimroll-towel-dispensers/47091"
+    },
+    {
+      "model": "92144",
+      "name": "Scott Essential High Capacity Manual Soap and Hand Sanitizer Dispenser, White, 1.0 L",
+      "type": "manual soap / sanitizer dispenser (1.0 L cassette)",
+      "refills": [
+        {"sku": "91552", "name": "Scott Foam Hand Soap with Moisturizers, 1.0 L, pink, 6 bottles/case ('for compatible Scott Essential Manual Dispensers')", "source_url": "https://www.kcprofessional.com/en-us/products/restroom-and-hygiene/skin-care/hand-soap/manual-cassette/scott-foam-skin-cleanser-with-moisturizers/91552"},
+        {"sku": "91554", "name": "Scott Antimicrobial Foam Skin Cleanser, 1.0 L manual refill, 6 bottles/case", "source_url": "https://www.kcprofessional.com/en-us/products/restroom-and-hygiene/skin-care/hand-soap/manual-cassette/scott-antimicrobial-foam-skin-cleanser/91554"},
+        {"sku": "91555", "name": "Scott Antiseptic Foam Skin Cleanser, 1.0 L manual refill, 6 bottles/case", "source_url": "https://www.kcprofessional.com/en-us/products/restroom-and-hygiene/skin-care/hand-soap/manual-cassette/scott-antiseptic-foam-skin-cleanser/91555"}
+      ],
+      "source_url": "https://www.kcprofessional.com/en-us/products/dispensers/skin-care-dispensers/manual-cassette/scott%C2%AE-essential-manual-skin-care-dispenser/92144"
+    },
+    {
+      "model": "53694",
+      "name": "Kimberly-Clark Professional ICON Automatic Soap and Hand Sanitizer Dispenser, Silver Mosaic faceplate (Scott Pro automatic skin care equivalents 32499 / 32504)",
+      "type": "automatic soap / sanitizer dispenser (1.2 L e-cassette)",
+      "refills": [
+        {"sku": "91592", "name": "Scott Pro Foam Hand Soap with Moisturizers, 1.2 L, 2 bottles/case ('compatible with Kimberly-Clark Professional ICON and Scott Pro automatic (touchless) dispensers', per search snippet)", "source_url": "https://www.kcprofessional.com/en-us/products/restroom-and-hygiene/skin-care/hand-soap/electronic-cassette/scott%C2%AE-pro-foam-skin-cleanser-with-moisturizers/91552"}
+      ],
+      "source_url": "https://www.kcprofessional.com/en-us/products/dispensers/skin-care-dispensers/electronic-cassette/kimberly-clark-professional-icon-automatic-skin-care-dispenser/53694"
+    },
+    {
+      "model": "09021",
+      "name": "Scott Vertical Standard Roll Toilet Paper Dispenser, 2-roll capacity, Black",
+      "type": "standard roll toilet paper dispenser",
+      "refills": [
+        {"sku": "not found", "name": "No refill SKU list seen; page says it includes adaptors for both cored and coreless standard rolls. Scott Essential Coreless SRB 04007 is a manufacturer coreless roll but its US page names ICON, not 09021.", "source_url": "https://www.kcprofessional.com/en-us/products/restroom-and-hygiene/toilet-paper-and-seat-covers/standard-roll/coreless/scott%C2%AE-essential-coreless-standard-roll-toilet-paper-(srb)/04007"}
+      ],
+      "source_url": "https://www.kcprofessional.com/en-us/products/dispensers/toilet-paper-and-seat-cover-dispensers/standard-roll/core/scott%C2%AE-vertical-single-roll-toilet-paper-dispenser/09021"
+    }
+  ],
+  "amazon": {
+    "dispensers": "Listed. Search shows Amazon product pages for 09990 (one titled 'Kimberly-Clark Professional Manual Hard Roll Paper Towel Dispenser (09990)', snippet 'New (6) from $91.91'; a second 09990 'Smoke' listing shown as currently unavailable), Scott Pro 34346 and 34349, Scott Pro module 34361, and ICON 58710 / 58720 / 58730. Titles use the brand-style naming ('Scott Professional ...', 'Kimberly-Clark Professional ...') which suggests brand-registered listings, but the actual seller (first-party vs third-party) was not visible in search results. No Amazon result for 09996 was checked.",
+    "refills": "Listed by the case. Examples: 01040 '12 Rolls at 800' Each, 9,600'/Case'; 43959 '6 Rolls at 900' Each, 5,400'/Case'; 25700 '6 Rolls x 1150''. Several duplicate / conflicting listings exist for the same SKU (01040 appears on at least four Amazon pages with differing descriptions).",
+    "keys": "Third-party only. Many aftermarket '770301' key packs (2, 5, 10, 12-packs; metal and ABS plastic) from sellers such as Vizava, Mellbree, SplashNColor, 'Robby's Cloud'; a '770767' key is listed for JR-T / In-Sight / Windows bath tissue dispensers. No Kimberly-Clark-branded key listing was seen.",
+    "examples": [
+      {"title": "Kimberly-Clark Professional Manual Hard Roll Paper Towel Dispenser (09990)", "url": "https://www.amazon.com/Kimberly-Clark-Professional-09990-Compatible-Commercial/dp/B0006VPX50"},
+      {"title": "Kimberly-Clark 09990 Sanitouch Hard Roll Towel Disp, Smoke (shown as currently unavailable)", "url": "https://www.amazon.com/KCC09990-Sanitouch-Hard-Towel-Smoke/dp/B00V9LW714"},
+      {"title": "Scott Professional Manual Hard Roll Paper Towel Dispenser (34346)", "url": "https://www.amazon.com/Scott-Professional-34346-ScottProfessional-12-66x16-44x9-18/dp/B07FW3YBT9"},
+      {"title": "Scott Professional Automatic Hard Roll Paper Towel Dispenser (34349)", "url": "https://www.amazon.com/Scott-Professional-34349-ScottProfessional-12-66x16-44x9-18/dp/B07JFZHYTS"},
+      {"title": "Kimberly-Clark Professional ICON Hard Roll Paper Towel Dispenser (58710)", "url": "https://www.amazon.com/Kimberly-Clark-Professional-Automatic-Dispenser-58710/dp/B09RSH94PX"},
+      {"title": "Scott Professional Essential Universal Hard Roll Paper Towels, Bulk (01040), Hardwound 1.5' Core, White (12 Rolls at 800' Each, 9,600'/Case)", "url": "https://www.amazon.com/Scott-Essential-Paper-Towels-01040/dp/B00375LQJ4"},
+      {"title": "Scott Professional Pro Hard Roll Paper Towels, Bulk (43959), for Scott Blue Core Dispensers (6 Rolls at 900' Each, 5,400'/Case)", "url": "https://www.amazon.com/Scott%C2%AE-ProTM-Towels-Absorbency-PocketsTM/dp/B0C1VY7DQY"},
+      {"title": "Mellbree 770301 Dispenser Key for Kimberly Clark Toilet Paper Towel 5-Pack", "url": "https://amazon.com/770301-Compatible-Kimberly-Universal-Dispensers/dp/B0D11524LS"},
+      {"title": "10 Pcs Paper Towel Dispenser Key ... Replacement for Kim-Clark, 770301", "url": "https://www.amazon.com/Dispenser-Portable-Toilet-Replacement-Kim-Clark/dp/B0FMPZNRT1"},
+      {"title": "Dispenser Key Replacement for Kimberly Clark Paper Towel Dispensers - Also Know as Key 770301-1 (2-Pack)", "url": "https://www.amazon.com/Dispenser-Replacement-Kimberly-Clark-Dispensers/dp/B0CN3R82Q6"}
+    ],
+    "caveats": "Presence only, from search-result titles/snippets; no ASIN, price, stock or seller is verified. Prices quoted in snippets may be stale. An Amazon customer Q&A (https://www.amazon.com/ask/questions/TxE5KTC62SKE2B) says 09990 has a 1.5\" hub and that Kimberly-Clark recommends towels 1040 or 50606; that is not a manufacturer statement and conflicts with the manufacturer's listing of 50606 as a 1.75\" core towel."
+  },
+  "competition": [
+    {
+      "query": "how to open kimberly clark paper towel dispenser",
+      "results": [
+        {"domain": "johnsonrunt1953.blogspot.com", "type": "independent blog (low quality)", "note": "Generic 'how to open kimberly clark toilet paper' post; not model-specific, includes unsupported 'credit card' advice"},
+        {"domain": "ifixit.com", "type": "independent repair guide", "note": "'How To Fix A Paper Towel Dispenser' - generic, not KC model-specific"},
+        {"domain": "contenthubext.kimberly-clark.com", "type": "manufacturer (PDF manuals)", "note": "Several numeric-ID instruction PDFs (202431813, 202495361, 202495347, 202835111, 202839282) rank directly"},
+        {"domain": "kcprofessional.com", "type": "manufacturer", "note": "Instruction PDF 201750109 and the model-specific support page /en-us/support/product-support/09990"},
+        {"domain": "img.uline.com", "type": "distributor (manual PDF)", "note": "Uline instruction sheet IH-11464 for a KC countertop folded towel dispenser"},
+        {"domain": "torkglobal.com", "type": "competitor manufacturer blog", "note": "Tork how-to-open articles ranking for a KC query"},
+        {"domain": "domtar.com", "type": "other manufacturer (PDF)", "note": "Unrelated brand loading instructions"},
+        {"domain": "ontimesupplies.com", "type": "distributor Q&A", "note": "User question on how to open a KC dispenser; answer points to KC phone support"},
+        {"domain": "pdf.directindustry.com", "type": "catalog aggregator", "note": "KC universal folded towel dispenser PDF"},
+        {"domain": "officedepot.com", "type": "distributor listing", "note": "ICON automatic roll product page"}
+      ],
+      "reference_site_present": "no"
+    },
+    {
+      "query": "kimberly clark 09990",
+      "results": [
+        {"domain": "officecrave.com", "type": "distributor listing", "note": "Category page listing 09990 / 09991 Sanitouch dispensers"},
+        {"domain": "kcprofessional.com", "type": "manufacturer", "note": "Product page and support page for 09990 exist and are indexed (seen in site-restricted search; the unrestricted search tool returned mostly corporate/finance noise: wikipedia, sec.gov, kimberly-clark.com annual reports)"},
+        {"domain": "amazon.com", "type": "marketplace", "note": "09990 product listings exist (seen via Amazon-restricted search)"},
+        {"domain": "wikipedia / sec.gov / kimberly-clark.com", "type": "irrelevant corporate results", "note": "Bare numeric query is ambiguous to this search tool; real SERP likely dominated by distributors, not verified"}
+      ],
+      "reference_site_present": "no"
+    },
+    {
+      "query": "kimberly clark paper towel dispenser key",
+      "results": [
+        {"domain": "uline.com", "type": "distributor listing", "note": "H-2272-KEY 'Key for Kimberly-Clark Paper Towel Dispenser'"},
+        {"domain": "mms.mckesson.com", "type": "distributor listing", "note": "Uline H-2272-KEY resold"},
+        {"domain": "ebay.com", "type": "marketplace", "note": "'Kimberly Clark #770301' key listings (2-pack, 12-pack)"},
+        {"domain": "walmart.com", "type": "marketplace", "note": "Key listing"},
+        {"domain": "woolworths.com.au", "type": "retailer (AU)", "note": "'Original Kimberly Clark Dispenser Metal Key' naming AU models 70240/70250/70220/70230/69590/69530"},
+        {"domain": "acehardware.com", "type": "retailer listing", "note": "Paper towel product, not a key"},
+        {"domain": "zoro.com", "type": "distributor listing", "note": "ASI key 10-E-114 (different brand)"},
+        {"domain": "contenthubext.kimberly-clark.com", "type": "manufacturer (PDF manuals)", "note": "Loading instruction PDFs"},
+        {"domain": "ontimesupplies.com", "type": "distributor Q&A", "note": "Suggests calling KC Professional 1-800-241-3146 for a key"},
+        {"domain": "ava.ead.domalberto.edu.br", "type": "spam / doorway page", "note": "Keyword-stuffed page"}
+      ],
+      "reference_site_present": "no"
+    },
+    {
+      "query": "scott paper towel dispenser refill",
+      "results": [
+        {"domain": "staples.com", "type": "distributor category page", "note": "'Scott Paper Towel Dispenser Refills'"},
+        {"domain": "webstaurantstore.com", "type": "distributor listing", "note": "Slimroll 47091 page states it takes 47035 orange-core towels (listing-level compatibility)"},
+        {"domain": "walmart.com", "type": "marketplace", "note": "Product listings"},
+        {"domain": "hdsupplysolutions.com", "type": "distributor listing", "note": "Scott 04142 hardwound refills"},
+        {"domain": "ontimesupplies.com", "type": "distributor category page", "note": "Paper towel dispenser refills"},
+        {"domain": "target.com", "type": "retailer search page", "note": "Scott towel dispenser search results"},
+        {"domain": "zoro.com", "type": "distributor listing", "note": "Scott Pro towels; Scott Essential 46254 dispenser"},
+        {"domain": "officedepot.com", "type": "distributor listing", "note": "Scott Pro paper towel"},
+        {"domain": "zogics.com", "type": "distributor listing", "note": "Scott Essential 46253 dispenser"},
+        {"domain": "quill.com", "type": "distributor listing", "note": "Scottfold 39711, MOD Slimroll 47071"},
+        {"domain": "bjs.com", "type": "retailer listing", "note": "Scott hard roll towels 6-pack"}
+      ],
+      "reference_site_present": "no"
+    }
+  ],
+  "risks": [
+    "Manufacturer pages could not be fetched in this session (www.kcprofessional.com and www.contenthubext.kimberly-clark.com are outside the allowed network); every statement here is from search snippets and should be re-verified against the live pages/PDFs before publishing.",
+    "The manufacturer already publishes per-model support pages (/en-us/support/product-support/<model>) with installation/refill guides and a self-service diagnostic tool, plus public PDFs that rank directly; it is the main competitor for model queries.",
+    "Key part numbers are not manufacturer-documented per model on the US site (order via Dispenser Support / contact form). The commonly traded numbers 770301 and 770767 appear only on third-party listings, so key claims cannot easily be backed by manufacturer documentation.",
+    "Refill compatibility is mostly expressed as a core system (blue / purple / orange core, universal 1.5\" or 1.75\") rather than a SKU list on the dispenser page; SKU-level mapping must be assembled from refill pages, except ICON which lists SKUs explicitly.",
+    "Core-colour generations changed (grey and green core -> blue core; pink core -> orange core); many installed dispensers are obsolete SKUs, and one manufacturer snippet still describes 34346 as grey-core, contradicting its blue-core title.",
+    "Naming and SKU sprawl: Scott / Scott Pro / Scott Essential / Scott Control / Kimberly-Clark Professional / MOD / ICON names are used inconsistently across regions; ICON and MOD split into module, housing and faceplate SKUs; colour variants have separate SKUs (09990 black vs 09991 white; 34346 vs 34347).",
+    "Inconsistent third-party data: 09990 described as 'smoke' or 'black'; retailer pages for 09996 mix colours; an Amazon Q&A recommends 50606 for 09990 while the manufacturer lists 50606 as 1.75\" core.",
+    "Same product appears under several manufacturer hostnames and locales (www, origin, www1, www2, marketplace; en-us, en-ca) with differing titles; some product pages show 'coming soon'.",
+    "Parts lists are thin: most manuals say 'For available spare parts contact your sales representative'."
+  ],
+  "searches_used": 25
+}

@@ -1,0 +1,66 @@
+FacilityReference.com Tork preview: test run 2026-12-22T23:39Z
+Node v22.23.5
+
+== npm run validate ==
+Data OK: 25 pages, 27 dispensers, 34 refills, 88 compatibility rows, 19 procedures, 276 evidenced facts, 332 ledger entries.
+Publication is blocked (2):
+  - review/approval.json is missing: independent review has not been recorded
+  - 332 of 332 evidence entries have not been confirmed against the live manufacturer page
+
+== npm test (build, then build-blocking tests) ==
+Built 25 pages (preview) -> dist/
+✔ the committed data passes every rule (7.735627ms)
+✔ launch scope is exactly 25 pages (10.901259ms)
+✔ a fact without manufacturer evidence is rejected (18.503733ms)
+✔ evidence must be a manufacturer US page (17.116858ms)
+✔ compatibility rows need evidence and may not rest on a system code (18.520806ms)
+✔ procedures need steps, a stated scope and evidence (9.52142ms)
+✔ every dispenser belongs to exactly one declared page; none is generated automatically (8.263404ms)
+✔ titles, descriptions and headings are unique and within length (9.832766ms)
+✔ aliases cannot collide across products (3.902752ms)
+✔ Amazon mapping: no verified ASIN without a recorded check, no active links without a tag (15.164295ms)
+✔ no unused evidence, and every ledger entry awaits or has passed a direct check (4.970181ms)
+✔ a production build is refused until independent review is recorded (58.57659ms)
+✔ the gate lists unverified evidence as a blocker (2.003586ms)
+✔ a buy link renders only for a verified ASIN with links switched on (3.65782ms)
+✔ a field with no evidence is not rendered (9.150906ms)
+✔ model-number aliases resolve to the same product (1.564329ms)
+✔ dispenser to refill returns exactly the evidenced rows (0.786394ms)
+✔ refill to dispenser is the exact mirror of dispenser to refill (0.591231ms)
+✔ compatibility is never inferred from a shared system code (0.506293ms)
+✔ a compatibility row without evidence is ignored by the engine (2.922794ms)
+✔ shared supplies across several dispensers (8.699663ms)
+✔ free search: exact, prefix and name matches (2.834664ms)
+✔ case quantity calculation (0.648217ms)
+✔ restock list uses manufacturer case sizes and refuses to guess (0.566329ms)
+✔ exactly the 25 declared pages are built, and nothing else (1.203554ms)
+✔ sitemap lists the same 25 URLs (0.347308ms)
+✔ preview build cannot be indexed and carries no tracking (1.338433ms)
+✔ no Amazon or affiliate link is active anywhere (4.233108ms)
+✔ each page has one h1, a unique title and description, and a correct canonical (1.771621ms)
+✔ no template leakage or placeholder text in rendered pages (8.031841ms)
+✔ internal links resolve and every page is reachable from the home page (3.91754ms)
+✔ external links go only to the manufacturer pages in the evidence ledger (1.386552ms)
+✔ structured data parses and makes no price, rating or review claims (1.982619ms)
+✔ model pages answer first, show only database matches, and are not thin (16.742532ms)
+✔ every fact shown on a page is footnoted to the ledger (8.277887ms)
+✔ basic accessibility: labelled inputs, captioned tables, link text, skip link (5.957758ms)
+✔ the site stays out of general educational topics already covered elsewhere (0.86824ms)
+✔ browser data carries only evidenced compatibility rows (1.62888ms)
+ℹ tests 38
+ℹ suites 0
+ℹ pass 38
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 240.464865
+
+== npm run test:browser (Chromium, 1280x800 and 390x844) ==
+330 browser checks: 330 passed, 0 failed
+
+== production build attempt (must be refused) ==
+PRODUCTION BUILD REFUSED:
+  - review/approval.json is missing: independent review has not been recorded
+  - 332 of 332 evidence entries have not been confirmed against the live manufacturer page
+exit code: 2

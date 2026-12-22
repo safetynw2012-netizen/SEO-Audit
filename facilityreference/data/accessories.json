@@ -1,0 +1,42 @@
+[
+  {
+    "id": "tork-351004",
+    "brand": "Tork",
+    "article": "351004",
+    "aliases": [],
+    "category": "power-adapter",
+    "source_url": "https://www.torkglobal.com/us/en/product/351004",
+    "name": {
+      "v": "AC Power Adapter for Tork Matic Dispenser with Intuition Sensor and Tork PeakServe Automatic Dispenser",
+      "ev": [
+        "E308"
+      ]
+    },
+    "note": {
+      "v": "Wall-plug alternative to batteries. Tork lists it for 5511284, 5511204, 552548 and 552540, and says it replaces 351000",
+      "ev": [
+        "E309"
+      ]
+    }
+  },
+  {
+    "id": "tork-555123",
+    "brand": "Tork",
+    "article": "555123",
+    "aliases": [],
+    "category": "adapter",
+    "source_url": "https://www.torkglobal.com/us/en/product/555123",
+    "name": {
+      "v": "Tork Xpress Adapter for Compressed Multifold Hand Towels",
+      "ev": [
+        "E310"
+      ]
+    },
+    "note": {
+      "v": "For Xpress dispensers 553020, 553028, 553120 and 553128 made before 2019 with an oval mouth; needed to use compressed towels 424834 and 420590",
+      "ev": [
+        "E311"
+      ]
+    }
+  }
+]

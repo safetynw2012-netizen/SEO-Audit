@@ -1,0 +1,994 @@
+[
+  {
+    "dispenser": "tork-302020",
+    "refill": "tork-101293",
+    "ev": [
+      "E283"
+    ],
+    "sides": [
+      "dispenser_page",
+      "refill_page"
+    ],
+    "confidence": "both-sides"
+  },
+  {
+    "dispenser": "tork-302020",
+    "refill": "tork-mb579",
+    "ev": [
+      "E283"
+    ],
+    "sides": [
+      "dispenser_page",
+      "refill_page"
+    ],
+    "confidence": "both-sides"
+  },
+  {
+    "dispenser": "tork-302028",
+    "refill": "tork-420580",
+    "ev": [
+      "E279"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-302028",
+    "refill": "tork-mb579",
+    "ev": [
+      "E280"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-302030",
+    "refill": "tork-101293",
+    "ev": [
+      "E281",
+      "E282"
+    ],
+    "sides": [
+      "dispenser_page",
+      "refill_page"
+    ],
+    "confidence": "both-sides"
+  },
+  {
+    "dispenser": "tork-302030",
+    "refill": "tork-101298",
+    "ev": [
+      "E281"
+    ],
+    "sides": [
+      "dispenser_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-302030",
+    "refill": "tork-420580",
+    "ev": [
+      "E279"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-302030",
+    "refill": "tork-mb579",
+    "ev": [
+      "E280"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-473620",
+    "refill": "tork-472882",
+    "ev": [
+      "E290"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-473620",
+    "refill": "tork-472884",
+    "ev": [
+      "E289"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-473628",
+    "refill": "tork-472882",
+    "ev": [
+      "E287"
+    ],
+    "sides": [
+      "dispenser_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-473628",
+    "refill": "tork-472884",
+    "ev": [
+      "E289"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-473628",
+    "refill": "tork-472887",
+    "ev": [
+      "E287",
+      "E288"
+    ],
+    "sides": [
+      "dispenser_page",
+      "refill_page"
+    ],
+    "confidence": "both-sides"
+  },
+  {
+    "dispenser": "tork-5510202",
+    "refill": "tork-290089",
+    "ev": [
+      "E270"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-5510202",
+    "refill": "tork-290094",
+    "ev": [
+      "E268"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-5510202",
+    "refill": "tork-290095",
+    "ev": [
+      "E266",
+      "E269"
+    ],
+    "sides": [
+      "dispenser_page",
+      "refill_page"
+    ],
+    "confidence": "both-sides"
+  },
+  {
+    "dispenser": "tork-5510202",
+    "refill": "tork-290096",
+    "ev": [
+      "E269"
+    ],
+    "sides": [
+      "dispenser_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-5510282",
+    "refill": "tork-290088",
+    "ev": [
+      "E267"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-5510282",
+    "refill": "tork-290094",
+    "ev": [
+      "E268"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-5510282",
+    "refill": "tork-290095",
+    "ev": [
+      "E265",
+      "E266"
+    ],
+    "sides": [
+      "dispenser_page",
+      "refill_page"
+    ],
+    "confidence": "both-sides"
+  },
+  {
+    "dispenser": "tork-5510282",
+    "refill": "tork-290096",
+    "ev": [
+      "E265"
+    ],
+    "sides": [
+      "dispenser_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-5511204",
+    "refill": "tork-290088",
+    "ev": [
+      "E273"
+    ],
+    "sides": [
+      "dispenser_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-5511204",
+    "refill": "tork-290089",
+    "ev": [
+      "E270"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-5511204",
+    "refill": "tork-290094",
+    "ev": [
+      "E268"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-5511204",
+    "refill": "tork-290095",
+    "ev": [
+      "E266"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-5511284",
+    "refill": "tork-290088",
+    "ev": [
+      "E267",
+      "E271"
+    ],
+    "sides": [
+      "dispenser_page",
+      "refill_page"
+    ],
+    "confidence": "both-sides"
+  },
+  {
+    "dispenser": "tork-5511284",
+    "refill": "tork-290089",
+    "ev": [
+      "E271"
+    ],
+    "sides": [
+      "dispenser_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-5511284",
+    "refill": "tork-290094",
+    "ev": [
+      "E268"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-5511284",
+    "refill": "tork-290096",
+    "ev": [
+      "E272"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-552520",
+    "refill": "tork-105066",
+    "ev": [
+      "E275"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-552528",
+    "refill": "tork-105065",
+    "ev": [
+      "E274"
+    ],
+    "sides": [
+      "dispenser_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-552528",
+    "refill": "tork-105066",
+    "ev": [
+      "E274"
+    ],
+    "sides": [
+      "dispenser_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-552530",
+    "refill": "tork-105065",
+    "ev": [
+      "E276"
+    ],
+    "sides": [
+      "dispenser_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-552530",
+    "refill": "tork-105066",
+    "ev": [
+      "E275",
+      "E276"
+    ],
+    "sides": [
+      "dispenser_page",
+      "refill_page"
+    ],
+    "confidence": "both-sides"
+  },
+  {
+    "dispenser": "tork-552538",
+    "refill": "tork-105066",
+    "ev": [
+      "E275"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-552540",
+    "refill": "tork-105065",
+    "ev": [
+      "E278"
+    ],
+    "sides": [
+      "dispenser_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-552540",
+    "refill": "tork-105066",
+    "ev": [
+      "E275"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-552548",
+    "refill": "tork-105065",
+    "ev": [
+      "E277"
+    ],
+    "sides": [
+      "dispenser_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-552548",
+    "refill": "tork-105066",
+    "ev": [
+      "E275",
+      "E277"
+    ],
+    "sides": [
+      "dispenser_page",
+      "refill_page"
+    ],
+    "confidence": "both-sides"
+  },
+  {
+    "dispenser": "tork-553020",
+    "refill": "tork-101298",
+    "ev": [
+      "E285"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-553020",
+    "refill": "tork-420580",
+    "ev": [
+      "E279"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-553020",
+    "refill": "tork-420590",
+    "ev": [
+      "E284"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-553020",
+    "refill": "tork-mb579",
+    "ev": [
+      "E280"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-553028",
+    "refill": "tork-101298",
+    "ev": [
+      "E285"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-553028",
+    "refill": "tork-420580",
+    "ev": [
+      "E286"
+    ],
+    "sides": [
+      "dispenser_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-553028",
+    "refill": "tork-420590",
+    "ev": [
+      "E286"
+    ],
+    "sides": [
+      "dispenser_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-553028",
+    "refill": "tork-424824",
+    "ev": [
+      "E286"
+    ],
+    "sides": [
+      "dispenser_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-553028",
+    "refill": "tork-424834",
+    "ev": [
+      "E286"
+    ],
+    "sides": [
+      "dispenser_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-553028",
+    "refill": "tork-mb540a",
+    "ev": [
+      "E286"
+    ],
+    "sides": [
+      "dispenser_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-553028",
+    "refill": "tork-mb579",
+    "ev": [
+      "E280"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-553028",
+    "refill": "tork-mk520a",
+    "ev": [
+      "E286"
+    ],
+    "sides": [
+      "dispenser_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-553028",
+    "refill": "tork-mk530a",
+    "ev": [
+      "E286"
+    ],
+    "sides": [
+      "dispenser_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-555020a",
+    "refill": "tork-12024402",
+    "ev": [
+      "E294"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-555028a",
+    "refill": "tork-12024402",
+    "ev": [
+      "E294"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-555620",
+    "refill": "tork-110292a",
+    "ev": [
+      "E292",
+      "E293"
+    ],
+    "sides": [
+      "dispenser_page",
+      "refill_page"
+    ],
+    "confidence": "both-sides"
+  },
+  {
+    "dispenser": "tork-555628",
+    "refill": "tork-110292a",
+    "ev": [
+      "E291",
+      "E292"
+    ],
+    "sides": [
+      "dispenser_page",
+      "refill_page"
+    ],
+    "confidence": "both-sides"
+  },
+  {
+    "dispenser": "tork-559020a",
+    "refill": "tork-100230",
+    "ev": [
+      "E307"
+    ],
+    "sides": [
+      "dispenser_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-559020a",
+    "refill": "tork-121202",
+    "ev": [
+      "E306"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-559020a",
+    "refill": "tork-121211",
+    "ev": [
+      "E305"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-559028a",
+    "refill": "tork-121202",
+    "ev": [
+      "E306"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-559028a",
+    "refill": "tork-121211",
+    "ev": [
+      "E304",
+      "E305"
+    ],
+    "sides": [
+      "dispenser_page",
+      "refill_page"
+    ],
+    "confidence": "both-sides"
+  },
+  {
+    "dispenser": "tork-571600",
+    "refill": "tork-400020",
+    "ev": [
+      "E298"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-571600",
+    "refill": "tork-400031",
+    "ev": [
+      "E299"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-571600",
+    "refill": "tork-400032",
+    "ev": [
+      "E300"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-571600",
+    "refill": "tork-400217",
+    "ev": [
+      "E301"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-571600",
+    "refill": "tork-401811",
+    "ev": [
+      "E295"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-571600",
+    "refill": "tork-401815",
+    "ev": [
+      "E296"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-571608",
+    "refill": "tork-400020",
+    "ev": [
+      "E298",
+      "E303"
+    ],
+    "sides": [
+      "dispenser_page",
+      "refill_page"
+    ],
+    "confidence": "both-sides"
+  },
+  {
+    "dispenser": "tork-571608",
+    "refill": "tork-400031",
+    "ev": [
+      "E299"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-571608",
+    "refill": "tork-400032",
+    "ev": [
+      "E300"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-571608",
+    "refill": "tork-400217",
+    "ev": [
+      "E301"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-571608",
+    "refill": "tork-401800",
+    "ev": [
+      "E303"
+    ],
+    "sides": [
+      "dispenser_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-571608",
+    "refill": "tork-401811",
+    "ev": [
+      "E295"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-571608",
+    "refill": "tork-401815",
+    "ev": [
+      "E296"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-581500",
+    "refill": "tork-400020",
+    "ev": [
+      "E298"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-581500",
+    "refill": "tork-400031",
+    "ev": [
+      "E299"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-581500",
+    "refill": "tork-400032",
+    "ev": [
+      "E300"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-581500",
+    "refill": "tork-400033",
+    "ev": [
+      "E302"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-581500",
+    "refill": "tork-400217",
+    "ev": [
+      "E301"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-581500",
+    "refill": "tork-401811",
+    "ev": [
+      "E295"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-581500",
+    "refill": "tork-401815",
+    "ev": [
+      "E296"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-581508",
+    "refill": "tork-400020",
+    "ev": [
+      "E298"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-581508",
+    "refill": "tork-400031",
+    "ev": [
+      "E299"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-581508",
+    "refill": "tork-400032",
+    "ev": [
+      "E300"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-581508",
+    "refill": "tork-400217",
+    "ev": [
+      "E301"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-581508",
+    "refill": "tork-401811",
+    "ev": [
+      "E295"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-581508",
+    "refill": "tork-401813",
+    "ev": [
+      "E297"
+    ],
+    "sides": [
+      "dispenser_page"
+    ],
+    "confidence": "one-side"
+  },
+  {
+    "dispenser": "tork-581508",
+    "refill": "tork-401815",
+    "ev": [
+      "E296"
+    ],
+    "sides": [
+      "refill_page"
+    ],
+    "confidence": "one-side"
+  }
+]

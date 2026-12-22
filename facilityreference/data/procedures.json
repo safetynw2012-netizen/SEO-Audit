@@ -1,0 +1,486 @@
+[
+  {
+    "id": "lost-key",
+    "audience": "Any Tork dispenser",
+    "topic": "no_key",
+    "title": "Lost key: what Tork says to do",
+    "applies_to": {
+      "dispensers": [
+        "tork-302020",
+        "tork-302028",
+        "tork-302030",
+        "tork-473620",
+        "tork-473628",
+        "tork-552520",
+        "tork-552528",
+        "tork-552530",
+        "tork-552538",
+        "tork-552540",
+        "tork-552548",
+        "tork-553020",
+        "tork-553028",
+        "tork-555620",
+        "tork-555628",
+        "tork-571600",
+        "tork-571608",
+        "tork-581500",
+        "tork-581508",
+        "tork-5510202",
+        "tork-5510282",
+        "tork-5511204",
+        "tork-5511284",
+        "tork-559028a",
+        "tork-559020a",
+        "tork-555028a",
+        "tork-555020a"
+      ]
+    },
+    "steps": [
+      "Try the key from another Tork dispenser in the building.",
+      "If you have no other Tork key, contact Tork for support."
+    ],
+    "scope": "Tork's guidance for any of its dispensers. Tork does not publish a way to open a locked dispenser without a key, and does not give a key part number on these pages.",
+    "ev": [
+      "E312",
+      "E313"
+    ]
+  },
+  {
+    "id": "do-not-force",
+    "audience": "Paper towel dispensers",
+    "topic": "no_key",
+    "title": "Do not force the lock",
+    "applies_to": {
+      "dispensers": [
+        "tork-5510282",
+        "tork-5510202",
+        "tork-5511284",
+        "tork-5511204",
+        "tork-552528",
+        "tork-552520",
+        "tork-552538",
+        "tork-552530",
+        "tork-552548",
+        "tork-552540",
+        "tork-553028",
+        "tork-553020"
+      ]
+    },
+    "steps": [
+      "Do not force the lock or try to take the dispenser apart, especially the locking mechanism.",
+      "On a touchless (sensor) dispenser, forcing the cover can damage the sensors, and that can mean replacing the whole dispenser."
+    ],
+    "scope": "Tork's guidance for its paper hand towel dispensers in general.",
+    "ev": [
+      "E314"
+    ]
+  },
+  {
+    "id": "towel-open-key",
+    "audience": "Paper towel dispensers",
+    "topic": "opening",
+    "title": "Open with the key (the dispenser stays lockable)",
+    "applies_to": {
+      "dispensers": [
+        "tork-5510282",
+        "tork-5510202",
+        "tork-5511284",
+        "tork-5511204",
+        "tork-552528",
+        "tork-552520",
+        "tork-552538",
+        "tork-552530",
+        "tork-552548",
+        "tork-552540",
+        "tork-553028",
+        "tork-553020"
+      ]
+    },
+    "steps": [
+      "Insert the dispenser key into the keyhole.",
+      "Turn the key clockwise to open the cover.",
+      "To close, shut the cover and turn the key back to its starting position."
+    ],
+    "scope": "Tork's guide for its paper towel dispensers in general. It does not list article numbers.",
+    "ev": [
+      "E315"
+    ]
+  },
+  {
+    "id": "towel-open-push",
+    "audience": "Paper towel dispensers",
+    "topic": "opening",
+    "title": "Switch to push-button opening (no key needed afterwards)",
+    "applies_to": {
+      "dispensers": [
+        "tork-5510282",
+        "tork-5510202",
+        "tork-5511284",
+        "tork-5511204",
+        "tork-552528",
+        "tork-552520",
+        "tork-552538",
+        "tork-552530",
+        "tork-552548",
+        "tork-552540",
+        "tork-553028",
+        "tork-553020"
+      ]
+    },
+    "steps": [
+      "Insert the key into the keyhole and turn it counter-clockwise.",
+      "Remove the key.",
+      "Push in the lock to open the cover. The dispenser now opens whenever the lock button is pressed."
+    ],
+    "scope": "Tork says this method applies to most of its paper towel dispensers. It leaves the dispenser unlocked.",
+    "ev": [
+      "E316"
+    ]
+  },
+  {
+    "id": "matic-feed",
+    "audience": "Tork Matic",
+    "topic": "loading",
+    "title": "Towels are loaded but nothing comes out",
+    "applies_to": {
+      "dispensers": [
+        "tork-5510282",
+        "tork-5510202"
+      ]
+    },
+    "steps": [
+      "Find the arrows embossed on the cassette cover. They show where the paper should run.",
+      "Check that the towel is sitting between the rollers.",
+      "Push the bar to feed the paper through the mechanism."
+    ],
+    "scope": "Tork's guide names the Tork Matic hand towel roll dispenser for these steps.",
+    "ev": [
+      "E317"
+    ]
+  },
+  {
+    "id": "matic-jam",
+    "audience": "Tork Matic",
+    "topic": "troubleshooting",
+    "title": "Still not feeding, or jammed",
+    "applies_to": {
+      "dispensers": [
+        "tork-5510282",
+        "tork-5510202"
+      ]
+    },
+    "steps": [
+      "Open the cassette cover.",
+      "Clear any paper caught inside.",
+      "Look for broken parts. Tork says a dispenser that does not work at all may need a new cassette."
+    ],
+    "scope": "Tork's guide names the Tork Matic hand towel roll dispenser for these steps.",
+    "ev": [
+      "E318"
+    ]
+  },
+  {
+    "id": "towel-model-help",
+    "audience": "Paper towel dispensers",
+    "topic": "troubleshooting",
+    "title": "Towels tear badly or feed poorly",
+    "applies_to": {
+      "dispensers": [
+        "tork-5510282",
+        "tork-5510202",
+        "tork-5511284",
+        "tork-5511204",
+        "tork-552528",
+        "tork-552520",
+        "tork-552538",
+        "tork-552530",
+        "tork-552548",
+        "tork-552540",
+        "tork-553028",
+        "tork-553020"
+      ]
+    },
+    "steps": [
+      "Scan the QR code on the dispenser. Tork links it to videos for that exact model.",
+      "Check the internal components. Tork says worn parts are often the cause in older or heavily used dispensers."
+    ],
+    "scope": "Tork's general guide for paper towel dispensers. Tork notes that not every fix applies to every model.",
+    "ev": [
+      "E319"
+    ]
+  },
+  {
+    "id": "towel-dust",
+    "audience": "Roll towel dispensers",
+    "topic": "maintenance",
+    "title": "Clear paper dust before it causes jams",
+    "applies_to": {
+      "dispensers": [
+        "tork-5510282",
+        "tork-5510202",
+        "tork-5511284",
+        "tork-5511204"
+      ]
+    },
+    "steps": [
+      "Remove the paper roll.",
+      "Clear loose paper and dust from the feed assembly with a vacuum or a microfiber cloth. Use mild detergent only if needed.",
+      "Reload the towels, close the dispenser and wipe the outside.",
+      "Repeat about once a year, and sooner in busy restrooms where dust builds up."
+    ],
+    "scope": "Tork's general guide for paper towel dispensers. The steps describe a roll dispenser.",
+    "ev": [
+      "E320"
+    ]
+  },
+  {
+    "id": "tp-open",
+    "audience": "Toilet paper dispensers",
+    "topic": "opening",
+    "title": "Open with the key",
+    "applies_to": {
+      "dispensers": [
+        "tork-555628",
+        "tork-555620",
+        "tork-555028a",
+        "tork-555020a"
+      ]
+    },
+    "steps": [
+      "Find the keyhole. Tork's guide says it is on the front of the dispenser.",
+      "Insert the key that came with the dispenser and turn it clockwise to unlock."
+    ],
+    "scope": "Tork's general guide for its toilet paper dispensers. It does not list article numbers.",
+    "ev": [
+      "E321"
+    ]
+  },
+  {
+    "id": "coreless-refill",
+    "audience": "Coreless toilet paper dispensers",
+    "topic": "loading",
+    "title": "Refill a Tork coreless toilet paper dispenser",
+    "applies_to": {
+      "dispensers": [
+        "tork-473628",
+        "tork-473620"
+      ]
+    },
+    "steps": [
+      "Turn the key in the lock on top of the dispenser and open the cover.",
+      "Remove any loose pieces of toilet paper caught inside. Coreless rolls leave no core to take out.",
+      "Vertical 2-roll and 4-roll models: swing the lower spindle forward and extend the mandrel. Slide a new roll on so the paper feeds from the top and hangs over the front, then push the spindle up until it clicks above the roll already in place. If both rolls are empty, load the first roll in the top slot and add the second below it.",
+      "Horizontal models: slide the roll shelf from the right side to the left until it clicks, slide the door to the empty side, put the new roll on the spindle flat side first, and open the glue seal so the tail hangs down.",
+      "Push the cover up until it clicks, then insert the key and turn it counterclockwise to lock."
+    ],
+    "scope": "Tork's guide to refilling its coreless toilet paper dispensers. It covers horizontal and vertical models and does not list article numbers.",
+    "ev": [
+      "E322"
+    ]
+  },
+  {
+    "id": "tp-fault",
+    "audience": "Toilet paper dispensers",
+    "topic": "troubleshooting",
+    "title": "If the dispenser stops working properly",
+    "applies_to": {
+      "dispensers": [
+        "tork-473628",
+        "tork-473620",
+        "tork-555628",
+        "tork-555620",
+        "tork-555028a",
+        "tork-555020a"
+      ]
+    },
+    "steps": [
+      "Open the dispenser and note the date code printed inside.",
+      "Call Essity, the maker of Tork, on 1-866-722-8675 with that code."
+    ],
+    "scope": "Tork's general guide for its toilet paper dispensers. The guide gives no jam-clearing steps.",
+    "ev": [
+      "E323"
+    ]
+  },
+  {
+    "id": "tp-clean",
+    "audience": "Toilet paper dispensers",
+    "topic": "maintenance",
+    "title": "How often to clean inside",
+    "applies_to": {
+      "dispensers": [
+        "tork-473628",
+        "tork-473620",
+        "tork-555628",
+        "tork-555620",
+        "tork-555028a",
+        "tork-555020a"
+      ]
+    },
+    "steps": [
+      "Wipe the outside daily.",
+      "Clean the inside weekly in heavily used restrooms, or once or twice a year where traffic is light.",
+      "To clean inside: open the dispenser, remove the roll, clear dust with a soft microfiber cloth (mild detergent only if needed), then close it and wipe the outside."
+    ],
+    "scope": "Tork's general guide for its toilet paper dispensers.",
+    "ev": [
+      "E324"
+    ]
+  },
+  {
+    "id": "soap-open",
+    "audience": "Soap dispensers",
+    "topic": "opening",
+    "title": "Open with the key",
+    "applies_to": {
+      "dispensers": [
+        "tork-581508",
+        "tork-581500",
+        "tork-571608",
+        "tork-571600"
+      ]
+    },
+    "steps": [
+      "Insert the Tork key into the keyhole at the top of the dispenser.",
+      "Turn the key clockwise.",
+      "Pull the front of the dispenser down."
+    ],
+    "scope": "Tork's guide for its wall-mounted soap dispensers. It does not list article numbers.",
+    "ev": [
+      "E325"
+    ]
+  },
+  {
+    "id": "soap-load",
+    "audience": "Soap dispensers",
+    "topic": "loading",
+    "title": "Load a new bottle",
+    "applies_to": {
+      "dispensers": [
+        "tork-581508",
+        "tork-581500",
+        "tork-571608",
+        "tork-571600"
+      ]
+    },
+    "steps": [
+      "Check the refill carton: Tork prints the nozzle type (S1 or S4) on the packaging.",
+      "Place the bottle in the dispenser with the nozzle facing down so that it sits securely.",
+      "Push the front cover back up and turn the key counterclockwise to lock it."
+    ],
+    "scope": "Tork's guide for its wall-mounted soap dispensers. It does not list article numbers.",
+    "ev": [
+      "E326"
+    ]
+  },
+  {
+    "id": "soap-cover",
+    "audience": "Soap dispensers",
+    "topic": "troubleshooting",
+    "title": "The cover will not close",
+    "applies_to": {
+      "dispensers": [
+        "tork-581508",
+        "tork-581500",
+        "tork-571608",
+        "tork-571600"
+      ]
+    },
+    "steps": [
+      "Do not force it. Tork says a cover that needs force means the refill is not seated properly.",
+      "Take the bottle out, line it up again and close the cover."
+    ],
+    "scope": "Tork's guide for its wall-mounted soap dispensers.",
+    "ev": [
+      "E327"
+    ]
+  },
+  {
+    "id": "soap-lights",
+    "audience": "Sensor soap dispensers",
+    "topic": "indicator",
+    "title": "What the red light means",
+    "applies_to": {
+      "dispensers": [
+        "tork-571608",
+        "tork-571600"
+      ]
+    },
+    "steps": [
+      "Flashing red: the batteries are nearly out of charge.",
+      "Steady red: the batteries have no charge left."
+    ],
+    "scope": "Tork's guide for its soap dispensers with an Intuition sensor. The guide does not list article numbers; an earlier Tork page for 571608 names it the Intuition Sensor Skincare Dispenser.",
+    "ev": [
+      "E328"
+    ]
+  },
+  {
+    "id": "soap-battery",
+    "audience": "Sensor soap dispensers",
+    "topic": "battery",
+    "title": "Change the batteries",
+    "applies_to": {
+      "dispensers": [
+        "tork-571608",
+        "tork-571600"
+      ]
+    },
+    "steps": [
+      "Remove the front panel to reach the battery section.",
+      "Replace the old batteries with four new C batteries.",
+      "Press the battery pack back into the dispenser until it clicks, then close the dispenser."
+    ],
+    "scope": "Tork's guides for its soap dispensers with an Intuition sensor. Tork's product pages for 571608 and 571600 do not state the battery type, so check the marking in the battery compartment before buying.",
+    "ev": [
+      "E329",
+      "E330"
+    ]
+  },
+  {
+    "id": "soap-install",
+    "audience": "Soap dispensers",
+    "topic": "installation",
+    "title": "Mounting on a wall or mirror",
+    "applies_to": {
+      "dispensers": [
+        "tork-581508",
+        "tork-581500",
+        "tork-571608",
+        "tork-571600"
+      ]
+    },
+    "steps": [
+      "Choose a surface that is flat and plumb.",
+      "If the wall already has holes that match the template, reuse them. Otherwise use the template to mark the wall and drill new holes.",
+      "Leave at least 6 inches of clear space between the bottom of the dispenser and anything below it.",
+      "Mirror mounting with the adhesive tape: peel off the protective layer, press the dispenser in place for about 30 seconds, and keep the refill and batteries out for at least 30 minutes."
+    ],
+    "scope": "Tork's installation guide for its wall-mounted soap dispensers. It gives no mounting height above the floor.",
+    "ev": [
+      "E331"
+    ]
+  },
+  {
+    "id": "centerfeed-load",
+    "audience": "Centerfeed dispensers",
+    "topic": "loading",
+    "title": "Refill a Tork centerfeed dispenser",
+    "applies_to": {
+      "dispensers": [
+        "tork-559028a",
+        "tork-559020a"
+      ]
+    },
+    "steps": [
+      "Open the cover and the funnel door.",
+      "Remove any leftover pieces of paper inside.",
+      "Take the cardboard core out of the new centerfeed roll.",
+      "Load the roll so that the paper feeds downward, then close the dispenser."
+    ],
+    "scope": "Tork's guide for its centerfeed dispensers. It does not list article numbers.",
+    "ev": [
+      "E332"
+    ]
+  }
+]

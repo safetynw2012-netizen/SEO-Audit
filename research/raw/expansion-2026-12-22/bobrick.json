@@ -1,0 +1,245 @@
+{
+  "brand": "Bobrick Washroom Equipment (Bobrick)",
+  "manufacturer_domains": ["bobrick.com", "www.bobrick.com"],
+  "documentation": {
+    "a_refill_compatibility": {
+      "status": "partial",
+      "url": "https://www.bobrick.com/wp-content/uploads/B-2888_td.pdf",
+      "example": "No refill SKUs exist: Bobrick publishes per-model consumable DIMENSIONS, not refill part numbers. B-2888 technical data sheet: holds two standard-core toilet tissue rolls up to 5-1/4 in (133mm) diameter (product page says 135mm, 1,800 sheets). B-262 TD: 400 C-fold or 525 multifold towels, 3-1/8 to 3-13/16 in deep; narrower towels need TowelMate accessory 262-130. B-2111 TD: valve dispenses 'commercially marketed all-purpose hand soaps'; use only chloride-free pH-neutral liquid soaps; no alcohol-based sanitizers. Advisory bulletin TB-44 gives real-world folded-towel capacity ranges per model (https://www.bobrick.com/wp-content/uploads/TB-44.pdf)."
+    },
+    "b_replacement_keys": {
+      "status": "yes",
+      "url": "https://www.bobrick.com/customer-service/ordering-replacement-parts/",
+      "example": "Replacement Parts page: 'Most Bobrick and GAMCO keyed accessories utilize the universal CAT-74 Door Key, part number 330-43'; Koala KB200 / KB200-SS use the same key (Koala Key Kit 492-KIT). Lock/key ordering guide CSD-1 (https://www.bobrick.com/wp-content/uploads/2019/01/CSD-1.pdf): all models keyed alike with CAT-74 key P/N 330-43 except vendor coin boxes (key P/N 352-112); higher-security CAT-118 key is P/N 352-122; includes per-model lock numbers and a legacy table of older locks/keys (e.g. 330-41). Second key type: BobKey 24-17 opens filler-tops of soap dispensers such as B-2111/B-2112 (https://www.bobrick.com/wp-content/uploads/2112_ii.pdf). Parts price list also shows 822-25 'BobKey - Spindle'."
+    },
+    "c_battery": {
+      "status": "yes",
+      "url": "https://www.bobrick.com/wp-content/uploads/B-2012_td.pdf",
+      "example": "Only applies to the automatic units. B-2012 (wall automatic soap/sanitizer): 4 'D' cell alkaline 1.5V batteries (not included) or optional A/C adapter; non-rechargeable only. B-2974 (automatic roll towel): 4 D alkaline (not furnished) or external 6V AC-to-DC supply (https://www.bobrick.com/wp-content/uploads/B-2974_td.pdf). B-824/B-828 (counter automatic soap): battery pack 824-241 takes 4 D cells; A/C adapter 3974-57 (https://www.bobrick.com/wp-content/uploads/824_ii.pdf). Most Bobrick models (B-2888, B-4288, B-262, B-2111 etc.) are manual and have no batteries."
+    },
+    "d_indicator_lights": {
+      "status": "partial",
+      "url": "https://www.bobrick.com/wp-content/uploads/B-824_td.pdf",
+      "example": "B-824 TD: solid green LED indicates dispense activity; red blinking LED indicates low battery life. The B-824 troubleshooting guide (https://www.bobrick.com/tsg-b-824/) and bulletin TB-99 instead treat a flashing red LED as a sensor obstruction ('Ensure all obstructions are clear and refer to mounting template 824-307'). The two documents give different meanings for red flashing. Only automatic models have LEDs."
+    },
+    "e_troubleshooting": {
+      "status": "yes",
+      "url": "https://www.bobrick.com/tsg-b-824/",
+      "example": "Dedicated troubleshooting guides exist for automatic soap dispensers: TSG B-824 (web page), TSG-B-868.pdf (B-868/B-865/B-862, bottom housing kit 868-250 for broken USB port), TB-99, TB-111, TB-114, TB-118 (B-95x Fino), and combined install/maintenance/TSG PDF for B-2012/B-2013. Example steps: motor runs but no soap = clogged nozzle tip, remove, clean with warm water, flush whole system; no motor and no LED = confirm power / battery polarity. Not found for manual tissue/towel units."
+    },
+    "f_opening_loading": {
+      "status": "partial",
+      "url": "https://www.bobrick.com/wp-content/uploads/2112_ii.pdf",
+      "example": "Soap: B-2111/B-2112 instruction sheet says insert BobKey (24-17) into filler-top slot, slide latch left, lift top, fill; relock by sliding latch right. B-822 TD: 'To fill from top, unlock cover and remove piston, spout, and supply-tube assembly'; may also be filled by removing container from below lavatory. For tissue/towel cabinets (B-2888, B-4288, B-262) the documents seen describe the tumbler lock and mechanism but explicit step-by-step loading instructions were not found in search results."
+    },
+    "g_installation_mounting": {
+      "status": "yes",
+      "url": "https://www.bobrick.com/wp-content/uploads/B-2888_td.pdf",
+      "example": "B-2888 TD gives mounting heights for the operable part (bottom of dispenser opening): 15 in AFF minimum under ADA, 18 in ICC, 19 in CBC; and fastening per wall type (four sheet-metal screws not furnished, backing required for hollow-core partitions / drywall). B-2111 TD: push buttons 44 in (1120mm) max above finish floor. B-2974 instructions: sensor 7-1/2 in above counter. Mounting template 824-307 referenced for B-824."
+    },
+    "h_manuals_pdf": {
+      "status": "yes",
+      "url": "https://www.bobrick.com/product/b-2888/",
+      "example": "Each product page links PDFs with predictable names: Technical Data (wp-content/uploads/B-2888_td.pdf, B-4288_td.pdf, B-262_td.pdf, B-2111_td.pdf, also _ES/_DE/_FR variants), Installation Instructions (2112_ii.pdf, 824_ii.pdf, 4112_ii.pdf, 29744_ii.pdf), plus BIM/CAD index pages. Whole-line PDFs: Restroom Accessory Catalog, Service and Parts Manual (https://www.bobrick.com/wp-content/uploads/2019/01/Service_and_Parts_Manual.pdf)."
+    },
+    "i_parts_lists": {
+      "status": "yes",
+      "url": "https://www.bobrick.com/wp-content/uploads/2019/01/Service_and_Parts_Manual.pdf",
+      "example": "Service and Parts Manual (table of contents by model number, 'rev 9/22/26' as shown in search) links to per-family CSD parts sheets, e.g. CSD-06176 spindle ordering guide: spindle 4288-9 fits B-2888 and B-4288; CSD-689 (soap, B-824: duckbill housing 824-322, nozzle tip kit 824-210, bottom housing 824-550); CSD-189 (B-2111 parts); CSD-487; CSD-1 (locks and keys). B-822: container 822-95 / 822-45 34-fl oz, soap pump 822-619, nut 822-81, retrofit kit 922-50. B-2111: SureFlo retrofit valve 2111-79. Parts Price List No. 119 (effective Jan 1 2019) is public at https://www.bobrick.com/wp-content/uploads/parts_price_list.pdf."
+    },
+    "j_discontinued_successors": {
+      "status": "partial",
+      "url": "https://www.bobrick.com/wp-content/uploads/Discontinued_alternative_models.pdf",
+      "example": "PDF titled 'Discontinued/Alternate Models' from the January 1, 2020 price list pairs each discontinued model/part with a Bobrick alternate and a Gamco alternate (e.g. row '3944-12 -> 3944-134'; many rows say 'None'). It is dated 2020; a current successor list was not found. CSD-1 also has a legacy table of old lock/key numbers. TowelMate spec mentions ConturaSeries B-4362 as a 'Discontinued Model'."
+    }
+  },
+  "documentation_notes": "Bobrick.com is strongly indexed: product pages (bobrick.com/product/b-XXXX/), technical data PDFs, installation instruction PDFs, parts sheets (CSD-xxx), advisory bulletins (TB-xx), troubleshooting guides (TSG) and the Service and Parts Manual all surfaced in search with readable content, so PDFs are public and crawlable. Direct page fetch of www.bobrick.com was NOT possible from this session (host not on the session's network allowlist), so every statement here comes from search-result text of bobrick.com URLs, not from reading the full documents; exact wording, lock part numbers (search summary gave 388-42 for B-2888 and 288-42 for B-4288 from CSD-1) and the legacy-key table should be re-read from the PDFs before publishing. Known inconsistencies inside Bobrick's own documents: roll diameter 133mm (TD) vs 135mm (product page) for B-2888/B-4288; B-2111 capacity 40-fl oz (product page) vs 30-fl oz (catalog snippet); B-2621 C-fold capacity 150 (TD/product page) vs 200 (guide spec); B-824 red LED = low battery (TD) vs sensor obstruction (TSG); B-824 soap viscosity 1-19,000 cP (TD) vs 100-19,000 cP (troubleshooting bulletin); B-2890 core sizes differ between current product page and an older catalog. There are no manufacturer refill SKUs because Bobrick sells fixtures, not consumables.",
+  "models": [
+    {
+      "model": "B-2888",
+      "name": "ClassicSeries Surface-Mounted Toilet Tissue Dispenser, Satin Finish, Two Rolls",
+      "type": "toilet tissue dispenser (multi-roll, manual, tumbler lock)",
+      "refills": [
+        {"sku": "none (universal)", "name": "Two standard-core toilet tissue rolls up to 5-1/4 in (133mm per TD; 135mm per product page) diameter, 1,800 sheets", "source_url": "https://www.bobrick.com/wp-content/uploads/B-2888_td.pdf"},
+        {"sku": "4288-9 (part, not refill)", "name": "Replacement spindle for B-2888 / B-4288 per spindle ordering guide CSD-06176; key CAT-74 P/N 330-43", "source_url": "https://www.bobrick.com/csd-06176/"}
+      ],
+      "source_url": "https://www.bobrick.com/product/b-2888/"
+    },
+    {
+      "model": "B-4288",
+      "name": "ConturaSeries Surface-Mounted Toilet Tissue Dispenser, Satin Finish, Two Rolls",
+      "type": "toilet tissue dispenser (multi-roll, manual, tumbler lock)",
+      "refills": [
+        {"sku": "none (universal)", "name": "Two standard-core toilet tissue rolls up to 5-1/4 in (133mm TD / 135mm product page) diameter, 1,800 sheets", "source_url": "https://www.bobrick.com/wp-content/uploads/B-4288_td.pdf"},
+        {"sku": "4288-9 (part, not refill)", "name": "Replacement spindle (same as B-2888); key CAT-74 P/N 330-43", "source_url": "https://www.bobrick.com/csd-06176/"}
+      ],
+      "source_url": "https://www.bobrick.com/product/b-4288/"
+    },
+    {
+      "model": "B-2890",
+      "name": "Surface-Mounted Jumbo Toilet Tissue Dispenser, Satin Finish, One Roll",
+      "type": "jumbo-roll toilet tissue dispenser",
+      "refills": [
+        {"sku": "none (universal)", "name": "One 10 in (255mm) diameter jumbo roll; convertible for 3 in (76mm) core rolls, o-rings allow approx 2-1/8 in (55mm) core (older catalog lists different core sizes). Sister model B-2892 holds two 10 in rolls, 3 in core convertible to 2-1/4 in.", "source_url": "https://www.bobrick.com/product/b-2890/"}
+      ],
+      "source_url": "https://www.bobrick.com/wp-content/uploads/B-2890_td.pdf"
+    },
+    {
+      "model": "B-262",
+      "name": "ClassicSeries Surface-Mounted Paper Towel Dispenser, Satin Finish, 525 Multifold Towels",
+      "type": "folded paper towel dispenser (tumbler lock)",
+      "refills": [
+        {"sku": "none (universal)", "name": "400 C-fold or 525 multifold paper towels, 3-1/8 to 3-13/16 in (79-97mm) deep; narrower 2-1/2 to 3-1/8 in towels need TowelMate 262-130. TB-44 real-world range 300-700 multifold.", "source_url": "https://www.bobrick.com/wp-content/uploads/B-262_td.pdf"}
+      ],
+      "source_url": "https://www.bobrick.com/product/b-262/"
+    },
+    {
+      "model": "B-2621",
+      "name": "ClassicSeries Surface-Mounted Paper Towel Dispenser, Knob Latch, Satin Finish, 275 Multifold Towels",
+      "type": "folded paper towel dispenser (knob latch, no key)",
+      "refills": [
+        {"sku": "none (universal)", "name": "150 C-fold or 275 multifold towels (guide spec says 200 C-fold); TB-44 real-world range 140-235 multifold", "source_url": "https://www.bobrick.com/wp-content/uploads/B-2621_td.pdf"}
+      ],
+      "source_url": "https://www.bobrick.com/product/b-2621/"
+    },
+    {
+      "model": "B-3944",
+      "name": "ClassicSeries Recessed Convertible Paper Towel Dispenser / Waste Receptacle",
+      "type": "combination towel dispenser + waste receptacle (accepts modules)",
+      "refills": [
+        {"sku": "none (universal)", "name": "Folded-towel module (3944-152 family): 600 C-fold or 800 multifold towels. Automatic roll-towel module (3944-130 TD): universal standard-core non-perforated rolls up to 8 in wide x 8 in diameter, core 1-1/2 to 2 in, stub roll up to 3-1/2 in diameter. Figures taken from search text of module TDs; verify per module.", "source_url": "https://www.bobrick.com/wp-content/uploads/3944-152_td.pdf"}
+      ],
+      "source_url": "https://www.bobrick.com/wp-content/uploads/3944-130_td.pdf"
+    },
+    {
+      "model": "B-2111",
+      "name": "ClassicSeries Surface-Mounted Vertical Manual Liquid Soap Dispenser, Satin Finish, 40-fl oz",
+      "type": "manual bulk liquid soap dispenser (wall)",
+      "refills": [
+        {"sku": "none (bulk soap)", "name": "Commercially marketed all-purpose liquid hand soaps; chloride-free, pH-neutral only; non-iodine; no alcohol-based sanitizers. Opens with BobKey 24-17. Parts sheet CSD-189; retrofit valve 2111-79.", "source_url": "https://www.bobrick.com/wp-content/uploads/B-2111_td.pdf"}
+      ],
+      "source_url": "https://www.bobrick.com/product/b-2111/"
+    },
+    {
+      "model": "B-2112",
+      "name": "ClassicSeries Surface-Mounted Horizontal Manual Liquid Soap Dispenser, Satin Finish, 40-fl oz",
+      "type": "manual bulk liquid soap dispenser (wall)",
+      "refills": [
+        {"sku": "none (bulk soap)", "name": "Chloride-free, pH-neutral liquid soaps; filler-top opened with BobKey 24-17 (slide latch left, lift, fill)", "source_url": "https://www.bobrick.com/wp-content/uploads/2112_ii.pdf"}
+      ],
+      "source_url": "https://www.bobrick.com/product/b-2112/"
+    },
+    {
+      "model": "B-822",
+      "name": "Counter-Mounted Manual Top-Fill Liquid Soap Dispenser, 4 in Spout, Polished, 34-fl oz",
+      "type": "manual lavatory/counter-mounted soap dispenser",
+      "refills": [
+        {"sku": "none (bulk soap)", "name": "All-purpose hand soaps; guide spec lists hand soaps, lotion soaps, synthetic detergents, antibacterial soaps containing PCMX or Triclosan; no alcohol sanitizers. Parts: 34-fl oz container 822-95 / 822-45, pump 822-619, nut 822-81, retrofit kit 922-50.", "source_url": "https://www.bobrick.com/wp-content/uploads/B-822_td.pdf"}
+      ],
+      "source_url": "https://www.bobrick.com/product/b-822/"
+    },
+    {
+      "model": "B-824",
+      "name": "SureFlo Counter-Mounted Automatic Top-Fill Liquid Soap Dispenser",
+      "type": "automatic bulk soap dispenser (4 D cells or AC adapter)",
+      "refills": [
+        {"sku": "none (bulk soap)", "name": "Bulk liquid soap with viscosity 1-19,000 cP per TD (troubleshooting bulletin says 100-19,000 cP). Parts: battery pack 824-241 (4 D cells), AC adapter 3974-57, nozzle tip kit 824-210, duckbill housing 824-322.", "source_url": "https://www.bobrick.com/wp-content/uploads/B-824_td.pdf"}
+      ],
+      "source_url": "https://www.bobrick.com/wp-content/uploads/824_ii.pdf"
+    }
+  ],
+  "amazon": {
+    "dispensers": "Listed. Search shows several amazon.com product pages each for B-2888, B-4288, B-2111 and B-262 (multiple duplicate listings per model, plus third-party bundles such as 'B-2888 with grab bar'). At least one B-2888 page and one B-262 page showed 'Currently unavailable' in search text. Seller type (first-party vs third-party) cannot be determined from search results; duplicate listings and bundles suggest mostly third-party resellers.",
+    "refills": "No Bobrick-branded consumable refills exist (units take generic rolls, folded towels and bulk soap). What Amazon shows instead is replacement PARTS: Bobrick-branded spindle (4288-9), 34 oz replacement bottle 822-95, bottle cap 822-94, SureFlo retrofit valve 2111-79, replacement lock and key 288-122; plus many aftermarket spindle multi-packs (2-pack, 6-pack) 'compatible with B-2888, B-4288, B-4388'.",
+    "keys": "Heavily listed. One Bobrick-branded listing ('Bobrick Cat 74 Key for Towel Dispensers, Gold', B-330-43) plus many aftermarket CAT-74 / 330-43 key packs in 1, 2, 5, 6, 10, 12 and 20 packs from brands such as Robby's Cloud, Mellbree, KLIVYA, TCINDRR. Compatibility claims are the sellers' own ('90% of Bobrick paper dispensers').",
+    "examples": [
+      {"title": "Bobrick Cat 74 Key for Towel Dispensers, Gold", "url": "https://www.amazon.com/Bobrick-B-330-43/dp/B012BA14LU"},
+      {"title": "for Your Janitor Bobrick Cat-74 Dispenser Key - 12 Pack of Keys", "url": "https://www.amazon.com/Your-Janitor-Bobrick-Cat-74-Dispenser/dp/B01LY8FHI6"},
+      {"title": "Dispenser Key Replacement for Bobrick CAT 74 - Model 330-43 CAT 74 Key (6 Pack)", "url": "https://www.amazon.com/Dispenser-Key-Replacement-Bobrick-CAT/dp/B0D385NQ9T"},
+      {"title": "Mellbree CAT74 Dispenser Key for Bobrick Toilet Paper Towel 10-Pack", "url": "https://www.amazon.com/Dispenser-Bobrick-10-Pack-Compatible-Janitor/dp/B0C9ZRCV9H"},
+      {"title": "Bobrick 2888 Stainless Steel Two-Roll Tissue Dispenser, 6 1/4w x 6d x 11h", "url": "https://www.amazon.com/Stainless-Steel-Dispenser-MLTI-RL-HOLDS/dp/B0044A076O"},
+      {"title": "Bobrick Washroom 2-roll Steel Bath Tissue Dispenser, 6.5 x 6.5 x 11.5, Satin, Stainless Steel", "url": "https://www.amazon.com/Bobrick-Classic-Surface-Mounted-Multi-Roll-Dispenser/dp/B003T1M2BW"},
+      {"title": "Bobrick ConturaSeries Surface Mounted Multi-Roll Tissue Dispenser - B-4288", "url": "https://www.amazon.com/Bobrick-ConturaSeries-Surface-Mounted-Multi-Roll-Toilet/dp/B00H0OI312"},
+      {"title": "Bobrick Replacement Spindle for Classic/ConturaSeries Dispensers B-2888, B-4388, B-4288, Black", "url": "https://www.amazon.com/Bobrick-Replacement-Spindle-BOB-4288-9/dp/B00ZA1ZB58"},
+      {"title": "2 Pack B-2888 B-4288 B-4388 B-4288-9 Toilet Paper Holder Roller Spindle (aftermarket)", "url": "https://www.amazon.com/B-2888-Replacement-Compatible-Dispensers-Dispensers-2/dp/B0DYV8W27T"},
+      {"title": "Bobrick 288-122 Toilet Tissue Dispenser Replacement Lock & Key", "url": "https://www.amazon.com/clp/B00C620XTS"},
+      {"title": "Bobrick 211179 SureFlo Retrofit Valve, Liquid Soap, Stainless Steel", "url": "https://amazon.com/Bobrick-B-2111-79-SureFlo-Retrofit-Valve/dp/B07L3SHVDF"},
+      {"title": "Bobrick 34 Oz. Replacement Soap Dispenser Bottle (822-95)", "url": "https://www.amazon.com/Bobrick-822-95-Replacement-Bottle-Dispenser/dp/B000LET9KW"},
+      {"title": "BOBRICK 2111 ClassicSeries Stainless Steel Surface-Mounted Soap Dispenser, Satin Finish, 40 fl. oz.", "url": "https://www.amazon.com/clp/B0CW9M2WRW"},
+      {"title": "Bobrick B-262 - ClassicSeries Surface-Mounted Paper Towel Dispenser", "url": "https://www.amazon.com/Bobrick-B-262-ClassicSeries%C2%AE-Surface-Mounted-Dispenser/dp/B0HNRDBQK2"}
+    ],
+    "caveats": "All Amazon information is from search-engine results restricted to amazon.com, not from loading Amazon pages. No ASIN, price, stock status, pack size or seller identity is verified. Prices seen in search text (e.g. B-4288 $104.83, B-2111 $39.50-$52) are snapshots of unknown date. Part 288-122 lock/key and its model fit were not confirmed against Bobrick documentation."
+  },
+  "competition": [
+    {
+      "query": "bobrick b-2888",
+      "results": [
+        {"domain": "bobrick.com", "type": "manufacturer", "note": "Restroom Accessory Catalog PDF and B-2888 technical data PDF (Spanish variant) rank at/near top; product page bobrick.com/product/b-2888/ also indexed"},
+        {"domain": "build.com / fergusonhome.com / ferguson.com", "type": "distributor", "note": "product listings"},
+        {"domain": "zoro.com", "type": "distributor", "note": "product listing, marked discontinued at Zoro"},
+        {"domain": "partstown.com", "type": "distributor", "note": "parts-style listing BBKB-2888, says replaced by BBK2888 (their own SKU)"},
+        {"domain": "wasserstrom.com, gofoodservice.com, guestsupply.com, ccpdirect.com, americanlocksets.com, newtondistributing.com, restaurantpartsdirect.com", "type": "distributor", "note": "product listings"},
+        {"domain": "archiexpo.com", "type": "marketplace", "note": "catalog listing"},
+        {"domain": "ebay.de", "type": "marketplace", "note": "listing"},
+        {"domain": "sustainablesupply.com / totalrestroom.com", "type": "distributor", "note": "Bobrick repair parts collections and an ADA info page; not model-specific reference"}
+      ],
+      "reference_site_present": "no"
+    },
+    {
+      "query": "bobrick key cat 74",
+      "results": [
+        {"domain": "imperialdade.com", "type": "distributor", "note": "Cat 74 key product listing (330-43)"},
+        {"domain": "ebay.de / ebay.com", "type": "marketplace", "note": "multiple 2/4/6-pack key listings"},
+        {"domain": "zoro.com", "type": "distributor", "note": "key listing, sold in multiples of 4"},
+        {"domain": "mms.mckesson.com", "type": "distributor", "note": "key listing"},
+        {"domain": "easykeys.com", "type": "distributor", "note": "'Bobrick CAT74 Replacement Keys' category page"},
+        {"domain": "clksupplies.com", "type": "distributor", "note": "precut aftermarket key BD974"},
+        {"domain": "partstown.com", "type": "distributor", "note": "BBKB-330-43 listing"},
+        {"domain": "newegg.com", "type": "marketplace", "note": "listing"},
+        {"domain": "bobrick.com", "type": "manufacturer", "note": "Replacement Parts page (?p=3991) and CSD-1 lock/key ordering guide PDF: the only model-level key reference seen, and it is the manufacturer's own"}
+      ],
+      "reference_site_present": "no"
+    },
+    {
+      "query": "bobrick soap dispenser parts",
+      "results": [
+        {"domain": "webstaurantstore.com (argo.)", "type": "distributor", "note": "soap dispenser parts category"},
+        {"domain": "zoro.com", "type": "distributor", "note": "B-40 and B-822 bottle listings"},
+        {"domain": "partstown.com", "type": "distributor", "note": "per-part listings (BBKB-40, BBK830-359)"},
+        {"domain": "bobrick.com", "type": "manufacturer", "note": "TSG-B-868 troubleshooting PDF, B-878 product page, facility-manager page pointing to replacement parts"},
+        {"domain": "sustainablesupply.com", "type": "distributor", "note": "Bobrick repair parts / soap dispenser collections (several pages)"},
+        {"domain": "totalrestroom.com", "type": "distributor", "note": "Bobrick repair parts collection, claims OEM-only"},
+        {"domain": "partsfe.com", "type": "distributor", "note": "Bobrick parts page with generic FAQ text (unsourced)"},
+        {"domain": "wasserstrom.com", "type": "distributor", "note": "822-81 nut for B-822"},
+        {"domain": "absupply.net", "type": "distributor", "note": "brand page"},
+        {"domain": "cdn.shopify.com", "type": "distributor", "note": "hosted copy of a Bobrick B-823 installation manual"}
+      ],
+      "reference_site_present": "no"
+    },
+    {
+      "query": "bobrick b-4288",
+      "results": [
+        {"domain": "bobrick.com", "type": "manufacturer", "note": "Restroom Accessory Catalog PDF, international catalogue PDF; product page and B-4288_td.pdf indexed"},
+        {"domain": "webstaurantstore.com", "type": "distributor", "note": "product listing"},
+        {"domain": "ebay.com / ebay.de", "type": "marketplace", "note": "listings"},
+        {"domain": "katom.com, gofoodservice.com, supplyhouse.com, cookandboardman.com, prodryers.com, berls.com, americanlocksets.com, newtondistributing.com, bluedogink.com, absupply.net, ardente.com", "type": "distributor", "note": "product listings"},
+        {"domain": "partstown.com", "type": "distributor", "note": "BBKB-4288 listing"},
+        {"domain": "source.thenbs.com", "type": "independent reference site", "note": "UK specifier database entry (spec data, not compatibility/troubleshooting)"},
+        {"domain": "manualmachine.com", "type": "independent reference site", "note": "generic manual-mirror site hosting 'Bobrick B-4288 Specifications'; not a compatibility lookup"}
+      ],
+      "reference_site_present": "no"
+    }
+  ],
+  "risks": [
+    "No refill SKUs: Bobrick fixtures are universal (generic rolls, folded towels, bulk soap), so the site's core 'manufacturer-named refill per model' structure does not apply; pages would have to be built around stated dimensions/soap types, keys and parts instead.",
+    "Search demand is for parts and keys (CAT-74 key 330-43, spindle 4288-9, B-822 bottle/pump, 2111-79 valve), and those SERPs are saturated with distributors, eBay and Amazon aftermarket listings.",
+    "Bobrick's own site already ranks with product pages, technical data PDFs, a Replacement Parts page and the CSD-1 key guide, so the manufacturer itself is the main competing reference.",
+    "Manufacturer documents contradict each other on several figures (roll diameter 133 vs 135mm, B-2111 capacity 40 vs 30 fl oz, B-2621 C-fold 150 vs 200, B-824 red LED meaning, B-824 viscosity range, B-2890 core sizes); each needs a decision on which document to cite.",
+    "Key coverage is 'most', not all: exceptions include vendor coin boxes (352-112), CAT-118 high-security (352-122), BobKey 24-17 for soap filler-tops, knob-latch models with no key (B-2621) and a legacy table of older locks. A per-model key claim must be read from CSD-1, which could not be opened in this session.",
+    "Batteries, LEDs and troubleshooting exist only for a small set of automatic models (B-824/B-828, B-2012/B-2013, B-2974, B-86x); the high-demand models (B-2888, B-4288) have none of these attributes.",
+    "bobrick.com could not be fetched from this session (network allowlist), so all manufacturer facts are from search-result text and are unverified against the full PDFs.",
+    "Discontinued/successor data on bobrick.com is a 2020 price-list PDF; no current list found.",
+    "Amazon data is search-result presence only; many duplicate and aftermarket listings, some showing 'Currently unavailable'."
+  ],
+  "searches_used": 23
+}

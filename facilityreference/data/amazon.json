@@ -1,0 +1,6 @@
+{
+  "associate_tag": null,
+  "links_active": false,
+  "note": "No ASIN is recorded until someone has opened the Amazon listing and confirmed the title, the manufacturer article number and the pack size against the case quantity in refills.json. Status values: unverified, candidate (seen but not confirmed; never rendered), verified.",
+  "products": {}
+}

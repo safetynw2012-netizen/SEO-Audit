@@ -1,0 +1,710 @@
+{
+  "dispensers": [
+    {
+      "article": "5510282",
+      "name": "Tork Matic Paper Hand Towel Roll Dispenser Black H1",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5510282",
+      "color": "Black",
+      "system_code_on_page": "H1",
+      "works_with": [
+        {
+          "article": "290095",
+          "name": "Tork Advanced Soft Matic Hand Towel Roll, 1-Ply",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5510282"
+        },
+        {
+          "article": "290096",
+          "name": "Tork Premium Soft Matic Hand Towel Roll, 2-Ply",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5510282"
+        },
+        {
+          "article": "290088",
+          "name": "Tork Universal Matic Hand Towel Roll, 1-Py [sic]",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290088"
+        },
+        {
+          "article": "290094",
+          "name": "Tork Premium Extra Soft Matic Hand Towel Roll",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290094"
+        }
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": {
+        "text": "No numeric capacity on the page; says only 'high capacity: less maintenance and reduced risk of paper shortage'. Suited to medium-traffic areas such as office buildings.",
+        "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5510282"
+      },
+      "dimensions": {
+        "text": "Height 14.65 in, Width 13.20 in, Depth 8.10 in; plastic",
+        "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5510282"
+      },
+      "mounting": null,
+      "lock_or_key": null,
+      "indicator": {
+        "text": "Comes with a refill indicator and a viewing window. ADA compliant.",
+        "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5510282"
+      },
+      "documents": [],
+      "notes": "Dispenser-page 'Works with' was reported once as 290095 + 290096 only, once as empty. 290095's page also lists 5510282 (confirms that pair from both sides). 290088 and 290094 are from the refill pages only. The lead list (290088, 290089, 290092A, 290094, 290095, 290096) was NOT re-confirmed as a single list: 290089 and 290092A have no US-page evidence against 5510282 in this run."
+    },
+    {
+      "article": "5510202",
+      "name": "Tork Matic Paper Hand Towel Roll Dispenser White H1",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5510202",
+      "color": "White",
+      "system_code_on_page": "H1",
+      "works_with": [
+        {
+          "article": "290095",
+          "name": "Tork Advanced Soft Matic Hand Towel Roll, 1-Ply",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5510202"
+        },
+        {
+          "article": "290096",
+          "name": "Tork Premium Soft Matic Hand Towel Roll, 2-Ply",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5510202"
+        },
+        {
+          "article": "290089",
+          "name": "Tork Universal Matic Hand Towel Roll, 1-Ply",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290089"
+        },
+        {
+          "article": "290094",
+          "name": "Tork Premium Extra Soft Matic Hand Towel Roll",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290094"
+        }
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": null,
+      "dimensions": {
+        "text": "Height 14.65 in, Width 13.20 in, Depth 8.10 in; plastic",
+        "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5510202"
+      },
+      "mounting": null,
+      "lock_or_key": null,
+      "indicator": {
+        "text": "Comes with a refill indicator and a viewing window. ADA compliant.",
+        "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5510202"
+      },
+      "documents": [],
+      "notes": "Dispenser-page 'Works with' reported as 290095 + 290096 only. 290095's page also lists 5510202. A footnote on the 5510202 page says 'used with Tork refill articles 290016, 290059 and 290067' (a test footnote, separate from 'Works with'; those are not among the six US refills here). 290089 and 290094 come from the refill pages only. 290088 and 290092A: no US-page evidence against 5510202."
+    },
+    {
+      "article": "5511284",
+      "name": "Tork Matic Automatic Hand Towel Roll Dispenser Black H1",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5511284",
+      "color": "Black",
+      "system_code_on_page": "H1",
+      "works_with": [
+        {
+          "article": "290088",
+          "name": "Tork Universal Matic Hand Towel Roll, 1-Py [sic]",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5511284"
+        },
+        {
+          "article": "290089",
+          "name": "Tork Universal Matic Hand Towel Roll, 1-Ply",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5511284"
+        },
+        {
+          "article": "290096",
+          "name": "Tork Premium Soft Matic Hand Towel Roll, 2-Ply",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290096"
+        },
+        {
+          "article": "290094",
+          "name": "Tork Premium Extra Soft Matic Hand Towel Roll",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290094"
+        }
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": {
+        "text": "Battery powered, sensor operated. Duracell MN1300DBK 1.5V alkaline batteries; battery rated for up to 6 years; dispenses more than 220,000 towels per battery set. Battery quantity not stated in results.",
+        "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5511284"
+      },
+      "power_accessory": {
+        "text": "AC Power Adapter 351004 lists 5511284 as compatible (wall-plug option for Elevation-design Tork Matic and PeakServe dispensers in black and white).",
+        "source_url": "https://www.torkglobal.com/us/en/product/351004"
+      },
+      "capacity": null,
+      "dimensions": {
+        "text": "16.14 in x 9.84 in x 15.35 in, net weight 8.05 lb. One result labelled these Height/Width/Depth; another (for the white twin) found the labels unclear (Width 16.14, Length 9.84, third unlabelled) - likely packaging figures. Treat axis labels as unverified.",
+        "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5511284"
+      },
+      "mounting": null,
+      "lock_or_key": null,
+      "indicator": {
+        "text": "Refill indicator and viewing window (one result attributed this to the 5511284 page; a later result could not confirm it for the black model). No battery/LED light detail found.",
+        "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5511284"
+      },
+      "documents": [],
+      "notes": "Dispenser-page 'Works with' reported as 290088 + 290089 only. 290088's page also lists it (both sides). 290096 page's compatible-products section lists 'Tork Matic Automatic Hand Towel Roll Dispenser Black H1'. 290094 from refill page only. 290095 and 290092A: no US-page evidence against 5511284."
+    },
+    {
+      "article": "5511204",
+      "name": "Tork Matic Automatic Hand Towel Roll Dispenser - White",
+      "url": "https://www.torkglobal.com/US/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5511204",
+      "color": "White",
+      "system_code_on_page": "H1",
+      "works_with": [
+        {
+          "article": "290089",
+          "name": "Tork Universal Matic Hand Towel Roll, 1-Ply",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290089"
+        },
+        {
+          "article": "290095",
+          "name": "Tork Advanced Soft Matic Hand Towel Roll, 1-Ply",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290095"
+        },
+        {
+          "article": "290094",
+          "name": "Tork Premium Extra Soft Matic Hand Towel Roll",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290094"
+        },
+        {
+          "article": "290088",
+          "name": "Tork Universal Matic Hand Towel Roll, 1-Py [sic]",
+          "source_url": "https://www.torkglobal.com/US/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5511204"
+        }
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": {
+        "text": "One set of batteries lasts up to 6 years; footnote: using refill 290095, with Duracell MN1300DBK 1.5V alkaline batteries, dispensing 18 rolls 900 feet per year. Over 220,000 towels per battery set. Battery quantity not stated in results.",
+        "source_url": "https://www.torkglobal.com/US/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5511204"
+      },
+      "power_accessory": {
+        "text": "AC Power Adapter 351004 lists 5511204 as compatible.",
+        "source_url": "https://www.torkglobal.com/us/en/product/351004"
+      },
+      "capacity": null,
+      "dimensions": {
+        "text": "16.14 in, 9.84 in, 15.35 in - labels unclear in the result (Width 16.14, Length 9.84, third unlabelled); likely packaging figures. Plastic.",
+        "source_url": "https://www.torkglobal.com/US/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5511204"
+      },
+      "mounting": null,
+      "lock_or_key": null,
+      "indicator": {
+        "text": "Refill indicator and viewing window.",
+        "source_url": "https://www.torkglobal.com/US/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5511204"
+      },
+      "documents": [],
+      "notes": "System H1 hand towel roll, universal quality. Page footnote for the '99.99% jam-free' claim: 'Used with Tork Refill Articles 290088, 290089 290095' - this is a test footnote; one result said the page has no 'Works with' section at all, others said it lists 290088/290089, and single results said it lists 290094 and 290096 (unrepeated). 290088 here rests on the dispenser page (footnote/compatible list); 290089, 290095, 290094 rest on the refill pages' 'Works with' lists. 290096 and 290092A: not reliably evidenced."
+    },
+    {
+      "article": "461002",
+      "name": "Tork Matic Hand Towel Dispenser",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/461002",
+      "color": "Gently brushed stainless steel (Tork Image line)",
+      "system_code_on_page": "H1",
+      "works_with": [
+        {
+          "article": "290095",
+          "name": "Tork Advanced Soft Matic Hand Towel Roll, 1-Ply",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290095"
+        },
+        {
+          "article": "290096",
+          "name": "Tork Premium Soft Matic Hand Towel Roll, 2-Ply",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290096"
+        },
+        {
+          "article": "290094",
+          "name": "Tork Premium Extra Soft Matic Hand Towel Roll",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290094"
+        }
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": null,
+      "dimensions": {
+        "text": "Height 15.75 in, Width 13.58 in, Depth 8.07 in; metal/plastic; net weight 8.15 lb",
+        "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/461002"
+      },
+      "mounting": null,
+      "lock_or_key": null,
+      "indicator": {
+        "text": "Viewing windows show when to refill / for checking refill level. ADA compliant.",
+        "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/461002"
+      },
+      "documents": [],
+      "notes": "Manual, one-at-a-time roll towel dispenser. The dispenser page's own 'Works with' block was reported empty/system-only (H1, Universal quality) in two results; single results said it lists 290095 and 290096. Compatibility recorded here rests on the refill pages: 290095 'Works with' lists 461002; 290096 lists 461002 under 'Compatible products'; 290094 'Works with' lists 461002. 290088/290089/290092A: no US-page evidence (290089 pairing seen only on the Canadian site, ignored)."
+    },
+    {
+      "article": "461022",
+      "name": "Tork Matic Hand Towel Dispenser - Recessed",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/461022",
+      "color": "Stainless steel",
+      "system_code_on_page": "H1",
+      "works_with": [
+        {
+          "article": "290092A",
+          "name": "Tork Advanced Matic Hand Towel Roll, 2-Ply",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/461022"
+        },
+        {
+          "article": "290089",
+          "name": "Tork Universal Matic Hand Towel Roll, 1-Ply",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290089"
+        },
+        {
+          "article": "290094",
+          "name": "Tork Premium Extra Soft Matic Hand Towel Roll",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290094"
+        }
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": null,
+      "dimensions": {
+        "text": "Height 26.97 in, Width 17.64 in, Depth 7.87 in; net weight 15.21 lb",
+        "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/461022"
+      },
+      "mounting": {
+        "text": "Recessed model. Recessed frame 309051 is sold separately: 'Order 461022 and 461222 for a complete high-capacity hardwound roll towel system'.",
+        "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/309051"
+      },
+      "lock_or_key": {
+        "text": "No lock stated on the 461022 page. The companion frame 309051's waste receptacle is secured to the frame with a tumbler lock (applies to the accessory, not the dispenser).",
+        "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/309051"
+      },
+      "indicator": null,
+      "documents": [],
+      "notes": "Page footnote: 99.9% jam-free figure measured with refill articles 290016, 290059 and 290067 (test footnote, not a 'Works with' list)."
+    },
+    {
+      "article": "461222",
+      "name": "Tork Matic Hand Towel Dispenser Recessed - with Intuition Sensor",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/461222",
+      "color": "Stainless steel look (metal/plastic)",
+      "system_code_on_page": "H1",
+      "works_with": [
+        {
+          "article": "290092A",
+          "name": "Tork Advanced Matic Hand Towel Roll, 2-Ply",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/461222"
+        }
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": {
+        "text": "AC Power Adapter for Tork Matic Dispenser with Intuition Sensor, article 551103, lists 461222 as compatible.",
+        "source_url": "https://www.torkglobal.com/us/en/product/551103"
+      },
+      "capacity": null,
+      "dimensions": {
+        "text": "Height 27 in, Width 18 in, Depth 8 in (packaging data shows height 27.01 in); metal/plastic",
+        "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/461222"
+      },
+      "mounting": {
+        "text": "In-wall recessed unit with touch-free sensor that adapts an existing in-wall dispenser. Recessed frame 309051 sold separately.",
+        "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/461222"
+      },
+      "lock_or_key": null,
+      "indicator": {
+        "text": "LED refill indicator that shows when a new refill is close to being needed (attributed to 461222 in one result and to 461223 in another).",
+        "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/461222"
+      },
+      "documents": [],
+      "notes": "System H1, quality Universal; ADA compliant; Tork Vision Cleaning enabled. Same page also served at https://www.torkglobal.com/us/en/product/dispenser/paper-towel/paper-towel-roll/461222 and titled 'Tork Matic Paper Hand Towel Roll Dispenser with Intuition Sensor Stainless Steel H1' on the /US/ URL. 'Works with' was empty in two results; one result said it lists 290092A (and noted the page labels 290092A inconsistently as Universal 1-ply in one place, Advanced 2-ply in another). Battery type/life not found."
+    },
+    {
+      "article": "461223",
+      "name": "Tork Matic Hand Towel Dispenser",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/461223",
+      "color": "Stainless steel look (metal/plastic)",
+      "system_code_on_page": "H1",
+      "works_with": [
+        {
+          "article": "290088",
+          "name": "Tork Universal Matic Hand Towel Roll, 1-Py [sic]",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/461223"
+        },
+        {
+          "article": "290089",
+          "name": "Tork Universal Matic Hand Towel Roll, 1-Ply",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/461223"
+        }
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": {
+        "text": "AC Power Adapter 551103 lists 461223 as compatible.",
+        "source_url": "https://www.torkglobal.com/us/en/product/551103"
+      },
+      "capacity": null,
+      "dimensions": {
+        "text": "Height 20.55 in, Width 17.64 in, Depth 7.87 in; net weight 14.99 lb (single-unit carton shows the same 20.55 x 17.64 x 7.87 figures)",
+        "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/461223"
+      },
+      "mounting": {
+        "text": "Semi-recessed design, ADA compliant.",
+        "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/461223"
+      },
+      "lock_or_key": null,
+      "indicator": {
+        "text": "LED refill indicator that shows when a new refill is close to being needed; adjustable towel length.",
+        "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/461223"
+      },
+      "documents": [],
+      "notes": "'Works with' was empty in one result and listed 290088 + 290089 in another. Battery type/life not stated in results."
+    }
+  ],
+  "refills": [
+    {
+      "article": "290088",
+      "name": "Tork Universal Matic Hand Towel Roll, 1-Py [sic]",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290088",
+      "system_code_on_page": "H1",
+      "units_per_case": 6,
+      "unit_label": "rolls",
+      "per_unit": {
+        "text": "700 ft per roll, 7.68 in roll width; 884 towels/roll in the Tork Matic, 1,050 towels/roll with Intuition 8\" setting; embossed",
+        "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290088"
+      },
+      "ply": 1,
+      "works_with_dispensers": [
+        {
+          "article": "5510282",
+          "name": "Tork Matic Paper Hand Towel Roll Dispenser Black H1",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290088"
+        },
+        {
+          "article": "5511284",
+          "name": "Tork Matic Automatic Hand Towel Roll Dispenser Black H1",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290088"
+        }
+      ],
+      "notes": "Page text: designed for Tork Elevation Matic hand towel roll dispensers. One result said the page's 'Works with' names only the H1 system with no dispenser models; two others said it lists 5510282 and 5511284. Dispenser-side listings of 290088: 5511284 page, 461223 page, 5511204 page (footnote)."
+    },
+    {
+      "article": "290089",
+      "name": "Tork Universal Matic Hand Towel Roll, 1-Ply",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290089",
+      "system_code_on_page": "H1",
+      "units_per_case": 6,
+      "unit_label": "rolls",
+      "per_unit": {
+        "text": "700 ft per roll, 7.68 in roll width, 7.30 in roll diameter, 1.50 in core inner diameter; 884 towels/roll in the Tork Matic, 1,050 with Intuition 8\" setting; pallet 330 rolls (55 cartons)",
+        "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290089"
+      },
+      "ply": 1,
+      "works_with_dispensers": [
+        {
+          "article": "5510202",
+          "name": "Tork Matic Paper Hand Towel Roll Dispenser White H1",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290089"
+        },
+        {
+          "article": "5511204",
+          "name": "Tork Matic Automatic Hand Towel Roll Dispenser - White",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290089"
+        },
+        {
+          "article": "461022",
+          "name": "Tork Matic Hand Towel Dispenser - Recessed",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290089"
+        }
+      ],
+      "notes": "Each of the three dispensers was reported by a different single result; a fourth result said the 'Works with' block names only the H1 system. Dispenser-side listings of 290089: 5511284 page, 461223 page, 5511204 page (footnote)."
+    },
+    {
+      "article": "290092A",
+      "name": "Tork Advanced Matic Hand Towel Roll, 2-Ply",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290092A",
+      "system_code_on_page": "H1",
+      "units_per_case": 6,
+      "unit_label": "rolls",
+      "per_unit": {
+        "text": "525 ft per roll, 7.80 in roll width, 7.30 in roll diameter, 1.50 in core inner diameter; towels per roll NOT stated in results; pallet 330 rolls (55 cartons)",
+        "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290092A"
+      },
+      "ply": 2,
+      "works_with_dispensers": [],
+      "notes": "No dispenser list surfaced from the refill page itself (text says only 'designed specifically for the Tork Elevation Matic Hand Towel Roll Dispensers'). Dispenser-side: 461022 and 461222 pages list 290092A under 'Works with'."
+    },
+    {
+      "article": "290094",
+      "name": "Tork Premium Extra Soft Matic Hand Towel Roll",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290094",
+      "system_code_on_page": "H1",
+      "units_per_case": 6,
+      "unit_label": "rolls",
+      "per_unit": {
+        "text": "Roll length reported as 300 ft, 7.70 in roll width, 7.30 in roll diameter, 1.51 in core inner diameter; white, embossed; towels per roll NOT stated in results",
+        "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290094"
+      },
+      "ply": 2,
+      "works_with_dispensers": [
+        {
+          "article": "461002",
+          "name": "Tork Matic Hand Towel Dispenser",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290094"
+        },
+        {
+          "article": "461022",
+          "name": "Tork Matic Hand Towel Dispenser - Recessed",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290094"
+        },
+        {
+          "article": "5510202",
+          "name": "Tork Matic Paper Hand Towel Roll Dispenser White H1",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290094"
+        },
+        {
+          "article": "5510282",
+          "name": "Tork Matic Paper Hand Towel Roll Dispenser Black H1",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290094"
+        },
+        {
+          "article": "5511204",
+          "name": "Tork Matic Automatic Hand Towel Roll Dispenser - White",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290094"
+        },
+        {
+          "article": "5511284",
+          "name": "Tork Matic Automatic Hand Towel Roll Dispenser Black H1",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290094"
+        }
+      ],
+      "notes": "The six-dispenser list comes from one result whose query named those article numbers, so treat as medium confidence. 300 ft is as reported; it is short next to the 525-900 ft of the sibling rolls and worth a manual check."
+    },
+    {
+      "article": "290095",
+      "name": "Tork Advanced Soft Matic Hand Towel Roll, 1-Ply",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290095",
+      "system_code_on_page": "H1",
+      "units_per_case": 6,
+      "unit_label": "rolls",
+      "per_unit": {
+        "text": "900 ft per roll, 7.68 in roll width; 1,136 towels/roll in the Tork Matic, 1,350 towels/roll with Intuition 8\" setting; pallet 330 rolls (55 cartons)",
+        "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290095"
+      },
+      "ply": 1,
+      "works_with_dispensers": [
+        {
+          "article": "5510282",
+          "name": "Tork Matic Paper Hand Towel Roll Dispenser Black H1",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290095"
+        },
+        {
+          "article": "461002",
+          "name": "Tork Matic Hand Towel Dispenser",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290095"
+        },
+        {
+          "article": "5511204",
+          "name": "Tork Matic Automatic Hand Towel Roll Dispenser - White",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290095"
+        },
+        {
+          "article": "5510202",
+          "name": "Tork Matic Paper Hand Towel Roll Dispenser White H1",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290095"
+        }
+      ],
+      "notes": "Best-corroborated refill: 5510282, 5510202 pairs confirmed from both dispenser and refill pages; 461002 and 5511204 repeated across several results."
+    },
+    {
+      "article": "290096",
+      "name": "Tork Premium Soft Matic Hand Towel Roll, 2-Ply",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290096",
+      "system_code_on_page": "H1",
+      "units_per_case": 6,
+      "unit_label": "rolls",
+      "per_unit": {
+        "text": "575 ft per roll, 7.70 in roll width, 7.30 in roll diameter; 726 towels/roll in the Tork Matic, 862 towels/roll with Intuition 8\" setting",
+        "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290096"
+      },
+      "ply": 2,
+      "works_with_dispensers": [
+        {
+          "article": "5511284",
+          "name": "Tork Matic Automatic Hand Towel Roll Dispenser Black H1",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290096"
+        },
+        {
+          "article": "461002",
+          "name": "Tork Matic Hand Towel Dispenser",
+          "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290096"
+        }
+      ],
+      "notes": "Same article also served at https://www.torkglobal.com/us/en/product/290096 under the title 'Tork Matic Soft Hand Towel Roll White with Blue Leaf H1'. Dispensers appear under a 'Compatible products' section. Dispenser-side: 5510282 and 5510202 pages list 290096 under 'Works with'."
+    }
+  ],
+  "guides": [
+    {
+      "url": "https://www.torkglobal.com/us/en/about/blog/how-to-open-a-tork-paper-hand-towel-dispenser-without-a-key",
+      "title": "How to open a Tork paper hand towel dispenser without a key",
+      "facts": [
+        {
+          "topic": "key",
+          "applies_to": "Tork paper hand towel dispensers (general)",
+          "text": "The page gives no keyless bypass. It advises patience and says to refrain from forcing locks or trying to disassemble the dispenser, especially the locking mechanism."
+        },
+        {
+          "topic": "key",
+          "applies_to": "Tork touchless (sensor) hand towel dispensers",
+          "text": "If you try to force your way into a touchless dispenser you could damage the sensors, which may result in having to replace the whole dispenser."
+        },
+        {
+          "topic": "key",
+          "applies_to": "Tork paper hand towel dispensers (general)",
+          "text": "If the key is lost, use the key you might have from other Tork dispensers in your facility."
+        }
+      ]
+    },
+    {
+      "url": "https://www.torkglobal.com/us/en/about/blog/how-to-open-and-maintain-a-paper-towel-dispenser",
+      "title": "How to Open and Maintain a Paper Towel Dispenser",
+      "facts": [
+        {
+          "topic": "opening",
+          "applies_to": "Tork paper towel dispensers (general)",
+          "text": "Tork paper towel dispensers have two different opening methods: the key method and the push-button method."
+        },
+        {
+          "topic": "opening",
+          "applies_to": "Tork paper towel dispensers (general)",
+          "text": "Key method (keeps the unit locked): insert the dispenser key into the unit's keyhole and turn it clockwise to open. To close, turn the key back to its original position."
+        },
+        {
+          "topic": "opening",
+          "applies_to": "Most Tork paper towel dispensers",
+          "text": "Push-button method (opens and unlocks the dispenser): insert the key into the dispenser keyhole, turn it counter-clockwise, remove the key, and push in the lock to open."
+        },
+        {
+          "topic": "key",
+          "applies_to": "Tork paper towel dispensers (general)",
+          "text": "For a lost key: be patient and refrain from forcing locks or trying to disassemble the dispenser; forcing a touchless dispenser could damage the sensors."
+        },
+        {
+          "topic": "cleaning",
+          "applies_to": "Tork paper towel dispensers (general)",
+          "text": "Paper dust can cause blockages and paper jams. Clean about once a year as a rule of thumb even without visible buildup, and whenever paper dust builds up (common in high-traffic areas)."
+        },
+        {
+          "topic": "cleaning",
+          "applies_to": "Tork paper towel dispensers (general)",
+          "text": "Cleaning steps: remove the paper roll; clear loose paper and dust from the feed assembly with a vacuum or microfiber cloth; use mild detergent if needed; reload the towels; close; wipe the outside."
+        },
+        {
+          "topic": "loading",
+          "applies_to": "Tork Matic hand towel roll dispenser",
+          "text": "If towels are not visible/feeding: locate the arrows embossed on the cassette cover that show where the paper should be loaded; make sure the paper towels are placed between the rollers; then push the bar to feed the paper through the mechanism."
+        },
+        {
+          "topic": "troubleshooting",
+          "applies_to": "Tork Matic hand towel roll dispenser",
+          "text": "If that does not work, open the cassette cover, clear any paper, and check for broken parts. A dispenser that does not work at all may need a new cassette."
+        }
+      ]
+    },
+    {
+      "url": "https://www.torkglobal.com/us/en/about/blog/how-to-open-and-maintain-a-toilet-paper-dispenser",
+      "title": "How to Open and Maintain a Toilet Paper Dispenser",
+      "facts": [
+        {
+          "topic": "key",
+          "applies_to": "Tork dispensers (toilet paper guide, cited for the lost-key wording)",
+          "text": "For lost keys you can use a key from another Tork dispenser or contact Tork for support; the key comes with the unit."
+        }
+      ]
+    }
+  ],
+  "accessories": [
+    {
+      "article": "351004",
+      "name": "AC Power Adapter for Tork Matic Dispenser with Intuition Sensor and Tork PeakServe Automatic Dispenser",
+      "url": "https://www.torkglobal.com/us/en/product/351004",
+      "text": "Wall-plug alternative to batteries for the Elevation-design Tork Matic and Tork PeakServe dispensers in black and white.",
+      "compatible_with": [
+        "552540",
+        "552548",
+        "5511284",
+        "5511204"
+      ]
+    },
+    {
+      "article": "551103",
+      "name": "AC Power Adapter for Tork Matic Dispenser with Intuition Sensor",
+      "url": "https://www.torkglobal.com/us/en/product/551103",
+      "text": "Similar adapter; page also mentions the Tork Image Design stainless steel dispenser.",
+      "compatible_with": [
+        "5511202",
+        "5511282",
+        "461202",
+        "461222",
+        "461223"
+      ]
+    },
+    {
+      "article": "309051",
+      "name": "Tork Stainless Steel Recessed Frame and Waste Receptacle",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/309051",
+      "text": "Recessed frame sold separately; waste receptacle is secured to the frame with a tumbler lock. 'Order 461022 and 461222 for a complete high-capacity hardwound roll towel system.'",
+      "compatible_with": [
+        "461022",
+        "461222"
+      ]
+    },
+    {
+      "article": "3096040",
+      "name": "Filler Panel for Tork Elevation Matic Dispenser with Intuition Sensor",
+      "url": "https://www.torkglobal.com/us/en/product/dispenser/paper-towel/paper-towel-roll/3096040",
+      "text": "Seen by title/URL only; no page content or compatible article numbers surfaced.",
+      "compatible_with": []
+    }
+  ],
+  "conflicts": [
+    "Search results are model-written summaries, not raw page text, and repeatedly disagreed on whether a page's 'Works with' block held article numbers or only the H1 system label. Every works-with entry here was attributed to a /us/en/ page by at least one result, but most were not repeated; treat single-source pairs as needing a manual page check.",
+    "5510282 dispenser page: reported 'Works with' = 290095 + 290096 in one result and empty in two others. The lead list of six refills (290088, 290089, 290092A, 290094, 290095, 290096) was not reproduced; 290089 and 290092A have no US evidence against 5510282.",
+    "5511204 dispenser page: one result says there is no 'Works with' section and only a test footnote ('Used with Tork Refill Articles 290088, 290089 290095'); others say it lists 290088/290089; isolated results say it lists 290094 and 290096.",
+    "461002 dispenser page: 'Works with' reported as empty/system-only twice, as listing 290095 once, as listing 290096 once.",
+    "461222 dispenser page: 'Works with' reported empty twice, as listing 290092A once; that result also said the page labels 290092A inconsistently (Universal 1-ply vs Advanced 2-ply).",
+    "290088 and 290089 refill pages: 'Works with' reported as H1-system-only in two results, and as naming specific dispensers (5510282, 5511284 / 5510202, 5511204, 461022) in others.",
+    "5511284 / 5511204 dimensions (16.14 / 9.84 / 15.35 in): labelled Height/Width/Depth in one result and Width/Length/unlabelled in another; probably carton dimensions rather than product dimensions.",
+    "LED refill indicator: attributed to 461223 in one result and to 461222 in another; likely both, but each rests on one result.",
+    "Refill indicator + viewing window on 5511284: asserted in one result, 'not confirmed for the black model' in another.",
+    "290096 has two names on the US site: 'Tork Premium Soft Matic Hand Towel Roll, 2-Ply' (full category URL) and 'Tork Matic Soft Hand Towel Roll White with Blue Leaf H1' (/us/en/product/290096).",
+    "Test footnotes on the 5510202 and 461022 US pages cite refill articles 290016, 290059 and 290067, which are not the US refill article numbers; do not treat them as compatible US refills.",
+    "Battery lead said 'Duracell MN1300'; US pages give 'Duracell MN1300DBK 1.5V alkaline', and the 'up to 6 years' claim is footnoted to refill 290095 at 18 rolls of 900 ft per year."
+  ],
+  "not_found": [
+    "Replacement KEY article number: no US page names a key part number (two searches). US blog pages say only: use a key from another Tork dispenser, or contact Tork for support.",
+    "Lock/key description on any of the 8 dispenser product pages (none of the results mention a lock on 5510282, 5510202, 5511284, 5511204, 461002, 461022, 461222, 461223).",
+    "replaces / replaced_by / discontinued status for all 8 dispensers.",
+    "Documents (installation manual, spec sheet, downloads) for all 8 dispensers: no document titles or URLs surfaced.",
+    "Numeric roll capacity (rolls held, stub-roll capability) for all 8 dispensers.",
+    "Battery type, quantity and life for 461222 and 461223; battery quantity (number of cells) for 5511284 and 5511204.",
+    "Battery-change steps and battery/low-battery indicator lights: neither guide page mentions batteries or indicator lights.",
+    "Step-by-step roll loading for the Tork Matic beyond the troubleshooting hint (arrows on cassette cover, paper between rollers, push the bar); a no-key opening procedure (the 'without a key' page offers none).",
+    "Towels per roll for 290092A and 290094.",
+    "Dispenser list on the 290092A refill page itself.",
+    "Mounting height / installation instructions for any H1 dispenser.",
+    "Colour stated explicitly for 461022 beyond 'stainless steel' in related titles.",
+    "Other US H1 dispenser articles seen but outside the 8 targets and not researched: 5511202, 5511282, 461202, 461023 (Tork Matic Hand Towel Dispenser - In-wall Recessed)."
+  ]
+}

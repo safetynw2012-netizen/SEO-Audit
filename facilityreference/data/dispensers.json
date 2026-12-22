@@ -1,0 +1,1201 @@
+[
+  {
+    "id": "tork-302020",
+    "brand": "Tork",
+    "article": "302020",
+    "aliases": [],
+    "category": "hand-towel-folded",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/302020",
+    "name": {
+      "v": "Tork Xpress Countertop Multifold Hand Towel Dispenser White H2",
+      "ev": [
+        "E001"
+      ]
+    },
+    "color": {
+      "v": "White",
+      "ev": [
+        "E002"
+      ]
+    },
+    "system_label": {
+      "v": "H23 - Standard Multifold Towel (the page title says H2)",
+      "ev": [
+        "E003"
+      ]
+    },
+    "dimensions": {
+      "v": "7.92 in high, 12.68 in wide, 4.56 in deep",
+      "ev": [
+        "E004"
+      ]
+    },
+    "mounting": {
+      "v": "Countertop",
+      "ev": [
+        "E005"
+      ]
+    },
+    "indicator": [
+      {
+        "v": "Refill indicator and viewing window",
+        "ev": [
+          "E006"
+        ]
+      }
+    ],
+    "manuals": [],
+    "components": []
+  },
+  {
+    "id": "tork-302028",
+    "brand": "Tork",
+    "article": "302028",
+    "aliases": [],
+    "category": "hand-towel-folded",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/302028",
+    "name": {
+      "v": "Tork Xpress Countertop Multifold Hand Towel Dispenser Black H2",
+      "ev": [
+        "E007"
+      ]
+    },
+    "color": {
+      "v": "Black",
+      "ev": [
+        "E008"
+      ]
+    },
+    "system_label": {
+      "v": "H23 - Standard Multifold Towel (the page title says H2)",
+      "ev": [
+        "E009"
+      ]
+    },
+    "dimensions": {
+      "v": "7.92 in high, 12.68 in wide, 4.56 in deep",
+      "ev": [
+        "E010"
+      ]
+    },
+    "mounting": {
+      "v": "Countertop",
+      "ev": [
+        "E011"
+      ]
+    },
+    "manuals": [],
+    "components": []
+  },
+  {
+    "id": "tork-302030",
+    "brand": "Tork",
+    "article": "302030",
+    "aliases": [],
+    "category": "hand-towel-folded",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/302030",
+    "name": {
+      "v": "Tork Xpress Countertop Multifold Hand Towel Dispenser H2",
+      "ev": [
+        "E012"
+      ]
+    },
+    "system_label": {
+      "v": "H23 - Standard Multifold Towel (the page title says H2)",
+      "ev": [
+        "E013"
+      ]
+    },
+    "mounting": {
+      "v": "Countertop",
+      "ev": [
+        "E014"
+      ]
+    },
+    "manuals": [],
+    "components": []
+  },
+  {
+    "id": "tork-473620",
+    "brand": "Tork",
+    "article": "473620",
+    "aliases": [],
+    "category": "toilet-paper",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/coreless-roll-dispenser/473620",
+    "name": {
+      "v": "Tork OptiServe 4-Roll Coreless Toilet Paper Dispenser White T7/T5",
+      "ev": [
+        "E015"
+      ]
+    },
+    "color": {
+      "v": "White",
+      "ev": [
+        "E016"
+      ]
+    },
+    "system_label": {
+      "v": "T7/T5",
+      "ev": [
+        "E017"
+      ]
+    },
+    "manuals": [],
+    "components": []
+  },
+  {
+    "id": "tork-473628",
+    "brand": "Tork",
+    "article": "473628",
+    "aliases": [],
+    "category": "toilet-paper",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/coreless-roll-dispenser/473628",
+    "name": {
+      "v": "Tork OptiServe 4-Roll Coreless Toilet Paper Dispenser Black T7/T5",
+      "ev": [
+        "E018"
+      ]
+    },
+    "color": {
+      "v": "Black",
+      "ev": [
+        "E019"
+      ]
+    },
+    "system_label": {
+      "v": "T7/T5",
+      "ev": [
+        "E020"
+      ]
+    },
+    "capacity": {
+      "v": "Holds 4 compact rolls; Tork says that serves up to 312 guests",
+      "ev": [
+        "E021"
+      ]
+    },
+    "dimensions": {
+      "v": "12.71 in high, 12.60 in wide, 6.85 in long",
+      "ev": [
+        "E022"
+      ]
+    },
+    "key": {
+      "v": "Lockable (Tork's page does not state the key type)",
+      "ev": [
+        "E023"
+      ]
+    },
+    "manuals": [],
+    "components": []
+  },
+  {
+    "id": "tork-552520",
+    "brand": "Tork",
+    "article": "552520",
+    "aliases": [],
+    "category": "hand-towel-continuous",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552520",
+    "name": {
+      "v": "Tork PeakServe Continuous Paper Hand Towel Dispenser White H5",
+      "ev": [
+        "E024"
+      ]
+    },
+    "color": {
+      "v": "White",
+      "ev": [
+        "E025"
+      ]
+    },
+    "system_label": {
+      "v": "H5",
+      "ev": [
+        "E026"
+      ]
+    },
+    "capacity": {
+      "v": "Over 2,100 towels",
+      "ev": [
+        "E027"
+      ]
+    },
+    "manuals": [],
+    "components": []
+  },
+  {
+    "id": "tork-552528",
+    "brand": "Tork",
+    "article": "552528",
+    "aliases": [],
+    "category": "hand-towel-continuous",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552528",
+    "name": {
+      "v": "Tork PeakServe Continuous Paper Hand Towel Dispenser Black H5",
+      "ev": [
+        "E028"
+      ]
+    },
+    "color": {
+      "v": "Black",
+      "ev": [
+        "E029"
+      ]
+    },
+    "system_label": {
+      "v": "H5",
+      "ev": [
+        "E030"
+      ]
+    },
+    "capacity": {
+      "v": "Over 2,100 towels",
+      "ev": [
+        "E031"
+      ]
+    },
+    "dimensions": {
+      "v": "28.74 in high, 14.57 in wide, 3.98 in deep",
+      "ev": [
+        "E032"
+      ]
+    },
+    "manuals": [],
+    "components": []
+  },
+  {
+    "id": "tork-552530",
+    "brand": "Tork",
+    "article": "552530",
+    "aliases": [],
+    "category": "hand-towel-continuous",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552530",
+    "name": {
+      "v": "Tork PeakServe Mini Continuous Paper Hand Towel Dispenser White H5",
+      "ev": [
+        "E033"
+      ]
+    },
+    "color": {
+      "v": "White",
+      "ev": [
+        "E034"
+      ]
+    },
+    "system_label": {
+      "v": "H5",
+      "ev": [
+        "E035"
+      ]
+    },
+    "capacity": {
+      "v": "1,230 towels",
+      "ev": [
+        "E036"
+      ]
+    },
+    "manuals": [],
+    "components": []
+  },
+  {
+    "id": "tork-552538",
+    "brand": "Tork",
+    "article": "552538",
+    "aliases": [],
+    "category": "hand-towel-continuous",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552538",
+    "name": {
+      "v": "Tork PeakServe Mini Continuous Paper Hand Towel Dispenser Black H5",
+      "ev": [
+        "E037"
+      ]
+    },
+    "color": {
+      "v": "Black",
+      "ev": [
+        "E038"
+      ]
+    },
+    "system_label": {
+      "v": "H5",
+      "ev": [
+        "E039"
+      ]
+    },
+    "capacity": {
+      "v": "1,230 towels",
+      "ev": [
+        "E040"
+      ]
+    },
+    "dimensions": {
+      "v": "19.30 in high, 14.44 in wide, 3.97 in deep",
+      "ev": [
+        "E041"
+      ]
+    },
+    "manuals": [],
+    "components": []
+  },
+  {
+    "id": "tork-552540",
+    "brand": "Tork",
+    "article": "552540",
+    "aliases": [],
+    "category": "hand-towel-continuous",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552540",
+    "name": {
+      "v": "Tork PeakServe Automatic Continuous Paper Hand Towel Dispenser White H5",
+      "ev": [
+        "E042"
+      ]
+    },
+    "color": {
+      "v": "White",
+      "ev": [
+        "E043"
+      ]
+    },
+    "system_label": {
+      "v": "H5",
+      "ev": [
+        "E044"
+      ]
+    },
+    "power": {
+      "v": "Battery powered",
+      "ev": [
+        "E045"
+      ]
+    },
+    "battery": {
+      "type": null,
+      "quantity": null,
+      "life": {
+        "v": "At least 500,000 towels per battery set, measured by Tork with refill 105065",
+        "ev": [
+          "E046"
+        ]
+      }
+    },
+    "manuals": [],
+    "components": [
+      {
+        "article": "351004",
+        "name": "AC Power Adapter for Tork Matic Dispenser with Intuition Sensor and Tork PeakServe Automatic Dispenser",
+        "note": "Wall-plug alternative to batteries",
+        "ev": [
+          "E309"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tork-552548",
+    "brand": "Tork",
+    "article": "552548",
+    "aliases": [],
+    "category": "hand-towel-continuous",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552548",
+    "name": {
+      "v": "Tork PeakServe Automatic Continuous Paper Hand Towel Dispenser Black H5",
+      "ev": [
+        "E047"
+      ]
+    },
+    "color": {
+      "v": "Black",
+      "ev": [
+        "E048"
+      ]
+    },
+    "system_label": {
+      "v": "H5",
+      "ev": [
+        "E049"
+      ]
+    },
+    "power": {
+      "v": "Battery powered",
+      "ev": [
+        "E050"
+      ]
+    },
+    "battery": {
+      "type": null,
+      "quantity": null,
+      "life": {
+        "v": "At least 500,000 towels per battery set, measured by Tork with refill 105065",
+        "ev": [
+          "E051"
+        ]
+      }
+    },
+    "manuals": [],
+    "components": [
+      {
+        "article": "351004",
+        "name": "AC Power Adapter for Tork Matic Dispenser with Intuition Sensor and Tork PeakServe Automatic Dispenser",
+        "note": "Wall-plug alternative to batteries",
+        "ev": [
+          "E309"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tork-553020",
+    "brand": "Tork",
+    "article": "553020",
+    "aliases": [],
+    "category": "hand-towel-folded",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553020",
+    "name": {
+      "v": "Tork Xpress Multifold Hand Towel Dispenser",
+      "ev": [
+        "E052"
+      ]
+    },
+    "system_label": {
+      "v": "H2",
+      "ev": [
+        "E053"
+      ]
+    },
+    "manuals": [],
+    "components": [
+      {
+        "article": "555123",
+        "name": "Tork Xpress Adapter for Compressed Multifold Hand Towels",
+        "note": "Only for dispensers made before 2019 with an oval mouth, when using compressed towels 424834 or 420590",
+        "ev": [
+          "E311"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tork-553028",
+    "brand": "Tork",
+    "article": "553028",
+    "aliases": [],
+    "category": "hand-towel-folded",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553028",
+    "name": {
+      "v": "Tork Xpress Multifold Hand Towel Dispenser",
+      "ev": [
+        "E054"
+      ]
+    },
+    "system_label": {
+      "v": "H2",
+      "ev": [
+        "E055"
+      ]
+    },
+    "key": {
+      "v": "Lockable (Tork's page does not state the key type)",
+      "ev": [
+        "E056"
+      ]
+    },
+    "manuals": [],
+    "components": [
+      {
+        "article": "555123",
+        "name": "Tork Xpress Adapter for Compressed Multifold Hand Towels",
+        "note": "Only for dispensers made before 2019 with an oval mouth, when using compressed towels 424834 or 420590",
+        "ev": [
+          "E311"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tork-555620",
+    "brand": "Tork",
+    "article": "555620",
+    "aliases": [],
+    "category": "toilet-paper",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/mid-size-roll-dispensers/555620",
+    "name": {
+      "v": "Tork Twin Toilet Paper Roll Dispenser White T26",
+      "ev": [
+        "E057"
+      ]
+    },
+    "color": {
+      "v": "White",
+      "ev": [
+        "E058"
+      ]
+    },
+    "system_label": {
+      "v": "T26",
+      "ev": [
+        "E059"
+      ]
+    },
+    "capacity": {
+      "v": "Holds 60% more tissue than conventional bath tissue dispensers",
+      "ev": [
+        "E060"
+      ]
+    },
+    "manuals": [],
+    "components": []
+  },
+  {
+    "id": "tork-555628",
+    "brand": "Tork",
+    "article": "555628",
+    "aliases": [],
+    "category": "toilet-paper",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/mid-size-roll-dispensers/555628",
+    "name": {
+      "v": "Tork Twin Toilet Paper Dispenser Black T26",
+      "ev": [
+        "E061"
+      ]
+    },
+    "color": {
+      "v": "Black",
+      "ev": [
+        "E062"
+      ]
+    },
+    "system_label": {
+      "v": "T26",
+      "ev": [
+        "E063"
+      ]
+    },
+    "capacity": {
+      "v": "Holds 60% more tissue than conventional bath tissue dispensers",
+      "ev": [
+        "E064"
+      ]
+    },
+    "dimensions": {
+      "v": "14.20 in high, 6.30 in wide, 6.46 in deep",
+      "ev": [
+        "E065"
+      ]
+    },
+    "key": {
+      "v": "Lockable (Tork's page does not state the key type)",
+      "ev": [
+        "E066"
+      ]
+    },
+    "lifecycle": {
+      "status": null,
+      "replaces": [
+        {
+          "article": "555628A",
+          "ev": [
+            "E067"
+          ]
+        }
+      ],
+      "replaced_by": null
+    },
+    "manuals": [],
+    "components": []
+  },
+  {
+    "id": "tork-571600",
+    "brand": "Tork",
+    "article": "571600",
+    "aliases": [],
+    "category": "soap-sanitizer",
+    "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571600",
+    "name": {
+      "v": "Tork Automatic Soap and Sanitizer Dispenser White S4",
+      "ev": [
+        "E068"
+      ]
+    },
+    "color": {
+      "v": "White",
+      "ev": [
+        "E069"
+      ]
+    },
+    "system_label": {
+      "v": "S4",
+      "ev": [
+        "E070"
+      ]
+    },
+    "dimensions": {
+      "v": "10.90 in high, 4.41 in wide, 5.04 in deep",
+      "ev": [
+        "E071"
+      ]
+    },
+    "manuals": [],
+    "components": []
+  },
+  {
+    "id": "tork-571608",
+    "brand": "Tork",
+    "article": "571608",
+    "aliases": [
+      "Tork Intuition Sensor Skincare Dispenser Black S4"
+    ],
+    "category": "soap-sanitizer",
+    "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571608",
+    "name": {
+      "v": "Tork Automatic Soap and Sanitizer Dispenser Black S4",
+      "ev": [
+        "E072"
+      ]
+    },
+    "color": {
+      "v": "Black",
+      "ev": [
+        "E073"
+      ]
+    },
+    "system_label": {
+      "v": "S4",
+      "ev": [
+        "E074"
+      ]
+    },
+    "power": {
+      "v": "Sensor operated",
+      "ev": [
+        "E075"
+      ]
+    },
+    "dimensions": {
+      "v": "10.90 in high, 4.41 in wide, 5.04 in deep",
+      "ev": [
+        "E076"
+      ]
+    },
+    "indicator": [
+      {
+        "v": "LED refill indicator that shows when maintenance is needed",
+        "ev": [
+          "E077"
+        ]
+      }
+    ],
+    "manuals": [],
+    "components": []
+  },
+  {
+    "id": "tork-581500",
+    "brand": "Tork",
+    "article": "581500",
+    "aliases": [],
+    "category": "soap-sanitizer",
+    "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/581500",
+    "name": {
+      "v": "Tork Soap and Sanitizer Dispenser White S4",
+      "ev": [
+        "E078"
+      ]
+    },
+    "color": {
+      "v": "White",
+      "ev": [
+        "E079"
+      ]
+    },
+    "system_label": {
+      "v": "S4",
+      "ev": [
+        "E080"
+      ]
+    },
+    "power": {
+      "v": "Manual",
+      "ev": [
+        "E081"
+      ]
+    },
+    "lifecycle": {
+      "status": null,
+      "replaces": [
+        {
+          "article": "570020A",
+          "ev": [
+            "E082"
+          ]
+        },
+        {
+          "article": "571501",
+          "ev": [
+            "E083"
+          ]
+        }
+      ],
+      "replaced_by": null
+    },
+    "manuals": [],
+    "components": []
+  },
+  {
+    "id": "tork-581508",
+    "brand": "Tork",
+    "article": "581508",
+    "aliases": [],
+    "category": "soap-sanitizer",
+    "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/581508",
+    "name": {
+      "v": "Tork Soap and Sanitizer Dispenser Black S4",
+      "ev": [
+        "E084"
+      ]
+    },
+    "color": {
+      "v": "Black",
+      "ev": [
+        "E085"
+      ]
+    },
+    "system_label": {
+      "v": "S4",
+      "ev": [
+        "E086"
+      ]
+    },
+    "power": {
+      "v": "Manual",
+      "ev": [
+        "E087"
+      ]
+    },
+    "capacity": {
+      "v": "One refill serves up to 1,650 visitors",
+      "ev": [
+        "E088"
+      ]
+    },
+    "key": {
+      "v": "Lockable (Tork's page does not state the key type)",
+      "ev": [
+        "E089"
+      ]
+    },
+    "indicator": [
+      {
+        "v": "Transparent window to check refill type and level",
+        "ev": [
+          "E090"
+        ]
+      }
+    ],
+    "lifecycle": {
+      "status": null,
+      "replaces": [
+        {
+          "article": "570028A",
+          "ev": [
+            "E091"
+          ]
+        },
+        {
+          "article": "571508",
+          "ev": [
+            "E092"
+          ]
+        }
+      ],
+      "replaced_by": null
+    },
+    "manuals": [],
+    "components": []
+  },
+  {
+    "id": "tork-5510202",
+    "brand": "Tork",
+    "article": "5510202",
+    "aliases": [
+      "55 10 202"
+    ],
+    "category": "hand-towel-roll",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5510202",
+    "name": {
+      "v": "Tork Matic Paper Hand Towel Roll Dispenser White H1",
+      "ev": [
+        "E093"
+      ]
+    },
+    "color": {
+      "v": "White",
+      "ev": [
+        "E094"
+      ]
+    },
+    "system_label": {
+      "v": "H1",
+      "ev": [
+        "E095"
+      ]
+    },
+    "dimensions": {
+      "v": "14.65 in high, 13.20 in wide, 8.10 in deep",
+      "ev": [
+        "E096"
+      ]
+    },
+    "indicator": [
+      {
+        "v": "Refill indicator and viewing window",
+        "ev": [
+          "E097"
+        ]
+      }
+    ],
+    "manuals": [],
+    "components": []
+  },
+  {
+    "id": "tork-5510282",
+    "brand": "Tork",
+    "article": "5510282",
+    "aliases": [
+      "55 10 282",
+      "551028"
+    ],
+    "category": "hand-towel-roll",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5510282",
+    "name": {
+      "v": "Tork Matic Paper Hand Towel Roll Dispenser Black H1",
+      "ev": [
+        "E098"
+      ]
+    },
+    "color": {
+      "v": "Black",
+      "ev": [
+        "E099"
+      ]
+    },
+    "system_label": {
+      "v": "H1",
+      "ev": [
+        "E100"
+      ]
+    },
+    "dimensions": {
+      "v": "14.65 in high, 13.20 in wide, 8.10 in deep",
+      "ev": [
+        "E101"
+      ]
+    },
+    "indicator": [
+      {
+        "v": "Refill indicator and viewing window",
+        "ev": [
+          "E102"
+        ]
+      }
+    ],
+    "manuals": [],
+    "components": []
+  },
+  {
+    "id": "tork-5511204",
+    "brand": "Tork",
+    "article": "5511204",
+    "aliases": [
+      "55 11 204"
+    ],
+    "category": "hand-towel-roll",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5511204",
+    "name": {
+      "v": "Tork Matic Automatic Hand Towel Roll Dispenser White H1",
+      "ev": [
+        "E103"
+      ]
+    },
+    "color": {
+      "v": "White",
+      "ev": [
+        "E104"
+      ]
+    },
+    "system_label": {
+      "v": "H1",
+      "ev": [
+        "E105"
+      ]
+    },
+    "power": {
+      "v": "Battery powered, sensor operated",
+      "ev": [
+        "E106"
+      ]
+    },
+    "indicator": [
+      {
+        "v": "Refill indicator and viewing window",
+        "ev": [
+          "E107"
+        ]
+      }
+    ],
+    "battery": {
+      "type": {
+        "v": "Duracell MN1300DBK 1.5V alkaline (the battery Tork names in its battery-life figure)",
+        "ev": [
+          "E108"
+        ]
+      },
+      "quantity": null,
+      "life": {
+        "v": "Up to 6 years per battery set, measured by Tork with refill 290095 at 18 rolls a year",
+        "ev": [
+          "E109"
+        ]
+      }
+    },
+    "manuals": [],
+    "components": [
+      {
+        "article": "351004",
+        "name": "AC Power Adapter for Tork Matic Dispenser with Intuition Sensor and Tork PeakServe Automatic Dispenser",
+        "note": "Wall-plug alternative to batteries",
+        "ev": [
+          "E309"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tork-5511284",
+    "brand": "Tork",
+    "article": "5511284",
+    "aliases": [
+      "55 11 284"
+    ],
+    "category": "hand-towel-roll",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5511284",
+    "name": {
+      "v": "Tork Matic Automatic Hand Towel Roll Dispenser Black H1",
+      "ev": [
+        "E110"
+      ]
+    },
+    "color": {
+      "v": "Black",
+      "ev": [
+        "E111"
+      ]
+    },
+    "system_label": {
+      "v": "H1",
+      "ev": [
+        "E112"
+      ]
+    },
+    "power": {
+      "v": "Battery powered, sensor operated",
+      "ev": [
+        "E113"
+      ]
+    },
+    "battery": {
+      "type": {
+        "v": "Duracell MN1300DBK 1.5V alkaline (the battery Tork names in its battery-life figure)",
+        "ev": [
+          "E114"
+        ]
+      },
+      "quantity": null,
+      "life": {
+        "v": "Up to 6 years, or more than 220,000 towels, per battery set",
+        "ev": [
+          "E115"
+        ]
+      }
+    },
+    "manuals": [],
+    "components": [
+      {
+        "article": "351004",
+        "name": "AC Power Adapter for Tork Matic Dispenser with Intuition Sensor and Tork PeakServe Automatic Dispenser",
+        "note": "Wall-plug alternative to batteries",
+        "ev": [
+          "E309"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tork-559028a",
+    "brand": "Tork",
+    "article": "559028A",
+    "aliases": [
+      "559028"
+    ],
+    "category": "centerfeed",
+    "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-cleaning-dispensers/centerfeed-dispensers/559028A",
+    "name": {
+      "v": "Tork Industrial Centerfeed Towel Dispenser Black M2",
+      "ev": [
+        "E116"
+      ]
+    },
+    "color": {
+      "v": "Black",
+      "ev": [
+        "E117"
+      ]
+    },
+    "system_label": {
+      "v": "M2",
+      "ev": [
+        "E118"
+      ]
+    },
+    "dimensions": {
+      "v": "14.39 in high, 9.42 in wide, 8.95 in long",
+      "ev": [
+        "E119"
+      ]
+    },
+    "key": {
+      "v": "Lockable (Tork's page does not state the key type)",
+      "ev": [
+        "E120"
+      ]
+    },
+    "manuals": [],
+    "components": []
+  },
+  {
+    "id": "tork-559020a",
+    "brand": "Tork",
+    "article": "559020A",
+    "aliases": [
+      "559020"
+    ],
+    "category": "centerfeed",
+    "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-cleaning-dispensers/centerfeed-dispensers/559020A",
+    "name": {
+      "v": "Tork Centerfeed Towel Dispenser White M2",
+      "ev": [
+        "E121"
+      ]
+    },
+    "color": {
+      "v": "White",
+      "ev": [
+        "E122"
+      ]
+    },
+    "system_label": {
+      "v": "M2",
+      "ev": [
+        "E123"
+      ]
+    },
+    "mounting": {
+      "v": "Wall mounted",
+      "ev": [
+        "E124"
+      ]
+    },
+    "manuals": [],
+    "components": []
+  },
+  {
+    "id": "tork-555028a",
+    "brand": "Tork",
+    "article": "555028A",
+    "aliases": [
+      "555028"
+    ],
+    "category": "toilet-paper",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-roll-dispensers/555028A",
+    "name": {
+      "v": "Tork Mini Jumbo Toilet Paper Roll Dispenser Black T2",
+      "ev": [
+        "E125"
+      ]
+    },
+    "color": {
+      "v": "Black",
+      "ev": [
+        "E126"
+      ]
+    },
+    "system_label": {
+      "v": "T2 - Mini Jumbo",
+      "ev": [
+        "E127"
+      ]
+    },
+    "dimensions": {
+      "v": "10.79 in high, 13.58 in long, 5.20 in wide",
+      "ev": [
+        "E128"
+      ]
+    },
+    "manuals": [],
+    "components": []
+  },
+  {
+    "id": "tork-555020a",
+    "brand": "Tork",
+    "article": "555020A",
+    "aliases": [
+      "555020"
+    ],
+    "category": "toilet-paper",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-roll-dispensers/555020A",
+    "name": {
+      "v": "Tork Mini Jumbo Toilet Paper Roll Dispenser White T2",
+      "ev": [
+        "E129"
+      ]
+    },
+    "color": {
+      "v": "White",
+      "ev": [
+        "E130"
+      ]
+    },
+    "system_label": {
+      "v": "T2 - Mini Jumbo",
+      "ev": [
+        "E131"
+      ]
+    },
+    "capacity": {
+      "v": "Holds one mini jumbo roll, with a stub-roll holder so the old roll can be used up",
+      "ev": [
+        "E132"
+      ]
+    },
+    "dimensions": {
+      "v": "10.80 in high, 13.60 in wide, 5.20 in deep",
+      "ev": [
+        "E133"
+      ]
+    },
+    "key": {
+      "v": "Has a lock (Tork's page does not state the key type)",
+      "ev": [
+        "E134"
+      ]
+    },
+    "indicator": [
+      {
+        "v": "See-through window shows when a refill is needed",
+        "ev": [
+          "E135"
+        ]
+      }
+    ],
+    "manuals": [],
+    "components": []
+  }
+]
