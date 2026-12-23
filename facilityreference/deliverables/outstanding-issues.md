@@ -156,9 +156,11 @@ refills; 290094 is 300 ft; MB579 is 2-ply in cases of 16; 100230 is listed for 5
 - **Source copies are dated 2026-12-23.** If Tork changes a page, `npm run
   fetch:sources` then `npm run seed` rebuilds from the current pages and stops on any
   wording that has gone.
-- **The stored copies hold Tork's text.** They are in the repository so the check can
-  be repeated. They are not published by the site. Whether to keep them in a private
-  repository only is the owner's call.
+- **The stored copies hold Tork's text, and this repository is public.** `sources/tork/`
+  contains the text of Tork's product pages, guides and manuals so the quote check can
+  be repeated. The site does not publish them, but anyone can read them on GitHub.
+  Decision needed from the owner: make the repository private, move the site to its
+  own private repository, or cut the stored copies down to the quoted passages.
 
 ## 6. Scope notes
 
