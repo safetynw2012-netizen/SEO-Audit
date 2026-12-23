@@ -53,10 +53,10 @@ export function makeCiter(ctx) {
     const items = urls
       .map((url, i) => {
         const es = claims.get(url);
-        return `<li id="src-${i + 1}"><span class="src-pub">${esc(es[0].publisher ?? es[0].brand)}</span>, <a href="${esc(url)}" rel="noopener nofollow">${esc(es[0].page_title || url)}</a>. <span class="src-date">Read ${esc(es[0].accessed)}.</span><ul class="src-claims">${es.map((e) => `<li>${esc(e.claim)}</li>`).join('')}</ul></li>`;
+        return `<li id="src-${i + 1}"><span class="src-pub">${esc(es[0].publisher ?? es[0].brand)}</span>, <a href="${esc(url)}" rel="noopener nofollow">${esc(es[0].page_title || url)}</a>. <span class="src-date">Read ${esc(es[0].accessed)}.</span><details class="src-claims"><summary>${plural(es.length, 'statement')} used from this source</summary><ul>${es.map((e) => `<li>${esc(e.claim)}: <q>${esc(e.quote)}</q>${e.quote_in === 'product-record' ? ' <span class="src-kind">(product data in the page)</span>' : ''}</li>`).join('')}</ul></details></li>`;
       })
       .join('\n');
-    return `<section class="sources" aria-labelledby="sources-h"><h2 id="sources-h">Sources</h2><p>Every product fact on this page comes from the manufacturer's own pages listed here, with what each page says. <a href="/methodology/">How we verify</a>.</p><ol>${items}</ol></section>`;
+    return `<section class="sources" aria-labelledby="sources-h"><h2 id="sources-h">Sources</h2><p>Every product fact on this page comes from the manufacturer's own pages and manuals listed here. Open a source to see the exact wording each fact rests on. <a href="/methodology/">How we verify</a>.</p><ol>${items}</ol></section>`;
   };
   return { cite, render, ids };
 }
@@ -88,7 +88,7 @@ export function layout(ctx, page, body, { breadcrumbs = [], jsonld = [], scripts
 ${ld.map((o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`).join('\n')}
 </head>
 <body data-page-type="${page.type}">
-${ctx.env === 'production' ? '' : '<div class="preview-bar" role="note">Local preview build. Not published, not indexable, affiliate links inactive. Product facts await an independent check against the manufacturer pages.</div>'}
+${ctx.env === 'production' ? '' : '<div class="preview-bar" role="note">Local preview build. Not published, not indexable, affiliate links inactive. Product facts were read directly from manufacturer pages and manuals and still await independent review.</div>'}
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
@@ -227,7 +227,7 @@ export function renderModel(ctx, page) {
     ? `<p class="answer-lead">Tork lists ${numWord(rows.length)} ${rows.length === 1 ? 'refill' : 'refills'} for the ${esc(page.short ?? fv(lead.name))} (${list(arts.map(esc))}): ${list(rows.map((r) => `<strong>${esc(r.refill.article)}</strong>`))}.</p>`
     : '';
   const partialNote = partial.length
-    ? `<p class="note">Confirmed for one version only so far: ${partial.map((r) => `${esc(r.refill.article)} (confirmed for ${list(r.for.map(esc))})`).join('; ')}. Treat these as unconfirmed for the other ${dispensers.length > 2 ? 'versions' : 'version'} until Tork's listing for that article number has been checked.</p>`
+    ? `<p class="note">Not listed for every version: ${partial.map((r) => `${esc(r.refill.article)} (Tork lists it for ${list(r.for.map(esc))} only)`).join('; ')}. Tork's own refill lists differ between these article numbers, so check the "Fits" column against the number on your dispenser.</p>`
     : '';
 
   const tableHtml = rows.length ? refillTable(ctx, rows, cite, { caption: `Refills Tork lists for ${arts.join(' / ')}` }) : '';
@@ -237,7 +237,7 @@ export function renderModel(ctx, page) {
   const variants = dispensers.map((d) => `${esc(d.article)}${fv(d.color) ? ` (${esc(fv(d.color))}${cite(d.color)})` : ''}`).join(', ');
   facts.push(['Article numbers', variants]);
   const sameFact = (key) => { const vals = [...new Set(dispensers.map((d) => fv(d[key])).filter(Boolean))]; return vals.length === 1 ? dispensers.find((d) => d[key]) : null; };
-  for (const [key, label] of [['system_label', 'System printed on Tork\'s page'], ['power', 'Power'], ['capacity', 'Capacity'], ['dimensions', 'Size'], ['key', 'Lock and key'], ['mounting', 'Mounting']]) {
+  for (const [key, label] of [['system_label', 'System printed on Tork\'s page'], ['power', 'Power'], ['capacity', 'Capacity'], ['dimensions', 'Size'], ['material', 'Material'], ['key', 'Lock and key'], ['key_part_number', 'Key part number'], ['mounting', 'Mounting']]) {
     const same = sameFact(key);
     if (same) facts.push([label, `${esc(fv(same[key]))}${cite(same[key])}`]);
     else {
@@ -248,27 +248,41 @@ export function renderModel(ctx, page) {
   const bat = dispensers.find((d) => d.battery && (d.battery.type || d.battery.quantity));
   if (bat) {
     const b = bat.battery;
-    const parts = [b.quantity ? `${esc(b.quantity.v)}${cite(b.quantity)}` : '', b.type ? `${esc(b.type.v)}${cite(b.type)}` : '', b.life ? `(${esc(b.life.v)}${cite(b.life)})` : ''].filter(Boolean);
+    const parts = [b.quantity ? `${esc(b.quantity.v)}${cite(b.quantity)} ×` : '', b.type ? `${esc(b.type.v)}${cite(b.type)}` : ''].filter(Boolean);
     facts.push(['Batteries', parts.join(' ')]);
+    if (b.life) facts.push(['Battery life', `${esc(b.life.v)}${cite(b.life)}`]);
   }
   const factHtml = `<dl class="facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`;
 
   // Lifecycle
   const life = [];
+  let lifeNote = '';
   for (const d of dispensers) {
     const lc = d.lifecycle; if (!lc) continue;
     if (lc.status) life.push(`<li>${esc(d.article)}: ${esc(lc.status.v)}${cite(lc.status)}</li>`);
-    if (lc.replaces?.length) life.push(`<li>${esc(d.article)} replaces ${list(lc.replaces.map((r) => `<strong>${esc(r.article)}</strong>${cite(r.ev)}`))}. If your dispenser carries one of those older numbers, check the refill list on Tork's page for that number before ordering.</li>`);
+    if (lc.replaces?.length) { life.push(`<li>${esc(d.article)} replaces ${list(lc.replaces.map((r) => `<strong>${esc(r.article)}</strong>${cite(r.ev)}`))}.</li>`); lifeNote = '<p>If your dispenser carries one of the older numbers, the refill list above is for the current article number. Check the label inside your dispenser before ordering.</p>'; }
     if (lc.replaced_by) life.push(`<li>${esc(d.article)} is replaced by <strong>${esc(lc.replaced_by.article)}</strong>${cite(lc.replaced_by.ev)}.</li>`);
   }
 
   // Procedures grouped by topic
   const procs = proceduresFor(ctx, dispensers);
   const indicator = dispensers.flatMap((d) => (d.indicator ?? []).map((f) => ({ d, f })));
-  const sections = TOPIC_SECTIONS.map(([id, title, topics]) => {
+  const sections = TOPIC_SECTIONS.map(([id, heading, topics]) => {
+    let title = heading;
     const ps = procs.filter((p) => topics.includes(p.topic)).sort((x, y) => topics.indexOf(x.topic) - topics.indexOf(y.topic));
     let extra = '';
-    if (id === 'lights-battery' && indicator.length) extra = `<ul class="plain">${indicator.map(({ d, f }) => `<li>${dispensers.length > 1 ? `${esc(d.article)}: ` : ''}${esc(f.v)}${cite(f)}</li>`).join('')}</ul>`;
+    if (id === 'lights-battery' && indicator.length) {
+      // One line per distinct statement; name the article numbers only when it does not apply to all of them.
+      const byText = new Map();
+      for (const { d, f } of indicator) { if (!byText.has(f.v)) byText.set(f.v, { f, arts: [] }); byText.get(f.v).arts.push(d.article); }
+      extra = `<ul class="plain">${[...byText.values()].map(({ f, arts: a }) => `<li>${a.length < dispensers.length ? `${list(a.map(esc))}: ` : ''}${esc(f.v)}${cite(f)}</li>`).join('')}</ul>`;
+      if (!ps.length && !bat) title = 'Refill indicators';
+    }
+    if (id === 'installation') {
+      const seen = new Set();
+      const inst = dispensers.flatMap((d) => d.installation ?? []).filter((f) => !seen.has(f.v) && seen.add(f.v));
+      if (inst.length) extra = `<ul class="plain">${inst.map((f) => `<li>${esc(f.v)}${cite(f)}</li>`).join('')}</ul>`;
+    }
     if (!ps.length && !extra) return '';
     const more = id === 'opening' ? '<p><a href="/tork/dispenser-keys/">More on Tork keys and locked dispensers</a></p>' : '';
     return `<section aria-labelledby="${id}-h"><h2 id="${id}-h">${title}</h2>${extra}${ps.map((p) => procedureBlock(p, cite)).join('')}${more}</section>`;
@@ -276,11 +290,24 @@ export function renderModel(ctx, page) {
 
   // Components and manuals
   const comps = dispensers.flatMap((d) => (d.components ?? []).map((c) => ({ d, c })));
-  const compSeen = new Set();
-  const compHtml = comps.filter(({ c }) => !compSeen.has(c.article) && compSeen.add(c.article)).map(({ c }) => `<li><span class="art">${esc(c.article)}</span> ${esc(c.name)}${cite(c.ev)}${c.note ? `. ${esc(c.note)}` : ''}</li>`).join('');
+  const compList = (kind) => {
+    const seen = new Set();
+    const items = comps.filter(({ c }) => c.kind === kind && !seen.has(c.article) && seen.add(c.article));
+    return items.map(({ c }) => {
+      const forArts = comps.filter((x) => x.c.article === c.article).map((x) => x.d.article);
+      const scope = dispensers.length > 1 && forArts.length < dispensers.length ? ` <span class="for">(for ${list(forArts.map(esc))})</span>` : '';
+      return `<li><span class="art">${esc(c.article)}</span> ${esc(c.name)}${cite(c.ev)}${scope}${c.note ? `. ${esc(c.note)}` : ''}</li>`;
+    }).join('');
+  };
+  const partsHtml = compList('replacement-part');
+  const accHtml = compList('accessory');
   const manSeen = new Set();
   const manuals = dispensers.flatMap((d) => d.manuals ?? []).filter((m) => !manSeen.has(m.url) && manSeen.add(m.url));
-  const manHtml = manuals.map((m) => `<li><a href="${esc(m.url)}" rel="noopener nofollow">${esc(m.title)}</a>${cite(m.ev)}</li>`).join('');
+  const manHtml = manuals.map((m) => {
+    const forArts = dispensers.filter((d) => (d.manuals ?? []).some((x) => x.url === m.url)).map((d) => d.article);
+    const scope = dispensers.length > 1 && forArts.length < dispensers.length ? ` <span class="for">(linked from Tork's page for ${list(forArts.map(esc))})</span>` : '';
+    return `<li><a href="${esc(m.url)}" rel="noopener nofollow">${esc(m.title)}</a>${cite(m.ev)}${scope}</li>`;
+  }).join('');
 
   // Shared supplies
   const related = new Map();
@@ -299,7 +326,9 @@ export function renderModel(ctx, page) {
   const restock = [];
   if (rows.length) restock.push(`<li>${cat.noun[0].toUpperCase() + cat.noun.slice(1)}: one of ${list(rows.map((r) => esc(r.refill.article)))}</li>`);
   if (bat?.battery?.type) restock.push(`<li>Batteries: ${bat.battery.quantity ? `${esc(bat.battery.quantity.v)} × ` : ''}${esc(bat.battery.type.v)}</li>`);
-  for (const { c } of comps.filter(({ c }, i, a) => a.findIndex((x) => x.c.article === c.article) === i)) restock.push(`<li>${esc(c.name)} (${esc(c.article)})</li>`);
+  const keyed = dispensers.find((d) => d.key_part_number);
+  if (keyed) restock.push(`<li>Spare key: Tork part ${esc(keyed.key_part_number.v)}</li>`);
+  for (const { c } of comps.filter(({ c }, i, a) => c.kind === 'accessory' && a.findIndex((x) => x.c.article === c.article) === i)) restock.push(`<li>${esc(c.name)} (${esc(c.article)})</li>`);
   const others = ctx.pages.filter((p) => p.type === 'model' && p.path !== page.path && ctx.byId.get(p.dispensers[0]).category !== lead.category);
   const otherCats = [...new Map(others.map((p) => [ctx.byId.get(p.dispensers[0]).category, p])).entries()].slice(0, 3);
   const restockHtml = restock.length
@@ -322,8 +351,9 @@ ${tableHtml}
 <section aria-labelledby="facts-h"><h2 id="facts-h">At a glance</h2>${factHtml}</section>
 ${calculatorBlock(ctx, rows.map((r) => r.refill))}
 ${sections.join('\n')}
-${life.length ? `<section aria-labelledby="life-h"><h2 id="life-h">Older and newer versions</h2><ul class="plain">${life.join('')}</ul></section>` : ''}
-${compHtml ? `<section aria-labelledby="parts-h"><h2 id="parts-h">Accessories and replacement parts</h2><ul class="plain">${compHtml}</ul></section>` : ''}
+${life.length ? `<section aria-labelledby="life-h"><h2 id="life-h">Older and newer versions</h2><ul class="plain">${life.join('')}</ul>${lifeNote}</section>` : ''}
+${partsHtml ? `<section aria-labelledby="parts-h"><h2 id="parts-h">Replacement parts</h2><p>Part numbers from Tork's service manual for this dispenser.</p><ul class="plain">${partsHtml}</ul></section>` : ''}
+${accHtml ? `<section aria-labelledby="acc-h"><h2 id="acc-h">Accessories</h2><ul class="plain">${accHtml}</ul></section>` : ''}
 ${manHtml ? `<section aria-labelledby="docs-h"><h2 id="docs-h">Manufacturer documents</h2><ul class="plain">${manHtml}</ul></section>` : ''}
 ${restockHtml}
 ${relatedHtml}
@@ -492,8 +522,13 @@ ${render()}
 export function renderKeys(ctx, page) {
   const { cite, render } = makeCiter(ctx);
   const procs = ctx.db.procedures.filter((p) => ['opening', 'no_key'].includes(p.topic));
-  const keyed = ctx.db.dispensers.filter((d) => d.key);
-  const keyAcc = ctx.db.accessories.filter((a) => a.category === 'key');
+  const keyed = ctx.db.dispensers.filter((d) => d.key || d.key_part_number);
+  const withPart = ctx.db.dispensers.filter((d) => d.key_part_number);
+  const lockParts = new Map();
+  for (const d of ctx.db.dispensers) for (const c of d.components ?? []) if (/lock/i.test(c.name)) {
+    if (!lockParts.has(c.article)) lockParts.set(c.article, { c, arts: [] });
+    lockParts.get(c.article).arts.push(d);
+  }
   const noKey = procs.filter((p) => p.topic === 'no_key');
   const open = procs.filter((p) => p.topic === 'opening');
   const body = `<article>
@@ -501,9 +536,13 @@ export function renderKeys(ctx, page) {
 <section class="answer" aria-labelledby="answer-h"><h2 id="answer-h">If the key is missing</h2>
 ${noKey.map((p) => procedureBlock(p, cite, { audience: true })).join('')}
 </section>
-${keyAcc.length ? `<section aria-labelledby="keypart-h"><h2 id="keypart-h">Replacement key part numbers</h2><ul class="plain">${keyAcc.map((a) => `<li><span class="art">${esc(a.article)}</span> ${esc(fv(a.name))}${cite(a.name)}${a.note ? `. ${esc(a.note.v)}${cite(a.note)}` : ''} ${buyControl(ctx, a)}</li>`).join('')}</ul></section>` : ''}
+${withPart.length ? `<section aria-labelledby="keypart-h"><h2 id="keypart-h">Replacement key part number</h2>
+<p class="answer-lead">Tork's service manuals give the key as part <strong>${esc(withPart[0].key_part_number.v)}</strong>. One of them describes it as the key for all Tork dispensers${cite(withPart.filter((d) => /ALL TORK/i.test(ctx.evidence.get(d.key_part_number.ev[0]).quote)).slice(0, 1).flatMap((d) => d.key_part_number.ev))}.</p>
+<p>The manuals that name the part cover these dispensers: ${list(withPart.map((d) => `<a href="${pagePathOf(ctx, d.id)}">${esc(d.article)}</a>${cite(d.key_part_number)}`))}. For other models, Tork's guidance is that a key from another Tork dispenser can be used.</p>
+${lockParts.size ? `<h3>Replacement locks</h3><ul class="plain">${[...lockParts.values()].map(({ c, arts }) => `<li><span class="art">${esc(c.article)}</span> ${esc(c.name)}${cite(c.ev)} (in the manual for ${list(arts.map((d) => esc(d.article)))})</li>`).join('')}</ul>` : ''}
+</section>` : ''}
 ${open.length ? `<section aria-labelledby="open-h"><h2 id="open-h">Opening with the key</h2>${open.map((p) => procedureBlock(p, cite, { audience: true })).join('')}</section>` : ''}
-${keyed.length ? `<section aria-labelledby="bymodel-h"><h2 id="bymodel-h">Lock details by dispenser</h2><div class="table-scroll"><table class="data"><caption>What Tork's product pages say about the lock on each dispenser</caption><thead><tr><th scope="col">Dispenser</th><th scope="col">Lock and key</th></tr></thead><tbody>${keyed.map((d) => `<tr><th scope="row"><a href="${pagePathOf(ctx, d.id)}">${esc(d.article)}</a> ${esc(fv(d.name))}</th><td>${esc(d.key.v)}${cite(d.key)}</td></tr>`).join('')}</tbody></table></div></section>` : ''}
+${keyed.length ? `<section aria-labelledby="bymodel-h"><h2 id="bymodel-h">Lock details by dispenser</h2><div class="table-scroll"><table class="data"><caption>What Tork's product pages and service manuals say about the lock on each dispenser</caption><thead><tr><th scope="col">Dispenser</th><th scope="col">Lock</th><th scope="col">Key part number</th></tr></thead><tbody>${keyed.map((d) => `<tr><th scope="row"><a href="${pagePathOf(ctx, d.id)}">${esc(d.article)}</a> ${esc(fv(d.name))}</th><td>${d.key ? `${esc(d.key.v)}${cite(d.key)}` : NA}</td><td>${d.key_part_number ? `${esc(d.key_part_number.v)}${cite(d.key_part_number)}` : NA}</td></tr>`).join('')}</tbody></table></div></section>` : ''}
 <section aria-labelledby="models-h"><h2 id="models-h">Opening and loading steps for a specific dispenser</h2><ul class="plain">${ctx.pages.filter((p) => p.type === 'model').map((p) => `<li><a href="${p.path}">${esc(p.short ?? p.h1)}</a></li>`).join('')}</ul></section>
 ${render()}
 </article>`;
@@ -529,7 +568,7 @@ export function renderSystems(ctx, page) {
 <header class="page-head"><p class="eyebrow">Tork · System codes</p><h1>${esc(page.h1)}</h1><p class="question">${esc(page.question)}</p></header>
 <section class="answer" aria-labelledby="answer-h"><h2 id="answer-h">What the code tells you, and what it does not</h2>
 <p class="answer-lead">Tork prints a short code such as H1 or S4 on its dispensers and refill cartons to group products that belong to the same dispensing system. Treat it as a starting point for the search, then confirm the refill's article number against your dispenser's article number.</p>
-<p class="note">This site never shows a refill for a dispenser because the codes match. Every match is checked article number against article number on Tork's pages.${differing.length ? ' That is also why the lists below are not identical for every dispenser that shares a code: a refill appears against a dispenser only once that exact pairing has been confirmed.' : ''}</p>
+<p class="note">This site never shows a refill for a dispenser because the codes match. Every match is checked article number against article number on Tork's pages.${differing.length ? ' That is also why the lists below are not identical for every dispenser that shares a code: the manufacturer lists differ between article numbers that carry the same code.' : ''}</p>
 </section>
 <section aria-labelledby="codes-h"><h2 id="codes-h">Codes on the dispensers covered here</h2>
 <div class="table-scroll"><table class="data"><caption>System text as printed on Tork's US product pages</caption><thead><tr><th scope="col">System on Tork's page</th><th scope="col">Dispensers</th><th scope="col">Refills Tork lists for them</th></tr></thead><tbody>
@@ -553,12 +592,14 @@ export function renderTrust(ctx, page) {
 <h2>Who runs it</h2><p>${PENDING('publisher name and a short description of who maintains the site')}</p>
 <h2>How the site earns money</h2><p>Some pages will link to products on Amazon. If you buy after following one of those links the site may earn a commission, at no extra cost to you. Links never change which refill is shown as compatible. See the <a href="/affiliate-disclosure/">affiliate disclosure</a>.</p>`,
     '/methodology/': `<p>A wrong refill costs a facility a wasted case and an empty dispenser. So the rule on this site is simple: a fact is published only when the manufacturer's own documentation supports it.</p>
-<h2>Compatibility</h2><ul><li>A refill is shown for a dispenser only when the manufacturer names that refill's article number against that dispenser's article number, on the dispenser's page, the refill's page, or both.</li><li>A shared system code (for example H1 or S4) is never used as proof. Codes group products; they do not replace the manufacturer's list.</li><li>Colour and version variants are checked separately. If a refill is listed for one variant and not another, the page says so.</li></ul>
+<h2>Compatibility</h2><ul><li>A refill is shown for a dispenser only when the manufacturer names that refill's article number against that dispenser's article number, on the dispenser's page and on the refill's page. Both pages must agree before the match is shown.</li><li>A shared system code (for example H1 or S4) is never used as proof. Codes group products; they do not replace the manufacturer's list.</li><li>Colour and version variants are checked separately. If a refill is listed for one variant and not another, the page says so.</li></ul>
 <h2>Other facts</h2><p>Case quantities, battery types, key details, indicator lights, opening steps, mounting information, manuals and successor models follow the same rule. If the manufacturer's pages do not state it, the page leaves it out. An empty section is deliberate.</p>
-<h2>Sources and dates</h2><p>Each page ends with a numbered source list giving the manufacturer page, what it says, and the date it was read. Manufacturer pages change. If you find a difference between this site and the manufacturer's current page, the manufacturer's page is right and we would like to know.</p>
+<h2>How a fact gets in</h2><ol><li>The manufacturer's product page, guide or manual is downloaded and a dated copy is kept.</li><li>Each fact is entered together with the exact wording it rests on.</li><li>A program checks that the wording is present in the stored copy. If it is not, the site will not build.</li><li>A second person, who did not enter the data, reviews the entries before anything is published.</li></ol>
+<h2>Manuals</h2><p>Part numbers, battery types and mounting heights come from the manuals the manufacturer links from its product pages. Some manuals are drawings with little text. Where a step exists only as a picture, the page links the manual and does not describe the step in words.</p>
+<h2>Sources and dates</h2><p>Each page ends with a numbered source list giving the manufacturer page or manual, the wording used from it, and the date it was read. Manufacturer pages change. If you find a difference between this site and the manufacturer's current page, the manufacturer's page is right and we would like to know.</p>
 <h2>Regional article numbers</h2><p>The data covers products as sold in the United States. Manufacturers often use different article numbers for the same product in other countries.</p>
-<h2>Review before publication</h2><p>Before a page goes live, a second reviewer opens each cited manufacturer page and confirms the fact against it. The build that produces the public site will not run until that review is recorded.</p>
-<p class="updated">Data last built ${esc(today)}. ${ctx.db.evidence.length} manufacturer statements cited from ${new Set(ctx.db.evidence.map((x) => x.url)).size} manufacturer pages.</p>`,
+<h2>Review before publication</h2><p>Before a page goes live, an independent reviewer checks the entries against the manufacturer sources. The build that produces the public site will not run until that review is recorded.</p>
+<p class="updated">Data last built ${esc(today)}. ${ctx.db.evidence.length} manufacturer statements cited from ${new Set(ctx.db.evidence.map((x) => x.url)).size} manufacturer pages and manuals.</p>`,
     '/affiliate-disclosure/': `<p>${SITE.name} takes part in the Amazon Services LLC Associates Program, an affiliate advertising program that lets sites earn fees by linking to Amazon.com. As an Amazon Associate the site earns from qualifying purchases.</p>
 <h2>What that means for you</h2><ul><li>If you follow a link from this site to Amazon and buy something, the site may receive a commission. You pay the same price.</li><li>Commission does not decide what is listed. A refill appears for a dispenser only when the manufacturer lists it for that dispenser. Products with no Amazon listing are still shown.</li><li>Links to Amazon are marked as sponsored links.</li></ul>
 <h2>Prices and availability</h2><p>The site does not show prices. Prices and stock change constantly; check the retailer's page before ordering, and confirm the pack size on the listing matches the case size you expect.</p>`,

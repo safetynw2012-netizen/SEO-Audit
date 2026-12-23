@@ -1,0 +1,197 @@
+{
+ "id": "tork:product:552540",
+ "kind": "product",
+ "brand": "Tork",
+ "sku": "552540",
+ "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552540",
+ "final_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552540",
+ "fetched_at": "2026-12-23T01:55:16.787Z",
+ "http_status": 200,
+ "bytes": 729434,
+ "sha256": "62f81f46af1402611beef6b41a915ffdf970a33fd6fb1958c66fc40b50e82833",
+ "title": "Tork PeakServe® Automatic Continuous™ Paper Hand Towel Dispenser White H5",
+ "record": {
+  "productSku": "552540",
+  "productName": "Tork PeakServe® Automatic Continuous™ Paper Hand Towel Dispenser White H5",
+  "productType": "Dispenser",
+  "brand": "Tork",
+  "category": "Paper towels",
+  "subCategory": "Continuous Hand Towels",
+  "variants": [
+   "552540",
+   "552548"
+  ],
+  "successorProductIds": null,
+  "replacingProductIds": null,
+  "isDiscontinued": false,
+  "productStatus": "",
+  "localStatus": "ZA",
+  "validFrom": "2025-08-01T22:00:00Z",
+  "description": "Tork PeakServe Automatic dispenser is the latest innovation designed for high-traffic washrooms where staff needs to maximize cleaning time and maintain a good flow of people. It offers the longest battery lifetime* and dispenses in less than a second, time after time. Compatible with Tork PeakServe® Continuous™ hand towels, the system has a very high capacity of 1230 towels. The compressed refills are fast to load, can be topped up at any time and are easy to store and transport, enabling staff to focus on cleaning, not refilling.\n \n \n*Compared to Georgia Pacific enMotion 10 dispenses 150 rolls per battery set (144,000 10-inch towels) and Kimberly-Clark Icon dispenses 150,000 towels. Tork PeakServe Automatic dispenses at least 500,000 paper hand towels per battery set using refill article 105065.",
+  "uniqueSellingPoints": [
+   "Extra slim design: Attractive and space saving",
+   "High capacity: less maintenance and reduced risk of paper shortage",
+   "Top up with hand towels when it suits you. More flexibility means more time to clean"
+  ],
+  "references": [],
+  "systemName": "H5 - Continuous Hand Towel System",
+  "systemCode": "H5",
+  "quality": "Universal",
+  "designLine": "Elevation",
+  "dispenserType": "Sensor",
+  "dispenserPlacement": [
+   "Wall"
+  ],
+  "dispenserSize": "Standard",
+  "compatibleProducts": [
+   "105065",
+   "105066"
+  ],
+  "coN_Pieces": 1,
+  "coN_PackagingMaterial": "Plastic bag",
+  "trP_Pieces": 1,
+  "trP_CON": 1,
+  "trP_Pieces_formatted": "1 (1 CON)",
+  "trP_PackagingMaterial": "Carton",
+  "paL_TRP": 72,
+  "productPDPURL": "product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552540",
+  "formattedAttribute": "Sensor, White",
+  "color": [
+   "White"
+  ],
+  "systems": [
+   {
+    "code": "H5",
+    "name": "H5 - Continuous Hand Towel System"
+   }
+  ],
+  "keyBenefits": [
+   {
+    "short": "Elevation",
+    "long": "Leave a lasting impression on your guests with this sleek modern design"
+   },
+   {
+    "short": "High traffic",
+    "long": "Suitable for high traffic areas such as airports and sports arenas"
+   },
+   {
+    "short": "Sensor",
+    "long": "Sensor dispensing gives your guests the ultimate no-touch experience"
+   },
+   {
+    "short": "Refill indicator",
+    "long": "Easy to use and maintain, this dispenser comes with a refill indicator and a viewing window"
+   },
+   {
+    "short": "ADA compliant",
+    "long": "Adheres to Americans with Disabilities Act (ADA) standards and regulations"
+   }
+  ],
+  "specialDemands": [],
+  "productDataAttributes": [
+   {
+    "name": "System",
+    "value": "H5 - Continuous Hand Towel System"
+   },
+   {
+    "name": "Quality",
+    "value": "Universal"
+   },
+   {
+    "name": "Height",
+    "value": "25.15 in"
+   },
+   {
+    "name": "Width",
+    "value": "4.04 in"
+   },
+   {
+    "name": "Depth",
+    "value": "14.46 in"
+   },
+   {
+    "name": "Material",
+    "value": "Plastic"
+   },
+   {
+    "name": "Color",
+    "value": "White"
+   }
+  ],
+  "attributes": [
+   {
+    "code": "roll-net-weight",
+    "name": "Roll/Piece Net Weight",
+    "unit": "lb",
+    "value": "9.1933"
+   },
+   {
+    "code": "kind-of-material",
+    "name": "Dispenser Material",
+    "unit": null,
+    "value": "Plastic"
+   },
+   {
+    "code": "product-width-consumer-pack",
+    "name": "Width",
+    "unit": "mm",
+    "value": "355.6"
+   },
+   {
+    "code": "product-depth-consumer-pack",
+    "name": "Depth",
+    "unit": "mm",
+    "value": "101.6"
+   },
+   {
+    "code": "product-size",
+    "name": "Size",
+    "unit": null,
+    "value": "Standard"
+   },
+   {
+    "code": "dispenser-placement",
+    "name": "Dispenser Placement",
+    "unit": null,
+    "value": "Wall"
+   },
+   {
+    "code": "dispenser-type",
+    "name": "Dispenser Type",
+    "unit": null,
+    "value": "Sensor"
+   },
+   {
+    "code": "length-without-packaging",
+    "name": "Product length/depth (without packaging)",
+    "unit": "in",
+    "value": "14.465"
+   },
+   {
+    "code": "width-without-packaging",
+    "name": "Product width (without packaging)",
+    "unit": "in",
+    "value": "4.035"
+   },
+   {
+    "code": "height-without-packaging",
+    "name": "Product height (without packaging)",
+    "unit": "in",
+    "value": "25.149"
+   }
+  ],
+  "productDocuments": [
+   {
+    "type": "Mounting Instructions",
+    "url": "https://tork-images.essity.com/images-c5/744/655744/original/instruktionsmanual-552540-552548-na.pdf"
+   }
+  ],
+  "downloads": [
+   {
+    "title": "MOUNTING INSTRUCTIONS VIDEO",
+    "url": "https://www.torkglobal.com/iv/h5/aut/default.html"
+   }
+  ]
+ },
+ "page_text": "Back\nHome\n/\nPaper hand towels\n/\nDispensers\n/\nContinuous Hand Towel dispensers\n/\nTork PeakServe® Automatic Continuous™ Paper Hand Towel Dispenser White H5\n1 / 9\n1 of 9\n552540\nTork PeakServe\n®\nAutomatic Continuous™ Paper Hand Towel Dispenser White H5\nColor\n+ More\nDesign Line\nElevation\nDispenser Type\nSensor\nSub Category\nContinuous Hand Towels\nDownload data sheet\nKey benefits\nDescription\nSpecs\nDelivery\nResources\nReviews\nKey benefits\nElevation\nLeave a lasting impression on your guests with this sleek modern design\nHigh traffic\nSuitable for high traffic areas such as airports and sports arenas\nSensor\nSensor dispensing gives your guests the ultimate no-touch experience\nRefill indicator\nEasy to use and maintain, this dispenser comes with a refill indicator and a viewing window\nDescription\nTork PeakServe Automatic dispenser is the latest innovation designed for high-traffic washrooms where staff needs to maximize cleaning time and maintain a good flow of people. It offers the longest battery lifetime* and dispenses in less than a second, time after time. Compatible with Tork PeakServe® Continuous™ hand towels, the system has a very high capacity of 1230 towels. The compressed refills are fast to load, can be topped up at any time and are easy to store and transport, enabling staff to focus on cleaning, not refilling.\n*Compared to Georgia Pacific enMotion 10 dispenses 150 rolls per battery set (144,000 10-inch towels) and Kimberly-Clark Icon dispenses 150,000 towels. Tork PeakServe Automatic dispenses at least 500,000 paper hand towels per battery set using refill article 105065.\nExtra slim design: Attractive and space saving\nHigh capacity: less maintenance and reduced risk of paper shortage\nTop up with hand towels when it suits you. More flexibility means more time to clean\nWorks with\n105065\nTork Advanced PeakServe Continuous Hand Towel\n105066\nTork PeakServe Continuous Hand Towel\nProduct specifications\nSystem\nH5 - Continuous Hand Towel System\nQuality\nUniversal\nHeight\n25.15 in\nWidth\n4.04 in\nDepth\n14.46 in\nMaterial\nPlastic\nColor\nWhite\nDelivery details\nConsumer units (CON)\nTransport Units (TRP)\nPallet (PAL)\nEAN\n10073286670066\n10073286670066\n7322542575086\nPackage material\nPlastic bag\nCarton\n-\nUnits\n1\n1 (1 CON)\n72(72 TRP)\nGross weight\n10.55 lb\n10.55 lb\n759.38 lb\nHeight\n25.15 in\n27.91 in\n83.73 in\nLength\n4.04 in\n15.28 in\n46.58 in\nWidth\n14.46 in\n4.84 in\n39.45 in\nNet weight\n9.19 lb\n9.19 lb\n661.92 lb\nVolume\n0.85 ft3\n1.19 ft3\n89.03 ft3\nLayer per Pallet\n-\n-\n3\nTransport Units per Layer\n-\n-\n24\nConsumer units (CON)\nEAN\n10073286670066\nPackage material\nPlastic bag\nUnits\n1\nGross weight\n10.55 lb\nHeight\n25.15 in\nLength\n4.04 in\nWidth\n14.46 in\nNet weight\n9.19 lb\nVolume\n0.85 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nTransport Units (TRP)\nEAN\n10073286670066\nPackage material\nCarton\nUnits\n1 (1 CON)\nGross weight\n10.55 lb\nHeight\n27.91 in\nLength\n15.28 in\nWidth\n4.84 in\nNet weight\n9.19 lb\nVolume\n1.19 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nPallet (PAL)\nEAN\n7322542575086\nPackage material\n-\nUnits\n72(72 TRP)\nGross weight\n759.38 lb\nHeight\n83.73 in\nLength\n46.58 in\nWidth\n39.45 in\nNet weight\n661.92 lb\nVolume\n89.03 ft3\nLayer per Pallet\n3\nTransport Units per Layer\n24\nResources\nReviews"
+}

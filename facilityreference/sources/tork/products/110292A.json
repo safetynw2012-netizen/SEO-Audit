@@ -1,0 +1,251 @@
+{
+ "id": "tork:product:110292A",
+ "kind": "product",
+ "brand": "Tork",
+ "sku": "110292A",
+ "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/other-toilet-paper-and-systems/110292A",
+ "final_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/other-toilet-paper-and-systems/110292A",
+ "fetched_at": "2026-12-23T01:55:51.522Z",
+ "http_status": 200,
+ "bytes": 679772,
+ "sha256": "643a88693e0166f838b4d6cf16b258fa52985d3da2d76a9d92303bf77d5c7c6b",
+ "title": "Tork Advanced High Capacity Bath Tissue Roll",
+ "record": {
+  "productSku": "110292A",
+  "productName": "Tork Advanced High Capacity Bath Tissue Roll",
+  "productType": "Refill",
+  "brand": "Tork",
+  "category": "Toilet paper",
+  "subCategory": "Other Toilet Paper Systems",
+  "variants": null,
+  "successorProductIds": null,
+  "replacingProductIds": null,
+  "isDiscontinued": false,
+  "productStatus": "",
+  "localStatus": "ZA",
+  "validFrom": null,
+  "description": "Tork Advanced High Capacity 2-Ply Bath Tissue provides hygienic dispensing while reducing waste and maintenance expense. Enhances image to everyday washrooms with limited space. High capacity rolls eliminate service outages.",
+  "uniqueSellingPoints": [
+   "Easy start tail seal to prevent waste",
+   "High capacity: less maintenance and reduced risk of paper shortage",
+   "Individually wrapped rolls for hygiene and cleanliness",
+   "Attractive décor: designed to make a great impression",
+   "Tork bath tissue has rapid breakup, ideal for all plumbing systems"
+  ],
+  "references": [],
+  "systemName": "T26 - High-Capacity plugged core toilet paper system",
+  "systemCode": "T26",
+  "quality": "Advanced",
+  "designLine": "",
+  "dispenserType": "",
+  "dispenserPlacement": null,
+  "dispenserSize": "",
+  "compatibleProducts": [
+   "555620",
+   "555628"
+  ],
+  "coN_Pieces": 1,
+  "coN_PackagingMaterial": "Band",
+  "trP_Pieces": 36,
+  "trP_CON": 36,
+  "trP_Pieces_formatted": "36 (36 CON)",
+  "trP_PackagingMaterial": "Carton",
+  "paL_TRP": 48,
+  "productPDPURL": "product/toilet-paper/refills/other-toilet-paper-and-systems/110292A",
+  "formattedAttribute": "Advanced, White",
+  "color": [
+   "White"
+  ],
+  "systems": [
+   {
+    "code": "T26",
+    "name": "T26 - High-Capacity plugged core toilet paper system"
+   }
+  ],
+  "keyBenefits": [
+   {
+    "short": "High Capacity",
+    "long": "Long length rolls, accomodates more volume"
+   },
+   {
+    "short": "100 % Recycled",
+    "long": "Sustainable product made from 100% recycled fibers."
+   },
+   {
+    "short": "Embossing",
+    "long": "Attractive Tork Leaf décor: designed to make a great impression."
+   }
+  ],
+  "specialDemands": [
+   {
+    "code": "Environmental Label",
+    "description": "Environmental Label"
+   },
+   {
+    "code": "Tork Easy Handling ® Box",
+    "description": "Tork Easy Handling® Box – for easier carrying, opening and disposing of packaging"
+   }
+  ],
+  "productDataAttributes": [
+   {
+    "name": "System",
+    "value": "T26 - High-Capacity plugged core toilet paper system"
+   },
+   {
+    "name": "Quality",
+    "value": "Advanced"
+   },
+   {
+    "name": "Roll length",
+    "value": "312.50 ft"
+   },
+   {
+    "name": "Roll width",
+    "value": "3.77 in"
+   },
+   {
+    "name": "Roll diameter",
+    "value": "5.40 in"
+   },
+   {
+    "name": "Core Inner Diameter",
+    "value": "1.65 in"
+   },
+   {
+    "name": "Number of sheets",
+    "value": "1000"
+   },
+   {
+    "name": "Sheet length",
+    "value": "3.75 in"
+   },
+   {
+    "name": "Ply",
+    "value": "2"
+   },
+   {
+    "name": "Print",
+    "value": "No"
+   },
+   {
+    "name": "Embossing",
+    "value": "Yes"
+   },
+   {
+    "name": "Color",
+    "value": "White"
+   },
+   {
+    "name": "Folding type",
+    "value": "Roll"
+   }
+  ],
+  "attributes": [
+   {
+    "code": "roll-length",
+    "name": "Roll length",
+    "unit": "ft",
+    "value": "312.5"
+   },
+   {
+    "code": "roll-width",
+    "name": "Roll width",
+    "unit": "in",
+    "value": "3.77008"
+   },
+   {
+    "code": "roll-diameter",
+    "name": "Roll diameter",
+    "unit": "in",
+    "value": "5.4"
+   },
+   {
+    "code": "roll-gross-weight",
+    "name": "Roll Gross Weight",
+    "unit": "lb",
+    "value": "0.575974"
+   },
+   {
+    "code": "roll-net-weight",
+    "name": "Roll/Piece Net Weight",
+    "unit": "lb",
+    "value": "0.575974"
+   },
+   {
+    "code": "number-of-sheets",
+    "name": "Number of Sheets",
+    "unit": null,
+    "value": "1000"
+   },
+   {
+    "code": "sheet-length",
+    "name": "Sheet length",
+    "unit": "in",
+    "value": "3.75"
+   },
+   {
+    "code": "core-inner-diameter",
+    "name": "Core inside diameter",
+    "unit": "in",
+    "value": "1.65"
+   },
+   {
+    "code": "ply",
+    "name": "Ply",
+    "unit": null,
+    "value": "2"
+   },
+   {
+    "code": "print",
+    "name": "Print",
+    "unit": null,
+    "value": "false"
+   },
+   {
+    "code": "brightness",
+    "name": "Brightness",
+    "unit": null,
+    "value": "68"
+   },
+   {
+    "code": "fiber-type",
+    "name": "Fibre Type",
+    "unit": null,
+    "value": "Recycled"
+   },
+   {
+    "code": "piece-technology",
+    "name": "Piece technology",
+    "unit": null,
+    "value": "DC"
+   },
+   {
+    "code": "total-grammage",
+    "name": "Total Grammage",
+    "unit": "lb/ft2",
+    "value": "0.0036"
+   },
+   {
+    "code": "number-of-sheets",
+    "name": "Number of Sheets",
+    "unit": null,
+    "value": "1000"
+   },
+   {
+    "code": "folding-type",
+    "name": "Folding type",
+    "unit": null,
+    "value": "Roll"
+   },
+   {
+    "code": "embossing",
+    "name": "Embossing",
+    "unit": null,
+    "value": "true"
+   }
+  ],
+  "productDocuments": [],
+  "downloads": []
+ },
+ "page_text": "Back\nHome\n/\nToilet paper\n/\nRefills\n/\nOther toilet papers & systems\n/\nTork Advanced High Capacity Bath Tissue Roll\n1 / 8\n1 of 8\n110292A\nTork Advanced High Capacity Bath Tissue Roll\nQuality\nAdvanced\nNumber of plies\n2\nUnits per case\n36\nDownload data sheet\nCertified by\nLearn more\nEcoLogo\nFSC Recycled credit\nTork Easy Handling ® Box\nKey benefits\nDescription\nSpecs\nDelivery\nResources\nReviews\nKey benefits\nHigh Capacity\nLong length rolls, accomodates more volume\n100 % Recycled\nSustainable product made from 100% recycled fibers.\nEmbossing\nAttractive Tork Leaf décor: designed to make a great impression.\nDescription\nTork Advanced High Capacity 2-Ply Bath Tissue provides hygienic dispensing while reducing waste and maintenance expense. Enhances image to everyday washrooms with limited space. High capacity rolls eliminate service outages.\nEasy start tail seal to prevent waste\nHigh capacity: less maintenance and reduced risk of paper shortage\nIndividually wrapped rolls for hygiene and cleanliness\nAttractive décor: designed to make a great impression\nTork bath tissue has rapid breakup, ideal for all plumbing systems\nWorks with\n555620\nTork Twin Toilet Paper Roll Dispenser White T26\n555628\nTork Twin Toilet Paper Dispenser Black T26\nProduct specifications\nSystem\nT26 - High-Capacity plugged core toilet paper system\nQuality\nAdvanced\nRoll length\n312.50 ft\nRoll width\n3.77 in\nRoll diameter\n5.40 in\nCore Inner Diameter\n1.65 in\nNumber of sheets\n1000\nSheet length\n3.75 in\nPly\n2\nPrint\nNo\nEmbossing\nYes\nColor\nWhite\nFolding type\nRoll\nDelivery details\nConsumer units (CON)\nTransport Units (TRP)\nPallet (PAL)\nEAN\n73286620347\n10073286620344\n7322540844412\nPackage material\nBand\nCarton\n-\nUnits\n1\n36 (36 CON)\n1728(48 TRP)\nGross weight\n0.58 lb\n22.25 lb\n1068.06 lb\nHeight\n5.39 in\n11.61 in\n93 in\nLength\n3.82 in\n21.73 in\n49.12 in\nWidth\n5.39 in\n16.38 in\n43.50 in\nNet weight\n0.58 lb\n20.73 lb\n995.28 lb\nVolume\n0.06 ft3\n2.39 ft3\n115.01 ft3\nLayer per Pallet\n-\n-\n8\nTransport Units per Layer\n-\n-\n6\nConsumer units (CON)\nEAN\n73286620347\nPackage material\nBand\nUnits\n1\nGross weight\n0.58 lb\nHeight\n5.39 in\nLength\n3.82 in\nWidth\n5.39 in\nNet weight\n0.58 lb\nVolume\n0.06 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nTransport Units (TRP)\nEAN\n10073286620344\nPackage material\nCarton\nUnits\n36 (36 CON)\nGross weight\n22.25 lb\nHeight\n11.61 in\nLength\n21.73 in\nWidth\n16.38 in\nNet weight\n20.73 lb\nVolume\n2.39 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nPallet (PAL)\nEAN\n7322540844412\nPackage material\n-\nUnits\n1728(48 TRP)\nGross weight\n1068.06 lb\nHeight\n93 in\nLength\n49.12 in\nWidth\n43.50 in\nNet weight\n995.28 lb\nVolume\n115.01 ft3\nLayer per Pallet\n8\nTransport Units per Layer\n6\nResources\nReviews\nTork Advanced High Capacity Bath Tissue Roll\nWhere to buy"
+}

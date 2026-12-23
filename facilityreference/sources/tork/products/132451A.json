@@ -1,0 +1,246 @@
+{
+ "id": "tork:product:132451A",
+ "kind": "product",
+ "brand": "Tork",
+ "sku": "132451A",
+ "url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/industrial-wiping-papers/132451A",
+ "final_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/industrial-wiping-papers/132451A",
+ "fetched_at": "2026-12-23T01:56:04.521Z",
+ "http_status": 200,
+ "bytes": 678435,
+ "sha256": "ab422b8d44c2d5ab01d564dcf305fe70e32fed70354602452c0691ac97608e24",
+ "title": "Tork Industrial Paper Wiper, Centerfeed",
+ "record": {
+  "productSku": "132451A",
+  "productName": "Tork Industrial Paper Wiper, Centerfeed",
+  "productType": "Refill",
+  "brand": "Tork",
+  "category": "Wipers and cloths",
+  "subCategory": "Wiper roll",
+  "variants": null,
+  "successorProductIds": null,
+  "replacingProductIds": null,
+  "isDiscontinued": false,
+  "productStatus": "",
+  "localStatus": "ZA",
+  "validFrom": "2012-08-09T22:00:00Z",
+  "description": "Tork Industrial Paper Wipers are multipurpose wipers that are ideal for industrial wiping tasks and hand wiping. This wiper can be used in the Tork® Performance Centrefeed dispenser, which is a compact versatile solution for professional environments where both hand and surface wiping is required.",
+  "uniqueSellingPoints": [
+   "4-Ply material: excellent for absorbing  large amounts of oil and water",
+   "Durable and strong for Heavy-Duty wiping tasks, while gentle to use on hands and face",
+   "Particularly good for cleaning glass - does not leave any lint or streaks on surfaces"
+  ],
+  "references": [],
+  "systemName": "M2 - Centerfeed hand towel system",
+  "systemCode": "M2",
+  "quality": "Advanced",
+  "designLine": "",
+  "dispenserType": "",
+  "dispenserPlacement": null,
+  "dispenserSize": "",
+  "compatibleProducts": [
+   "559020A",
+   "559028A",
+   "659020",
+   "659028"
+  ],
+  "coN_Pieces": 1,
+  "coN_PackagingMaterial": "Roll",
+  "trP_Pieces": 4,
+  "trP_CON": 4,
+  "trP_Pieces_formatted": "4 (4 CON)",
+  "trP_PackagingMaterial": "Carton",
+  "paL_TRP": 81,
+  "productPDPURL": "product/wiping-cleaning/wiping-papers/industrial-wiping-papers/132451A",
+  "formattedAttribute": "Advanced, Blue",
+  "color": [
+   "Blue"
+  ],
+  "systems": [
+   {
+    "code": "M2",
+    "name": "M2 - Centerfeed hand towel system"
+   }
+  ],
+  "keyBenefits": [
+   {
+    "short": "Super absorbent",
+    "long": "Superior absorption to save time and reduce waste."
+   },
+   {
+    "short": "Multipurpose",
+    "long": "Will handle a wide range of wiping tasks."
+   },
+   {
+    "short": "100 % Recycled",
+    "long": "Sustainable product made from 100% recycled fibers."
+   }
+  ],
+  "specialDemands": [
+   {
+    "code": "Environmental Label",
+    "description": "Environmental Label"
+   }
+  ],
+  "productDataAttributes": [
+   {
+    "name": "System",
+    "value": "M2 - Centerfeed hand towel system"
+   },
+   {
+    "name": "Quality",
+    "value": "Advanced"
+   },
+   {
+    "name": "Roll length",
+    "value": "249.38 ft"
+   },
+   {
+    "name": "Roll width",
+    "value": "10 in"
+   },
+   {
+    "name": "Roll diameter",
+    "value": "7.50 in"
+   },
+   {
+    "name": "Number of sheets",
+    "value": "190"
+   },
+   {
+    "name": "Sheet length",
+    "value": "15.75 in"
+   },
+   {
+    "name": "Core inner diameter",
+    "value": "2.90 in"
+   },
+   {
+    "name": "Ply",
+    "value": "4"
+   },
+   {
+    "name": "Print",
+    "value": "No"
+   },
+   {
+    "name": "Embossing",
+    "value": "No"
+   },
+   {
+    "name": "Color",
+    "value": "Blue"
+   },
+   {
+    "name": "Folding type",
+    "value": "Roll"
+   }
+  ],
+  "attributes": [
+   {
+    "code": "roll-length",
+    "name": "Roll length",
+    "unit": "ft",
+    "value": "249.377"
+   },
+   {
+    "code": "roll-width",
+    "name": "Roll width",
+    "unit": "in",
+    "value": "10"
+   },
+   {
+    "code": "roll-diameter",
+    "name": "Roll diameter",
+    "unit": "in",
+    "value": "7.5"
+   },
+   {
+    "code": "roll-gross-weight",
+    "name": "Roll Gross Weight",
+    "unit": "lb",
+    "value": "3.32499"
+   },
+   {
+    "code": "roll-net-weight",
+    "name": "Roll/Piece Net Weight",
+    "unit": "lb",
+    "value": "3.32499"
+   },
+   {
+    "code": "number-of-sheets",
+    "name": "Number of Sheets",
+    "unit": null,
+    "value": "190"
+   },
+   {
+    "code": "sheet-length",
+    "name": "Sheet length",
+    "unit": "in",
+    "value": "15.75"
+   },
+   {
+    "code": "core-inner-diameter",
+    "name": "Core inside diameter",
+    "unit": "in",
+    "value": "2.9"
+   },
+   {
+    "code": "ply",
+    "name": "Ply",
+    "unit": null,
+    "value": "4"
+   },
+   {
+    "code": "print",
+    "name": "Print",
+    "unit": null,
+    "value": "false"
+   },
+   {
+    "code": "fiber-type",
+    "name": "Fibre Type",
+    "unit": null,
+    "value": "Recycled"
+   },
+   {
+    "code": "piece-technology",
+    "name": "Piece technology",
+    "unit": null,
+    "value": "DC/WC"
+   },
+   {
+    "code": "total-grammage",
+    "name": "Total Grammage",
+    "unit": "lb/ft2",
+    "value": "0.0098"
+   },
+   {
+    "code": "number-of-sheets",
+    "name": "Number of Sheets",
+    "unit": null,
+    "value": "190"
+   },
+   {
+    "code": "folding-type",
+    "name": "Folding type",
+    "unit": null,
+    "value": "Roll"
+   },
+   {
+    "code": "embossing",
+    "name": "Embossing",
+    "unit": null,
+    "value": "false"
+   }
+  ],
+  "productDocuments": [
+   {
+    "type": "Safety Data Sheet",
+    "url": "https://tork-images.essity.com/images-c5/552/188552/original/132451a-sds-tork-industrial-paper-wiper-centerfeed-english.pdf"
+   }
+  ],
+  "downloads": []
+ },
+ "page_text": "Back\nHome\n/\nWiping & Cleaning\n/\nWiping papers\n/\nIndustrial wiping papers\n/\nTork Industrial Paper Wiper, Centerfeed\n1 / 7\n1 of 7\n132451A\nTork Industrial Paper Wiper, Centerfeed\nRoll Length\n249.38 ft\nUnits per case\n4\nDownload data sheet\nCertified by\nLearn more\nEcoLogo\nKey benefits\nDescription\nSpecs\nDelivery\nResources\nReviews\nKey benefits\nSuper absorbent\nSuperior absorption to save time and reduce waste.\nMultipurpose\nWill handle a wide range of wiping tasks.\n100 % Recycled\nSustainable product made from 100% recycled fibers.\nDescription\nTork Industrial Paper Wipers are multipurpose wipers that are ideal for industrial wiping tasks and hand wiping. This wiper can be used in the Tork® Performance Centrefeed dispenser, which is a compact versatile solution for professional environments where both hand and surface wiping is required.\n4-Ply material: excellent for absorbing large amounts of oil and water\nDurable and strong for Heavy-Duty wiping tasks, while gentle to use on hands and face\nParticularly good for cleaning glass - does not leave any lint or streaks on surfaces\nWorks with\n559020A\nTork Centerfeed Towel Dispenser White M2\n559028A\nTork Industrial Centerfeed Towel Dispenser Black M2\n659020\nTork Centerfeed Industrial Paper Towel Dispenser White M2\n659028\nTork Centerfeed Dispenser Red and Smoke M2\nProduct specifications\nSystem\nM2 - Centerfeed hand towel system\nQuality\nAdvanced\nRoll length\n249.38 ft\nRoll width\n10 in\nRoll diameter\n7.50 in\nNumber of sheets\n190\nSheet length\n15.75 in\nCore inner diameter\n2.90 in\nPly\n4\nPrint\nNo\nEmbossing\nNo\nColor\nBlue\nFolding type\nRoll\nDelivery details\nConsumer units (CON)\nTransport Units (TRP)\nPallet (PAL)\nEAN\n73286620552\n10073286620559\n7322540844467\nPackage material\nRoll\nCarton\n-\nUnits\n1\n4 (4 CON)\n324(81 TRP)\nGross weight\n3.32 lb\n14.44 lb\n1169.31 lb\nHeight\n7.52 in\n10.75 in\n96.75 in\nLength\n10 in\n15.12 in\n45.38 in\nWidth\n7.52 in\n15.12 in\n45.38 in\nNet weight\n3.32 lb\n13.30 lb\n1077.30 lb\nVolume\n0.33 ft3\n1.42 ft3\n115.28 ft3\nLayer per Pallet\n-\n-\n9\nTransport Units per Layer\n-\n-\n9\nConsumer units (CON)\nEAN\n73286620552\nPackage material\nRoll\nUnits\n1\nGross weight\n3.32 lb\nHeight\n7.52 in\nLength\n10 in\nWidth\n7.52 in\nNet weight\n3.32 lb\nVolume\n0.33 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nTransport Units (TRP)\nEAN\n10073286620559\nPackage material\nCarton\nUnits\n4 (4 CON)\nGross weight\n14.44 lb\nHeight\n10.75 in\nLength\n15.12 in\nWidth\n15.12 in\nNet weight\n13.30 lb\nVolume\n1.42 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nPallet (PAL)\nEAN\n7322540844467\nPackage material\n-\nUnits\n324(81 TRP)\nGross weight\n1169.31 lb\nHeight\n96.75 in\nLength\n45.38 in\nWidth\n45.38 in\nNet weight\n1077.30 lb\nVolume\n115.28 ft3\nLayer per Pallet\n9\nTransport Units per Layer\n9\nResources\nReviews\nTork Industrial Paper Wiper, Centerfeed\nWhere to buy"
+}

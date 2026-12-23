@@ -99,7 +99,10 @@ test('case quantity calculation', () => {
 });
 
 test('restock list uses manufacturer case sizes and refuses to guess', () => {
-  const lines = restockList(index, [
+  // Every refill now has a manufacturer case size, so take one away to prove nothing is guessed.
+  const noCase = structuredClone(db);
+  delete noCase.refills.find((r) => r.id === 'tork-400031').units_per_case;
+  const lines = restockList(buildIndex(noCase), [
     { refillId: 'tork-290095', dispensers: 6, unitsPerDispenserPerWeek: 1, weeks: 4 },
     { refillId: 'tork-110292a', dispensers: 8, unitsPerDispenserPerWeek: 3, weeks: 4 },
     { refillId: 'tork-400031', dispensers: 6, unitsPerDispenserPerWeek: 0.25, weeks: 4 },

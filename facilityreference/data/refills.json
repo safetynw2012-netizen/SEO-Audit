@@ -1,328 +1,56 @@
 [
   {
-    "id": "tork-290088",
+    "id": "tork-100230",
     "brand": "Tork",
-    "article": "290088",
+    "article": "100230",
     "aliases": [],
-    "category": "hand-towel-roll",
-    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290088",
+    "category": "centerfeed",
+    "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/100230",
     "name": {
-      "v": "Tork Universal Matic Hand Towel Roll, 1-Ply",
+      "v": "Tork Premium Extra Soft Centerfeed Hand Towel, 1-Ply, White",
       "ev": [
-        "E136"
+        "E414"
       ]
     },
     "system_label": {
-      "v": "H1",
+      "v": "M2 - Centerfeed hand towel system",
       "ev": [
-        "E137"
+        "E415"
       ]
     },
+    "system_codes": [
+      "M2"
+    ],
     "units_per_case": {
       "v": 6,
       "ev": [
-        "E138"
+        "E416"
       ]
     },
     "unit_label": "rolls",
     "ply": {
       "v": "1-ply",
       "ev": [
-        "E139"
+        "E417"
       ]
     },
     "per_unit": [
       {
-        "v": "700 ft per roll",
+        "v": "299.92 ft per roll",
         "ev": [
-          "E140"
+          "E418"
         ]
       },
       {
-        "v": "884 towels per roll in the Tork Matic dispenser",
+        "v": "305 sheets per roll",
         "ev": [
-          "E141"
+          "E419"
         ]
       },
       {
-        "v": "1,050 towels per roll at the Intuition 8-inch setting",
+        "v": "7.80 in roll diameter",
         "ev": [
-          "E142"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tork-290089",
-    "brand": "Tork",
-    "article": "290089",
-    "aliases": [],
-    "category": "hand-towel-roll",
-    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290089",
-    "name": {
-      "v": "Tork Universal Matic Hand Towel Roll, 1-Ply",
-      "ev": [
-        "E143"
-      ]
-    },
-    "system_label": {
-      "v": "H1",
-      "ev": [
-        "E144"
-      ]
-    },
-    "units_per_case": {
-      "v": 6,
-      "ev": [
-        "E145"
-      ]
-    },
-    "unit_label": "rolls",
-    "ply": {
-      "v": "1-ply",
-      "ev": [
-        "E146"
-      ]
-    },
-    "per_unit": [
-      {
-        "v": "700 ft per roll",
-        "ev": [
-          "E147"
-        ]
-      },
-      {
-        "v": "884 towels per roll in the Tork Matic dispenser",
-        "ev": [
-          "E148"
-        ]
-      },
-      {
-        "v": "1,050 towels per roll at the Intuition 8-inch setting",
-        "ev": [
-          "E149"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tork-290094",
-    "brand": "Tork",
-    "article": "290094",
-    "aliases": [],
-    "category": "hand-towel-roll",
-    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290094",
-    "name": {
-      "v": "Tork Premium Extra Soft Matic Hand Towel Roll",
-      "ev": [
-        "E150"
-      ]
-    },
-    "system_label": {
-      "v": "H1",
-      "ev": [
-        "E151"
-      ]
-    },
-    "units_per_case": {
-      "v": 6,
-      "ev": [
-        "E152"
-      ]
-    },
-    "unit_label": "rolls",
-    "ply": {
-      "v": "2-ply",
-      "ev": [
-        "E153"
-      ]
-    },
-    "per_unit": []
-  },
-  {
-    "id": "tork-290095",
-    "brand": "Tork",
-    "article": "290095",
-    "aliases": [],
-    "category": "hand-towel-roll",
-    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290095",
-    "name": {
-      "v": "Tork Advanced Soft Matic Hand Towel Roll, 1-Ply",
-      "ev": [
-        "E154"
-      ]
-    },
-    "system_label": {
-      "v": "H1",
-      "ev": [
-        "E155"
-      ]
-    },
-    "units_per_case": {
-      "v": 6,
-      "ev": [
-        "E156"
-      ]
-    },
-    "unit_label": "rolls",
-    "ply": {
-      "v": "1-ply",
-      "ev": [
-        "E157"
-      ]
-    },
-    "per_unit": [
-      {
-        "v": "900 ft per roll",
-        "ev": [
-          "E158"
-        ]
-      },
-      {
-        "v": "1,136 towels per roll in the Tork Matic dispenser",
-        "ev": [
-          "E159"
-        ]
-      },
-      {
-        "v": "1,350 towels per roll at the Intuition 8-inch setting",
-        "ev": [
-          "E160"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tork-290096",
-    "brand": "Tork",
-    "article": "290096",
-    "aliases": [],
-    "category": "hand-towel-roll",
-    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290096",
-    "name": {
-      "v": "Tork Premium Soft Matic Hand Towel Roll, 2-Ply",
-      "ev": [
-        "E161"
-      ]
-    },
-    "system_label": {
-      "v": "H1",
-      "ev": [
-        "E162"
-      ]
-    },
-    "units_per_case": {
-      "v": 6,
-      "ev": [
-        "E163"
-      ]
-    },
-    "unit_label": "rolls",
-    "ply": {
-      "v": "2-ply",
-      "ev": [
-        "E164"
-      ]
-    },
-    "per_unit": [
-      {
-        "v": "575 ft per roll",
-        "ev": [
-          "E165"
-        ]
-      },
-      {
-        "v": "726 towels per roll in the Tork Matic dispenser",
-        "ev": [
-          "E166"
-        ]
-      },
-      {
-        "v": "862 towels per roll at the Intuition 8-inch setting",
-        "ev": [
-          "E167"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tork-105065",
-    "brand": "Tork",
-    "article": "105065",
-    "aliases": [],
-    "category": "hand-towel-continuous",
-    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/continuous-hand-towels/105065",
-    "name": {
-      "v": "Tork Advanced PeakServe Continuous Hand Towel",
-      "ev": [
-        "E168"
-      ]
-    },
-    "system_label": {
-      "v": "H5",
-      "ev": [
-        "E169"
-      ]
-    },
-    "units_per_case": {
-      "v": 12,
-      "ev": [
-        "E170"
-      ]
-    },
-    "unit_label": "bundles",
-    "ply": {
-      "v": "1-ply",
-      "ev": [
-        "E171"
-      ]
-    },
-    "per_unit": [
-      {
-        "v": "410 towels per bundle",
-        "ev": [
-          "E172"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tork-105066",
-    "brand": "Tork",
-    "article": "105066",
-    "aliases": [],
-    "category": "hand-towel-continuous",
-    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/continuous-hand-towels/105066",
-    "name": {
-      "v": "Tork PeakServe Continuous Paper Hand Towels White H5",
-      "ev": [
-        "E173"
-      ]
-    },
-    "system_label": {
-      "v": "H5",
-      "ev": [
-        "E174"
-      ]
-    },
-    "units_per_case": {
-      "v": 12,
-      "ev": [
-        "E175"
-      ]
-    },
-    "unit_label": "bundles",
-    "ply": {
-      "v": "1-ply",
-      "ev": [
-        "E176"
-      ]
-    },
-    "per_unit": [
-      {
-        "v": "270 towels per bundle",
-        "ev": [
-          "E177"
+          "E420"
         ]
       }
     ]
@@ -337,30 +65,61 @@
     "name": {
       "v": "Tork Advanced Xpress Multifold Hand Towel, 3-Panel",
       "ev": [
-        "E178"
+        "E421"
       ]
     },
+    "system_label": {
+      "v": "H2 - Multifold Hand Towel System",
+      "ev": [
+        "E422"
+      ]
+    },
+    "system_codes": [
+      "H2"
+    ],
     "units_per_case": {
       "v": 16,
       "ev": [
-        "E179"
+        "E423"
       ]
     },
     "unit_label": "packs",
     "ply": {
       "v": "2-ply",
       "ev": [
-        "E180"
+        "E424"
       ]
     },
     "per_unit": [
       {
         "v": "189 towels per pack",
         "ev": [
-          "E181"
+          "E425"
+        ]
+      },
+      {
+        "v": "3,024 towels per case",
+        "ev": [
+          "E426"
         ]
       }
-    ]
+    ],
+    "lifecycle": {
+      "replaces": [
+        {
+          "article": "101291",
+          "ev": [
+            "E427"
+          ]
+        },
+        {
+          "article": "MB571",
+          "ev": [
+            "E428"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "tork-101298",
@@ -370,321 +129,375 @@
     "category": "hand-towel-folded",
     "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/101298",
     "name": {
-      "v": "Tork Xpress Soft Multifold Hand Towel, 4-Panel",
+      "v": "Tork Xpress Soft Multifold Hand Towel, 4 panel",
       "ev": [
-        "E182"
+        "E429"
       ]
     },
+    "system_label": {
+      "v": "H2 - Multifold Hand Towel System",
+      "ev": [
+        "E430"
+      ]
+    },
+    "system_codes": [
+      "H2"
+    ],
     "units_per_case": {
       "v": 16,
       "ev": [
-        "E183"
+        "E431"
       ]
     },
     "unit_label": "packs",
     "ply": {
       "v": "2-ply",
       "ev": [
-        "E184"
+        "E432"
       ]
     },
     "per_unit": [
       {
         "v": "94 towels per pack",
         "ev": [
-          "E185"
+          "E433"
+        ]
+      },
+      {
+        "v": "1,504 towels per case",
+        "ev": [
+          "E434"
         ]
       }
     ]
   },
   {
-    "id": "tork-mb579",
+    "id": "tork-105065",
     "brand": "Tork",
-    "article": "MB579",
+    "article": "105065",
     "aliases": [],
-    "category": "hand-towel-folded",
-    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MB579",
+    "category": "hand-towel-continuous",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/continuous-hand-towels/105065",
     "name": {
-      "v": "Tork Premium Soft Xpress Multifold Hand Towel",
+      "v": "Tork Advanced PeakServe Continuous Hand Towel",
       "ev": [
-        "E186"
+        "E435"
       ]
     },
-    "per_unit": []
-  },
-  {
-    "id": "tork-420580",
-    "brand": "Tork",
-    "article": "420580",
-    "aliases": [],
-    "category": "hand-towel-folded",
-    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/420580",
-    "name": {
-      "v": "Tork Multifold Hand Towel White H2",
+    "system_label": {
+      "v": "H5 - Continuous Hand Towel System",
       "ev": [
-        "E187"
+        "E436"
       ]
     },
+    "system_codes": [
+      "H5"
+    ],
     "units_per_case": {
       "v": 12,
       "ev": [
-        "E188"
+        "E437"
       ]
     },
     "unit_label": "packs",
     "ply": {
       "v": "1-ply",
       "ev": [
-        "E189"
+        "E438"
       ]
     },
     "per_unit": [
       {
-        "v": "250 towels per pack",
+        "v": "410 towels per pack",
         "ev": [
-          "E190"
+          "E439"
+        ]
+      },
+      {
+        "v": "4,920 towels per case",
+        "ev": [
+          "E440"
         ]
       }
     ]
   },
   {
-    "id": "tork-424824",
+    "id": "tork-105066",
     "brand": "Tork",
-    "article": "424824",
+    "article": "105066",
     "aliases": [],
-    "category": "hand-towel-folded",
-    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/424824",
+    "category": "hand-towel-continuous",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/continuous-hand-towels/105066",
     "name": {
-      "v": "Tork Multifold Hand Towel White H2",
+      "v": "Tork PeakServe Continuous Hand Towel",
       "ev": [
-        "E191"
+        "E441"
       ]
     },
+    "system_label": {
+      "v": "H5 - Continuous Hand Towel System",
+      "ev": [
+        "E442"
+      ]
+    },
+    "system_codes": [
+      "H5"
+    ],
+    "units_per_case": {
+      "v": 12,
+      "ev": [
+        "E443"
+      ]
+    },
+    "unit_label": "packs",
     "ply": {
       "v": "1-ply",
       "ev": [
-        "E192"
+        "E444"
       ]
     },
     "per_unit": [
       {
-        "v": "250 towels per pack",
+        "v": "270 towels per pack",
         "ev": [
-          "E193"
+          "E445"
+        ]
+      },
+      {
+        "v": "3,240 towels per case",
+        "ev": [
+          "E446"
         ]
       }
     ]
   },
   {
-    "id": "tork-420590",
+    "id": "tork-11020602",
     "brand": "Tork",
-    "article": "420590",
+    "article": "11020602",
     "aliases": [],
-    "category": "hand-towel-folded",
-    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/420590",
+    "category": "toilet-paper",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/jumbo-toilet-papers/11020602",
     "name": {
-      "v": "Tork Xpress Compressed Multifold Hand Towel White H2",
+      "v": "Tork Advanced Soft Mini Jumbo Bath Tissue Roll",
       "ev": [
-        "E194"
+        "E447"
       ]
     },
-    "per_unit": []
+    "system_label": {
+      "v": "T2 - Mini Jumbo toilet paper system",
+      "ev": [
+        "E448"
+      ]
+    },
+    "system_codes": [
+      "T2"
+    ],
+    "units_per_case": {
+      "v": 12,
+      "ev": [
+        "E449"
+      ]
+    },
+    "unit_label": "rolls",
+    "ply": {
+      "v": "2-ply",
+      "ev": [
+        "E450"
+      ]
+    },
+    "per_unit": [
+      {
+        "v": "750.71 ft per roll",
+        "ev": [
+          "E451"
+        ]
+      },
+      {
+        "v": "1,075 sheets per roll",
+        "ev": [
+          "E452"
+        ]
+      },
+      {
+        "v": "7.40 in roll diameter",
+        "ev": [
+          "E453"
+        ]
+      }
+    ]
   },
   {
-    "id": "tork-424834",
+    "id": "tork-110292a",
     "brand": "Tork",
-    "article": "424834",
+    "article": "110292A",
     "aliases": [],
-    "category": "hand-towel-folded",
-    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/424834",
+    "category": "toilet-paper",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/other-toilet-paper-and-systems/110292A",
     "name": {
-      "v": "Tork Xpress Compressed Multifold Hand Towel White H2, 3-Panel",
+      "v": "Tork Advanced High Capacity Bath Tissue Roll",
       "ev": [
-        "E195"
+        "E454"
       ]
     },
-    "per_unit": []
+    "system_label": {
+      "v": "T26 - High-Capacity plugged core toilet paper system",
+      "ev": [
+        "E455"
+      ]
+    },
+    "system_codes": [
+      "T26"
+    ],
+    "units_per_case": {
+      "v": 36,
+      "ev": [
+        "E456"
+      ]
+    },
+    "unit_label": "rolls",
+    "ply": {
+      "v": "2-ply",
+      "ev": [
+        "E457"
+      ]
+    },
+    "per_unit": [
+      {
+        "v": "312.50 ft per roll",
+        "ev": [
+          "E458"
+        ]
+      },
+      {
+        "v": "1,000 sheets per roll",
+        "ev": [
+          "E459"
+        ]
+      },
+      {
+        "v": "5.40 in roll diameter",
+        "ev": [
+          "E460"
+        ]
+      }
+    ]
   },
   {
-    "id": "tork-mb540a",
+    "id": "tork-120133",
     "brand": "Tork",
-    "article": "MB540A",
+    "article": "120133",
     "aliases": [],
-    "category": "hand-towel-folded",
-    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MB540A",
+    "category": "centerfeed",
+    "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/120133",
     "name": {
-      "v": "Tork Universal Multifold Hand Towel",
+      "v": "Tork Advanced Centerfeed Hand Towel, 1-Ply",
       "ev": [
-        "E196"
+        "E461"
       ]
     },
+    "system_label": {
+      "v": "M2 - Centerfeed hand towel system",
+      "ev": [
+        "E462"
+      ]
+    },
+    "system_codes": [
+      "M2"
+    ],
+    "units_per_case": {
+      "v": 6,
+      "ev": [
+        "E463"
+      ]
+    },
+    "unit_label": "rolls",
     "ply": {
       "v": "1-ply",
       "ev": [
-        "E197"
+        "E464"
       ]
     },
     "per_unit": [
       {
-        "v": "250 towels per pack",
+        "v": "983.33 ft per roll",
         "ev": [
-          "E198"
+          "E465"
+        ]
+      },
+      {
+        "v": "1,000 sheets per roll",
+        "ev": [
+          "E466"
+        ]
+      },
+      {
+        "v": "7.80 in roll diameter",
+        "ev": [
+          "E467"
         ]
       }
     ]
   },
   {
-    "id": "tork-mk520a",
+    "id": "tork-12013903",
     "brand": "Tork",
-    "article": "MK520A",
-    "aliases": [],
-    "category": "hand-towel-folded",
-    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MK520A",
-    "name": {
-      "v": "Tork Multifold Hand Towel Natural H2",
-      "ev": [
-        "E199"
-      ]
-    },
-    "per_unit": []
-  },
-  {
-    "id": "tork-mk530a",
-    "brand": "Tork",
-    "article": "MK530A",
-    "aliases": [],
-    "category": "hand-towel-folded",
-    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MK530A",
-    "name": {
-      "v": "Tork Multifold Hand Towel Natural H2",
-      "ev": [
-        "E200"
-      ]
-    },
-    "per_unit": []
-  },
-  {
-    "id": "tork-472882",
-    "brand": "Tork",
-    "article": "472882",
+    "article": "12013903",
     "aliases": [],
     "category": "toilet-paper",
-    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-rolls/472882",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/jumbo-toilet-papers/12013903",
     "name": {
-      "v": "Tork OptiServe Coreless Toilet Paper White T7",
+      "v": "Tork Mini Jumbo Toilet Paper Roll White T2",
       "ev": [
-        "E201"
+        "E468"
       ]
     },
-    "units_per_case": {
-      "v": 36,
+    "system_label": {
+      "v": "T2 - Mini Jumbo toilet paper system",
       "ev": [
-        "E202"
+        "E469"
+      ]
+    },
+    "system_codes": [
+      "T2"
+    ],
+    "units_per_case": {
+      "v": 12,
+      "ev": [
+        "E470"
       ]
     },
     "unit_label": "rolls",
     "ply": {
-      "v": "2-ply",
+      "v": "1-ply",
       "ev": [
-        "E203"
+        "E471"
       ]
     },
     "per_unit": [
       {
-        "v": "1,100 sheets per roll",
+        "v": "1200 ft per roll",
         "ev": [
-          "E204"
+          "E472"
         ]
       },
       {
-        "v": "366.67 ft per roll",
+        "v": "7.40 in roll diameter",
         "ev": [
-          "E205"
+          "E473"
         ]
       }
-    ]
-  },
-  {
-    "id": "tork-472884",
-    "brand": "Tork",
-    "article": "472884",
-    "aliases": [],
-    "category": "toilet-paper",
-    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-rolls/472884",
-    "name": {
-      "v": "Tork OptiServe Soft Coreless Toilet Paper White T7",
-      "ev": [
-        "E206"
+    ],
+    "lifecycle": {
+      "replaces": [
+        {
+          "article": "12013902",
+          "ev": [
+            "E474"
+          ]
+        }
       ]
-    },
-    "units_per_case": {
-      "v": 36,
-      "ev": [
-        "E207"
-      ]
-    },
-    "unit_label": "rolls",
-    "ply": {
-      "v": "2-ply",
-      "ev": [
-        "E208"
-      ]
-    },
-    "per_unit": [
-      {
-        "v": "750 sheets per roll",
-        "ev": [
-          "E209"
-        ]
-      },
-      {
-        "v": "250 ft per roll",
-        "ev": [
-          "E210"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tork-472887",
-    "brand": "Tork",
-    "article": "472887",
-    "aliases": [],
-    "category": "toilet-paper",
-    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-rolls/472887",
-    "name": {
-      "v": "Tork OptiServe Coreless High Capacity Toilet Paper",
-      "ev": [
-        "E211"
-      ]
-    },
-    "units_per_case": {
-      "v": 18,
-      "ev": [
-        "E212"
-      ]
-    },
-    "unit_label": "rolls",
-    "ply": {
-      "v": "2-ply",
-      "ev": [
-        "E213"
-      ]
-    },
-    "per_unit": [
-      {
-        "v": "1,500 sheets per roll",
-        "ev": [
-          "E214"
-        ]
-      },
-      {
-        "v": "500 ft per roll",
-        "ev": [
-          "E215"
-        ]
-      }
-    ]
+    }
   },
   {
     "id": "tork-12024402",
@@ -696,220 +509,738 @@
     "name": {
       "v": "Tork Advanced Mini Jumbo Bath Tissue Roll, 2-Ply",
       "ev": [
-        "E216"
+        "E475"
       ]
     },
+    "system_label": {
+      "v": "T2 - Mini Jumbo toilet paper system",
+      "ev": [
+        "E476"
+      ]
+    },
+    "system_codes": [
+      "T2"
+    ],
     "units_per_case": {
       "v": 12,
       "ev": [
-        "E217"
+        "E477"
       ]
     },
     "unit_label": "rolls",
     "ply": {
       "v": "2-ply",
       "ev": [
-        "E218"
+        "E478"
       ]
     },
     "per_unit": [
       {
         "v": "751 ft per roll",
         "ev": [
-          "E219"
+          "E479"
         ]
       },
       {
         "v": "7.40 in roll diameter",
         "ev": [
-          "E220"
-        ]
-      },
-      {
-        "v": "3.48 in roll width",
-        "ev": [
-          "E221"
+          "E480"
         ]
       }
     ]
   },
   {
-    "id": "tork-110292a",
+    "id": "tork-120932",
     "brand": "Tork",
-    "article": "110292A",
+    "article": "120932",
     "aliases": [],
-    "category": "toilet-paper",
-    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/mid-size-rolls/110292A",
+    "category": "centerfeed",
+    "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/120932",
     "name": {
-      "v": "Tork Advanced High Capacity Bath Tissue Roll",
+      "v": "Tork Advanced Soft Centerfeed Hand Towel, 2-Ply",
       "ev": [
-        "E222"
+        "E481"
       ]
     },
-    "units_per_case": {
-      "v": 36,
+    "system_label": {
+      "v": "M2 - Centerfeed hand towel system",
       "ev": [
-        "E223"
+        "E482"
+      ]
+    },
+    "system_codes": [
+      "M2"
+    ],
+    "units_per_case": {
+      "v": 6,
+      "ev": [
+        "E483"
       ]
     },
     "unit_label": "rolls",
     "ply": {
       "v": "2-ply",
       "ev": [
-        "E224"
+        "E484"
       ]
     },
     "per_unit": [
       {
-        "v": "1,000 sheets per roll",
+        "v": "492.50 ft per roll",
         "ev": [
-          "E225"
+          "E485"
         ]
       },
       {
-        "v": "312.5 ft per roll",
+        "v": "500 sheets per roll",
         "ev": [
-          "E226"
+          "E486"
+        ]
+      },
+      {
+        "v": "7.80 in roll diameter",
+        "ev": [
+          "E487"
         ]
       }
     ]
   },
   {
-    "id": "tork-401811",
+    "id": "tork-121201",
     "brand": "Tork",
-    "article": "401811",
+    "article": "121201",
     "aliases": [],
-    "category": "soap-sanitizer",
-    "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401811",
+    "category": "centerfeed",
+    "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/121201",
     "name": {
-      "v": "Tork Extra Mild Hand Washing Foam Soap",
+      "v": "Tork Advanced Soft Centerfeed Hand Towel, 2-Ply, White",
       "ev": [
-        "E227"
+        "E488"
       ]
     },
     "system_label": {
-      "v": "S4",
+      "v": "M2 - Centerfeed hand towel system",
       "ev": [
-        "E228"
+        "E489"
       ]
     },
+    "system_codes": [
+      "M2"
+    ],
     "units_per_case": {
       "v": 6,
       "ev": [
-        "E229"
+        "E490"
       ]
     },
-    "unit_label": "bottles",
+    "unit_label": "rolls",
+    "ply": {
+      "v": "2-ply",
+      "ev": [
+        "E491"
+      ]
+    },
     "per_unit": [
       {
-        "v": "1,005.48 ml per bottle",
+        "v": "590 ft per roll",
         "ev": [
-          "E230"
+          "E492"
+        ]
+      },
+      {
+        "v": "600 sheets per roll",
+        "ev": [
+          "E493"
+        ]
+      },
+      {
+        "v": "7.80 in roll diameter",
+        "ev": [
+          "E494"
         ]
       }
     ]
   },
   {
-    "id": "tork-401815",
+    "id": "tork-121202",
     "brand": "Tork",
-    "article": "401815",
+    "article": "121202",
     "aliases": [],
-    "category": "soap-sanitizer",
-    "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401815",
+    "category": "centerfeed",
+    "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/121202",
     "name": {
-      "v": "Tork Antimicrobial Hand Washing Foam Soap",
+      "v": "Tork Advanced Soft Centerfeed Hand Towel, 2-Ply, White",
       "ev": [
-        "E231"
+        "E495"
       ]
     },
     "system_label": {
-      "v": "S4",
+      "v": "M2 - Centerfeed hand towel system",
       "ev": [
-        "E232"
+        "E496"
       ]
     },
+    "system_codes": [
+      "M2"
+    ],
     "units_per_case": {
       "v": 6,
       "ev": [
-        "E233"
+        "E497"
       ]
     },
-    "unit_label": "bottles",
+    "unit_label": "rolls",
+    "ply": {
+      "v": "2-ply",
+      "ev": [
+        "E498"
+      ]
+    },
     "per_unit": [
       {
-        "v": "1,005.48 ml per bottle",
+        "v": "599.83 ft per roll",
         "ev": [
-          "E234"
+          "E499"
+        ]
+      },
+      {
+        "v": "610 sheets per roll",
+        "ev": [
+          "E500"
+        ]
+      },
+      {
+        "v": "7.80 in roll diameter",
+        "ev": [
+          "E501"
         ]
       }
     ]
   },
   {
-    "id": "tork-401813",
+    "id": "tork-121204",
     "brand": "Tork",
-    "article": "401813",
+    "article": "121204",
     "aliases": [],
-    "category": "soap-sanitizer",
-    "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-sanitizer-refills/401813",
+    "category": "centerfeed",
+    "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/121204",
     "name": {
-      "v": "Tork Hand Sanitizing Alcohol-Free Foam S4",
+      "v": "Tork Advanced Soft Centerfeed Hand Towel, 2-Ply, White",
       "ev": [
-        "E235"
+        "E502"
       ]
     },
     "system_label": {
-      "v": "S4",
+      "v": "M2 - Centerfeed hand towel system",
       "ev": [
-        "E236"
+        "E503"
       ]
     },
+    "system_codes": [
+      "M2"
+    ],
     "units_per_case": {
       "v": 6,
       "ev": [
-        "E237"
+        "E504"
       ]
     },
-    "unit_label": "bottles",
+    "unit_label": "rolls",
+    "ply": {
+      "v": "2-ply",
+      "ev": [
+        "E505"
+      ]
+    },
     "per_unit": [
       {
-        "v": "34 oz per bottle",
+        "v": "590 ft per roll",
         "ev": [
-          "E238"
+          "E506"
+        ]
+      },
+      {
+        "v": "600 sheets per roll",
+        "ev": [
+          "E507"
+        ]
+      },
+      {
+        "v": "7.70 in roll diameter",
+        "ev": [
+          "E508"
         ]
       }
     ]
   },
   {
-    "id": "tork-401800",
+    "id": "tork-121211",
     "brand": "Tork",
-    "article": "401800",
+    "article": "121211",
     "aliases": [],
-    "category": "soap-sanitizer",
-    "source_url": "https://www.torkglobal.com/us/en/product/401800",
+    "category": "centerfeed",
+    "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/121211",
     "name": {
-      "v": "Tork Clarity Hand Soap Foam S4",
+      "v": "Tork Advanced Soft Centerfeed Hand Towel",
       "ev": [
-        "E239"
+        "E509"
       ]
     },
     "system_label": {
-      "v": "S4",
+      "v": "M2 - Centerfeed hand towel system",
       "ev": [
-        "E240"
+        "E510"
       ]
     },
+    "system_codes": [
+      "M2"
+    ],
     "units_per_case": {
       "v": 6,
       "ev": [
-        "E241"
+        "E511"
       ]
     },
-    "unit_label": "bottles",
+    "unit_label": "rolls",
+    "ply": {
+      "v": "2-ply",
+      "ev": [
+        "E512"
+      ]
+    },
     "per_unit": [
       {
-        "v": "34 oz per bottle",
+        "v": "590 ft per roll",
         "ev": [
-          "E242"
+          "E513"
+        ]
+      },
+      {
+        "v": "600 sheets per roll",
+        "ev": [
+          "E514"
+        ]
+      },
+      {
+        "v": "7.80 in roll diameter",
+        "ev": [
+          "E515"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tork-130251a",
+    "brand": "Tork",
+    "article": "130251A",
+    "aliases": [],
+    "category": "centerfeed",
+    "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/130251A",
+    "name": {
+      "v": "Tork Paper Wiper, Centerfeed",
+      "ev": [
+        "E516"
+      ]
+    },
+    "system_label": {
+      "v": "M2 - Centerfeed hand towel system",
+      "ev": [
+        "E517"
+      ]
+    },
+    "system_codes": [
+      "M2"
+    ],
+    "units_per_case": {
+      "v": 4,
+      "ev": [
+        "E518"
+      ]
+    },
+    "unit_label": "rolls",
+    "ply": {
+      "v": "2-ply",
+      "ev": [
+        "E519"
+      ]
+    },
+    "per_unit": [
+      {
+        "v": "419.79 ft per roll",
+        "ev": [
+          "E520"
+        ]
+      },
+      {
+        "v": "325 sheets per roll",
+        "ev": [
+          "E521"
+        ]
+      },
+      {
+        "v": "7.70 in roll diameter",
+        "ev": [
+          "E522"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tork-132451a",
+    "brand": "Tork",
+    "article": "132451A",
+    "aliases": [],
+    "category": "centerfeed",
+    "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/industrial-wiping-papers/132451A",
+    "name": {
+      "v": "Tork Industrial Paper Wiper, Centerfeed",
+      "ev": [
+        "E523"
+      ]
+    },
+    "system_label": {
+      "v": "M2 - Centerfeed hand towel system",
+      "ev": [
+        "E524"
+      ]
+    },
+    "system_codes": [
+      "M2"
+    ],
+    "units_per_case": {
+      "v": 4,
+      "ev": [
+        "E525"
+      ]
+    },
+    "unit_label": "rolls",
+    "ply": {
+      "v": "4-ply",
+      "ev": [
+        "E526"
+      ]
+    },
+    "per_unit": [
+      {
+        "v": "249.38 ft per roll",
+        "ev": [
+          "E527"
+        ]
+      },
+      {
+        "v": "190 sheets per roll",
+        "ev": [
+          "E528"
+        ]
+      },
+      {
+        "v": "7.50 in roll diameter",
+        "ev": [
+          "E529"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tork-290088",
+    "brand": "Tork",
+    "article": "290088",
+    "aliases": [],
+    "category": "hand-towel-roll",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290088",
+    "name": {
+      "v": "Tork Universal Matic Hand Towel Roll, 1-Py",
+      "ev": [
+        "E530"
+      ]
+    },
+    "system_label": {
+      "v": "H1 - Hand Towel Roll System",
+      "ev": [
+        "E531"
+      ]
+    },
+    "system_codes": [
+      "H1"
+    ],
+    "units_per_case": {
+      "v": 6,
+      "ev": [
+        "E532"
+      ]
+    },
+    "unit_label": "rolls",
+    "ply": {
+      "v": "1-ply",
+      "ev": [
+        "E533"
+      ]
+    },
+    "per_unit": [
+      {
+        "v": "700 ft per roll",
+        "ev": [
+          "E534"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tork-290089",
+    "brand": "Tork",
+    "article": "290089",
+    "aliases": [],
+    "category": "hand-towel-roll",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290089",
+    "name": {
+      "v": "Tork Universal Matic Hand Towel Roll, 1-Ply",
+      "ev": [
+        "E535"
+      ]
+    },
+    "system_label": {
+      "v": "H1 - Hand Towel Roll System",
+      "ev": [
+        "E536"
+      ]
+    },
+    "system_codes": [
+      "H1"
+    ],
+    "units_per_case": {
+      "v": 6,
+      "ev": [
+        "E537"
+      ]
+    },
+    "unit_label": "rolls",
+    "ply": {
+      "v": "1-ply",
+      "ev": [
+        "E538"
+      ]
+    },
+    "per_unit": [
+      {
+        "v": "700 ft per roll",
+        "ev": [
+          "E539"
+        ]
+      },
+      {
+        "v": "7.30 in roll diameter",
+        "ev": [
+          "E540"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tork-290092a",
+    "brand": "Tork",
+    "article": "290092A",
+    "aliases": [],
+    "category": "hand-towel-roll",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290092A",
+    "name": {
+      "v": "Tork Advanced Matic Hand Towel Roll, 2-Ply",
+      "ev": [
+        "E541"
+      ]
+    },
+    "system_label": {
+      "v": "H1 - Hand Towel Roll System",
+      "ev": [
+        "E542"
+      ]
+    },
+    "system_codes": [
+      "H1"
+    ],
+    "units_per_case": {
+      "v": 6,
+      "ev": [
+        "E543"
+      ]
+    },
+    "unit_label": "rolls",
+    "ply": {
+      "v": "2-ply",
+      "ev": [
+        "E544"
+      ]
+    },
+    "per_unit": [
+      {
+        "v": "525 ft per roll",
+        "ev": [
+          "E545"
+        ]
+      },
+      {
+        "v": "7.30 in roll diameter",
+        "ev": [
+          "E546"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tork-290094",
+    "brand": "Tork",
+    "article": "290094",
+    "aliases": [],
+    "category": "hand-towel-roll",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290094",
+    "name": {
+      "v": "Tork Premium Extra Soft Matic Hand Towel Roll",
+      "ev": [
+        "E547"
+      ]
+    },
+    "system_label": {
+      "v": "H1 - Hand Towel Roll System",
+      "ev": [
+        "E548"
+      ]
+    },
+    "system_codes": [
+      "H1"
+    ],
+    "units_per_case": {
+      "v": 6,
+      "ev": [
+        "E549"
+      ]
+    },
+    "unit_label": "rolls",
+    "ply": {
+      "v": "2-ply",
+      "ev": [
+        "E550"
+      ]
+    },
+    "per_unit": [
+      {
+        "v": "300 ft per roll",
+        "ev": [
+          "E551"
+        ]
+      },
+      {
+        "v": "7.30 in roll diameter",
+        "ev": [
+          "E552"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tork-290095",
+    "brand": "Tork",
+    "article": "290095",
+    "aliases": [],
+    "category": "hand-towel-roll",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290095",
+    "name": {
+      "v": "Tork Advanced Soft Matic Hand Towel Roll, 1-Ply",
+      "ev": [
+        "E553"
+      ]
+    },
+    "system_label": {
+      "v": "H1 - Hand Towel Roll System",
+      "ev": [
+        "E554"
+      ]
+    },
+    "system_codes": [
+      "H1"
+    ],
+    "units_per_case": {
+      "v": 6,
+      "ev": [
+        "E555"
+      ]
+    },
+    "unit_label": "rolls",
+    "ply": {
+      "v": "1-ply",
+      "ev": [
+        "E556"
+      ]
+    },
+    "per_unit": [
+      {
+        "v": "900 ft per roll",
+        "ev": [
+          "E557"
+        ]
+      },
+      {
+        "v": "7.30 in roll diameter",
+        "ev": [
+          "E558"
+        ]
+      }
+    ],
+    "lifecycle": {
+      "replaces": [
+        {
+          "article": "290025",
+          "ev": [
+            "E559"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "tork-290096",
+    "brand": "Tork",
+    "article": "290096",
+    "aliases": [],
+    "category": "hand-towel-roll",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290096",
+    "name": {
+      "v": "Tork Premium Soft Matic Hand Towel Roll, 2-Ply",
+      "ev": [
+        "E560"
+      ]
+    },
+    "system_label": {
+      "v": "H1 - Hand Towel Roll System",
+      "ev": [
+        "E561"
+      ]
+    },
+    "system_codes": [
+      "H1"
+    ],
+    "units_per_case": {
+      "v": 6,
+      "ev": [
+        "E562"
+      ]
+    },
+    "unit_label": "rolls",
+    "ply": {
+      "v": "2-ply",
+      "ev": [
+        "E563"
+      ]
+    },
+    "per_unit": [
+      {
+        "v": "575 ft per roll",
+        "ev": [
+          "E564"
+        ]
+      },
+      {
+        "v": "7.30 in roll diameter",
+        "ev": [
+          "E565"
         ]
       }
     ]
@@ -924,27 +1255,30 @@
     "name": {
       "v": "Tork Odor-Control Hand Washing Liquid Soap",
       "ev": [
-        "E243"
+        "E566"
       ]
     },
     "system_label": {
-      "v": "S4",
+      "v": "S4 - Soap and Sanitizer System",
       "ev": [
-        "E244"
+        "E567"
       ]
     },
+    "system_codes": [
+      "S4"
+    ],
     "units_per_case": {
       "v": 6,
       "ev": [
-        "E229"
+        "E568"
       ]
     },
     "unit_label": "bottles",
     "per_unit": [
       {
-        "v": "1,005.48 ml per bottle",
+        "v": "Liquid Soap",
         "ev": [
-          "E230"
+          "E569"
         ]
       }
     ]
@@ -959,16 +1293,33 @@
     "name": {
       "v": "Tork Extra Mild Hand Washing Liquid Soap",
       "ev": [
-        "E245"
+        "E570"
       ]
     },
     "system_label": {
-      "v": "S4",
+      "v": "S4 - Soap and Sanitizer System",
       "ev": [
-        "E246"
+        "E571"
       ]
     },
-    "per_unit": []
+    "system_codes": [
+      "S4"
+    ],
+    "units_per_case": {
+      "v": 6,
+      "ev": [
+        "E572"
+      ]
+    },
+    "unit_label": "bottles",
+    "per_unit": [
+      {
+        "v": "Liquid Soap",
+        "ev": [
+          "E573"
+        ]
+      }
+    ]
   },
   {
     "id": "tork-400032",
@@ -980,44 +1331,43 @@
     "name": {
       "v": "Tork Luxury Hand Washing Liquid Soap",
       "ev": [
-        "E247"
+        "E574"
       ]
     },
     "system_label": {
-      "v": "S4",
+      "v": "S4 - Soap and Sanitizer System",
       "ev": [
-        "E248"
+        "E575"
       ]
     },
-    "per_unit": []
-  },
-  {
-    "id": "tork-400217",
-    "brand": "Tork",
-    "article": "400217",
-    "aliases": [],
-    "category": "soap-sanitizer",
-    "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-sanitizer-refills/400217",
-    "name": {
-      "v": "Tork Hand Sanitizing Alcohol Foam",
-      "ev": [
-        "E249"
-      ]
-    },
-    "system_label": {
-      "v": "S4",
-      "ev": [
-        "E250"
-      ]
-    },
+    "system_codes": [
+      "S4"
+    ],
     "units_per_case": {
       "v": 6,
       "ev": [
-        "E251"
+        "E576"
       ]
     },
     "unit_label": "bottles",
-    "per_unit": []
+    "per_unit": [
+      {
+        "v": "Liquid Soap",
+        "ev": [
+          "E577"
+        ]
+      }
+    ],
+    "lifecycle": {
+      "replaces": [
+        {
+          "article": "400012",
+          "ev": [
+            "E578"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "tork-400033",
@@ -1029,112 +1379,1290 @@
     "name": {
       "v": "Tork Hair & Body Wash",
       "ev": [
-        "E252"
+        "E579"
       ]
     },
     "system_label": {
-      "v": "S4",
+      "v": "S4 - Soap and Sanitizer System",
       "ev": [
-        "E253"
+        "E580"
       ]
     },
-    "per_unit": []
-  },
-  {
-    "id": "tork-121211",
-    "brand": "Tork",
-    "article": "121211",
-    "aliases": [],
-    "category": "centerfeed",
-    "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/121211",
-    "name": {
-      "v": "Tork Advanced Soft Centerfeed Hand Towel",
-      "ev": [
-        "E254"
-      ]
-    },
+    "system_codes": [
+      "S4"
+    ],
     "units_per_case": {
       "v": 6,
       "ev": [
-        "E255"
+        "E581"
+      ]
+    },
+    "unit_label": "bottles",
+    "per_unit": [
+      {
+        "v": "Liquid Soap",
+        "ev": [
+          "E582"
+        ]
+      }
+    ],
+    "lifecycle": {
+      "replaces": [
+        {
+          "article": "400013",
+          "ev": [
+            "E583"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "tork-400217",
+    "brand": "Tork",
+    "article": "400217",
+    "aliases": [],
+    "category": "soap-sanitizer",
+    "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-sanitizer-refills/400217",
+    "name": {
+      "v": "Tork Hand Sanitizing Alcohol Foam",
+      "ev": [
+        "E584"
+      ]
+    },
+    "system_label": {
+      "v": "S4 - Soap and Sanitizer System",
+      "ev": [
+        "E585"
+      ]
+    },
+    "system_codes": [
+      "S4"
+    ],
+    "units_per_case": {
+      "v": 6,
+      "ev": [
+        "E586"
+      ]
+    },
+    "unit_label": "bottles",
+    "per_unit": [
+      {
+        "v": "Foam Sanitizer",
+        "ev": [
+          "E587"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tork-401800",
+    "brand": "Tork",
+    "article": "401800",
+    "aliases": [],
+    "category": "soap-sanitizer",
+    "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401800",
+    "name": {
+      "v": "Tork Clarity Hand Washing Foam Soap",
+      "ev": [
+        "E588"
+      ]
+    },
+    "system_label": {
+      "v": "S4 - Soap and Sanitizer System",
+      "ev": [
+        "E589"
+      ]
+    },
+    "system_codes": [
+      "S4"
+    ],
+    "units_per_case": {
+      "v": 6,
+      "ev": [
+        "E590"
+      ]
+    },
+    "unit_label": "bottles",
+    "per_unit": [
+      {
+        "v": "Foam Soap",
+        "ev": [
+          "E591"
+        ]
+      }
+    ],
+    "lifecycle": {
+      "replaces": [
+        {
+          "article": "401701",
+          "ev": [
+            "E592"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "tork-401801",
+    "brand": "Tork",
+    "article": "401801",
+    "aliases": [],
+    "category": "soap-sanitizer",
+    "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401801",
+    "name": {
+      "v": "Tork Clarity Hand Washing Foam IoT",
+      "ev": [
+        "E593"
+      ]
+    },
+    "system_label": {
+      "v": "S4 - Soap and Sanitizer System",
+      "ev": [
+        "E594"
+      ]
+    },
+    "system_codes": [
+      "S4"
+    ],
+    "units_per_case": {
+      "v": 6,
+      "ev": [
+        "E595"
+      ]
+    },
+    "unit_label": "bottles",
+    "per_unit": [
+      {
+        "v": "Foam Soap",
+        "ev": [
+          "E596"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tork-401804",
+    "brand": "Tork",
+    "article": "401804",
+    "aliases": [],
+    "category": "soap-sanitizer",
+    "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401804",
+    "name": {
+      "v": "Tork Mildly Scented Hand Washing Foam Soap",
+      "ev": [
+        "E597"
+      ]
+    },
+    "system_label": {
+      "v": "S4 - Soap and Sanitizer System",
+      "ev": [
+        "E598"
+      ]
+    },
+    "system_codes": [
+      "S4"
+    ],
+    "units_per_case": {
+      "v": 6,
+      "ev": [
+        "E599"
+      ]
+    },
+    "unit_label": "bottles",
+    "per_unit": [
+      {
+        "v": "Foam Soap",
+        "ev": [
+          "E600"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tork-401811",
+    "brand": "Tork",
+    "article": "401811",
+    "aliases": [],
+    "category": "soap-sanitizer",
+    "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401811",
+    "name": {
+      "v": "Tork Extra Mild Hand Washing Foam Soap",
+      "ev": [
+        "E601"
+      ]
+    },
+    "system_label": {
+      "v": "S4 - Soap and Sanitizer System",
+      "ev": [
+        "E602"
+      ]
+    },
+    "system_codes": [
+      "S4"
+    ],
+    "units_per_case": {
+      "v": 6,
+      "ev": [
+        "E603"
+      ]
+    },
+    "unit_label": "bottles",
+    "per_unit": [
+      {
+        "v": "Foam Soap",
+        "ev": [
+          "E604"
+        ]
+      }
+    ],
+    "lifecycle": {
+      "replaces": [
+        {
+          "article": "401701",
+          "ev": [
+            "E605"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "tork-401813",
+    "brand": "Tork",
+    "article": "401813",
+    "aliases": [],
+    "category": "soap-sanitizer",
+    "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-sanitizer-refills/401813",
+    "name": {
+      "v": "Tork Hand Sanitizing Alcohol-free Foam",
+      "ev": [
+        "E606"
+      ]
+    },
+    "system_label": {
+      "v": "S4 - Soap and Sanitizer System",
+      "ev": [
+        "E607"
+      ]
+    },
+    "system_codes": [
+      "S4"
+    ],
+    "units_per_case": {
+      "v": 6,
+      "ev": [
+        "E608"
+      ]
+    },
+    "unit_label": "bottles",
+    "per_unit": [
+      {
+        "v": "Foam Sanitizer",
+        "ev": [
+          "E609"
+        ]
+      }
+    ],
+    "lifecycle": {
+      "replaces": [
+        {
+          "article": "401213",
+          "ev": [
+            "E610"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "tork-401815",
+    "brand": "Tork",
+    "article": "401815",
+    "aliases": [],
+    "category": "soap-sanitizer",
+    "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401815",
+    "name": {
+      "v": "Tork Antimicrobial Hand Washing Foam Soap",
+      "ev": [
+        "E611"
+      ]
+    },
+    "system_label": {
+      "v": "S4 - Soap and Sanitizer System",
+      "ev": [
+        "E612"
+      ]
+    },
+    "system_codes": [
+      "S4"
+    ],
+    "units_per_case": {
+      "v": 6,
+      "ev": [
+        "E613"
+      ]
+    },
+    "unit_label": "bottles",
+    "per_unit": [
+      {
+        "v": "Foam Soap",
+        "ev": [
+          "E614"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tork-420580",
+    "brand": "Tork",
+    "article": "420580",
+    "aliases": [],
+    "category": "hand-towel-folded",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/420580",
+    "name": {
+      "v": "Tork Multifold Hand Towel White H2",
+      "ev": [
+        "E615"
+      ]
+    },
+    "system_label": {
+      "v": "H2 - Multifold Hand Towel System",
+      "ev": [
+        "E616"
+      ]
+    },
+    "system_codes": [
+      "H2"
+    ],
+    "units_per_case": {
+      "v": 12,
+      "ev": [
+        "E617"
+      ]
+    },
+    "unit_label": "packs",
+    "ply": {
+      "v": "1-ply",
+      "ev": [
+        "E618"
+      ]
+    },
+    "per_unit": [
+      {
+        "v": "250 towels per pack",
+        "ev": [
+          "E619"
+        ]
+      },
+      {
+        "v": "3,000 towels per case",
+        "ev": [
+          "E620"
+        ]
+      }
+    ],
+    "lifecycle": {
+      "replaces": [
+        {
+          "article": "MB570",
+          "ev": [
+            "E621"
+          ]
+        },
+        {
+          "article": "420570",
+          "ev": [
+            "E622"
+          ]
+        },
+        {
+          "article": "MB571",
+          "ev": [
+            "E623"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "tork-420590",
+    "brand": "Tork",
+    "article": "420590",
+    "aliases": [],
+    "category": "hand-towel-folded",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/420590",
+    "name": {
+      "v": "Tork Xpress Compressed Multifold Hand Towel, 3-panel",
+      "ev": [
+        "E624"
+      ]
+    },
+    "system_label": {
+      "v": "H2 - Multifold Hand Towel System",
+      "ev": [
+        "E625"
+      ]
+    },
+    "system_codes": [
+      "H2"
+    ],
+    "units_per_case": {
+      "v": 12,
+      "ev": [
+        "E626"
+      ]
+    },
+    "unit_label": "packs",
+    "ply": {
+      "v": "1-ply",
+      "ev": [
+        "E627"
+      ]
+    },
+    "per_unit": [
+      {
+        "v": "200 towels per pack",
+        "ev": [
+          "E628"
+        ]
+      },
+      {
+        "v": "2,400 towels per case",
+        "ev": [
+          "E629"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tork-424824",
+    "brand": "Tork",
+    "article": "424824",
+    "aliases": [],
+    "category": "hand-towel-folded",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/424824",
+    "name": {
+      "v": "Tork Multifold Hand Towel White H2",
+      "ev": [
+        "E630"
+      ]
+    },
+    "system_label": {
+      "v": "H2 - Multifold Hand Towel System",
+      "ev": [
+        "E631"
+      ]
+    },
+    "system_codes": [
+      "H2"
+    ],
+    "units_per_case": {
+      "v": 16,
+      "ev": [
+        "E632"
+      ]
+    },
+    "unit_label": "packs",
+    "ply": {
+      "v": "1-ply",
+      "ev": [
+        "E633"
+      ]
+    },
+    "per_unit": [
+      {
+        "v": "250 towels per pack",
+        "ev": [
+          "E634"
+        ]
+      },
+      {
+        "v": "4,000 towels per case",
+        "ev": [
+          "E635"
+        ]
+      }
+    ],
+    "lifecycle": {
+      "replaces": [
+        {
+          "article": "MB550A",
+          "ev": [
+            "E636"
+          ]
+        },
+        {
+          "article": "MB560A",
+          "ev": [
+            "E637"
+          ]
+        },
+        {
+          "article": "424814",
+          "ev": [
+            "E638"
+          ]
+        },
+        {
+          "article": "WP48140",
+          "ev": [
+            "E639"
+          ]
+        },
+        {
+          "article": "MB568",
+          "ev": [
+            "E640"
+          ]
+        },
+        {
+          "article": "MB571",
+          "ev": [
+            "E641"
+          ]
+        },
+        {
+          "article": "424874",
+          "ev": [
+            "E642"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "tork-424834",
+    "brand": "Tork",
+    "article": "424834",
+    "aliases": [],
+    "category": "hand-towel-folded",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/424834",
+    "name": {
+      "v": "Tork Xpress Compressed Multifold Hand Towel, 3-panel",
+      "ev": [
+        "E643"
+      ]
+    },
+    "system_label": {
+      "v": "H2 - Multifold Hand Towel System",
+      "ev": [
+        "E644"
+      ]
+    },
+    "system_codes": [
+      "H2"
+    ],
+    "units_per_case": {
+      "v": 12,
+      "ev": [
+        "E645"
+      ]
+    },
+    "unit_label": "packs",
+    "ply": {
+      "v": "1-ply",
+      "ev": [
+        "E646"
+      ]
+    },
+    "per_unit": [
+      {
+        "v": "250 towels per pack",
+        "ev": [
+          "E647"
+        ]
+      },
+      {
+        "v": "3,000 towels per case",
+        "ev": [
+          "E648"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tork-424835",
+    "brand": "Tork",
+    "article": "424835",
+    "aliases": [],
+    "category": "hand-towel-folded",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/424835",
+    "name": {
+      "v": "Tork Xpress Compressed Multifold Hand Towel White H2",
+      "ev": [
+        "E649"
+      ]
+    },
+    "system_label": {
+      "v": "H2 - Multifold Hand Towel System",
+      "ev": [
+        "E650"
+      ]
+    },
+    "system_codes": [
+      "H2"
+    ],
+    "units_per_case": {
+      "v": 16,
+      "ev": [
+        "E651"
+      ]
+    },
+    "unit_label": "packs",
+    "ply": {
+      "v": "1-ply",
+      "ev": [
+        "E652"
+      ]
+    },
+    "per_unit": [
+      {
+        "v": "250 towels per pack",
+        "ev": [
+          "E653"
+        ]
+      },
+      {
+        "v": "4,000 towels per case",
+        "ev": [
+          "E654"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tork-472880",
+    "brand": "Tork",
+    "article": "472880",
+    "aliases": [],
+    "category": "toilet-paper",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-toilet-paper/472880",
+    "name": {
+      "v": "Tork OptiServe Coreless Toilet Paper - 2 ply",
+      "ev": [
+        "E655"
+      ]
+    },
+    "system_label": {
+      "v": "T7 - Coreless toilet paper system",
+      "ev": [
+        "E656"
+      ]
+    },
+    "system_codes": [
+      "T7"
+    ],
+    "units_per_case": {
+      "v": 36,
+      "ev": [
+        "E657"
       ]
     },
     "unit_label": "rolls",
     "ply": {
       "v": "2-ply",
       "ev": [
-        "E256"
+        "E658"
       ]
     },
     "per_unit": [
       {
-        "v": "590 ft per roll",
+        "v": "333.33 ft per roll",
         "ev": [
-          "E257"
+          "E659"
         ]
       },
       {
-        "v": "600 sheets per roll",
+        "v": "1,000 sheets per roll",
         "ev": [
-          "E258"
+          "E660"
+        ]
+      },
+      {
+        "v": "4.80 in roll diameter",
+        "ev": [
+          "E661"
         ]
       }
     ]
   },
   {
-    "id": "tork-100230",
+    "id": "tork-472881",
     "brand": "Tork",
-    "article": "100230",
+    "article": "472881",
     "aliases": [],
-    "category": "centerfeed",
-    "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/100230",
+    "category": "toilet-paper",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-toilet-paper/472881",
     "name": {
-      "v": "Tork Centerfeed Paper Wiper White M2",
+      "v": "Tork OptiServe Coreless Toilet Paper - 2 ply",
       "ev": [
-        "E259"
+        "E662"
       ]
     },
-    "units_per_case": {
-      "v": 6,
+    "system_label": {
+      "v": "T7 - Coreless toilet paper system",
       "ev": [
-        "E260"
+        "E663"
+      ]
+    },
+    "system_codes": [
+      "T7"
+    ],
+    "units_per_case": {
+      "v": 12,
+      "ev": [
+        "E664"
+      ]
+    },
+    "unit_label": "rolls",
+    "ply": {
+      "v": "2-ply",
+      "ev": [
+        "E665"
+      ]
+    },
+    "per_unit": [
+      {
+        "v": "333.33 ft per roll",
+        "ev": [
+          "E666"
+        ]
+      },
+      {
+        "v": "1,000 sheets per roll",
+        "ev": [
+          "E667"
+        ]
+      },
+      {
+        "v": "4.80 in roll diameter",
+        "ev": [
+          "E668"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tork-472882",
+    "brand": "Tork",
+    "article": "472882",
+    "aliases": [],
+    "category": "toilet-paper",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-toilet-paper/472882",
+    "name": {
+      "v": "Tork OptiServe Coreless Toilet Paper - 2 ply",
+      "ev": [
+        "E669"
+      ]
+    },
+    "system_label": {
+      "v": "T7 - Coreless toilet paper system",
+      "ev": [
+        "E670"
+      ]
+    },
+    "system_codes": [
+      "T7"
+    ],
+    "units_per_case": {
+      "v": 36,
+      "ev": [
+        "E671"
+      ]
+    },
+    "unit_label": "rolls",
+    "ply": {
+      "v": "2-ply",
+      "ev": [
+        "E672"
+      ]
+    },
+    "per_unit": [
+      {
+        "v": "366.67 ft per roll",
+        "ev": [
+          "E673"
+        ]
+      },
+      {
+        "v": "1,100 sheets per roll",
+        "ev": [
+          "E674"
+        ]
+      },
+      {
+        "v": "4.80 in roll diameter",
+        "ev": [
+          "E675"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tork-472884",
+    "brand": "Tork",
+    "article": "472884",
+    "aliases": [],
+    "category": "toilet-paper",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-toilet-paper/472884",
+    "name": {
+      "v": "Tork OptiServe Coreless Toilet Paper - 2 ply",
+      "ev": [
+        "E676"
+      ]
+    },
+    "system_label": {
+      "v": "T7 - Coreless toilet paper system",
+      "ev": [
+        "E677"
+      ]
+    },
+    "system_codes": [
+      "T7"
+    ],
+    "units_per_case": {
+      "v": 36,
+      "ev": [
+        "E678"
+      ]
+    },
+    "unit_label": "rolls",
+    "ply": {
+      "v": "2-ply",
+      "ev": [
+        "E679"
+      ]
+    },
+    "per_unit": [
+      {
+        "v": "250 ft per roll",
+        "ev": [
+          "E680"
+        ]
+      },
+      {
+        "v": "750 sheets per roll",
+        "ev": [
+          "E681"
+        ]
+      },
+      {
+        "v": "4.80 in roll diameter",
+        "ev": [
+          "E682"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tork-472885",
+    "brand": "Tork",
+    "article": "472885",
+    "aliases": [],
+    "category": "toilet-paper",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-toilet-paper/472885",
+    "name": {
+      "v": "Tork OptiServe Coreless Toilet Paper - 2 ply",
+      "ev": [
+        "E683"
+      ]
+    },
+    "system_label": {
+      "v": "T7 - Coreless toilet paper system",
+      "ev": [
+        "E684"
+      ]
+    },
+    "system_codes": [
+      "T7"
+    ],
+    "units_per_case": {
+      "v": 12,
+      "ev": [
+        "E685"
+      ]
+    },
+    "unit_label": "rolls",
+    "ply": {
+      "v": "2-ply",
+      "ev": [
+        "E686"
+      ]
+    },
+    "per_unit": [
+      {
+        "v": "250 ft per roll",
+        "ev": [
+          "E687"
+        ]
+      },
+      {
+        "v": "750 sheets per roll",
+        "ev": [
+          "E688"
+        ]
+      },
+      {
+        "v": "4.80 in roll diameter",
+        "ev": [
+          "E689"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tork-472887",
+    "brand": "Tork",
+    "article": "472887",
+    "aliases": [],
+    "category": "toilet-paper",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-toilet-paper/472887",
+    "name": {
+      "v": "Tork OptiServe Coreless High Capacity Toilet Paper",
+      "ev": [
+        "E690"
+      ]
+    },
+    "system_label": {
+      "v": "T5 - Coreless High-Capacity toilet paper system",
+      "ev": [
+        "E691"
+      ]
+    },
+    "system_codes": [
+      "T5"
+    ],
+    "units_per_case": {
+      "v": 18,
+      "ev": [
+        "E692"
+      ]
+    },
+    "unit_label": "rolls",
+    "ply": {
+      "v": "2-ply",
+      "ev": [
+        "E693"
+      ]
+    },
+    "per_unit": [
+      {
+        "v": "500 ft per roll",
+        "ev": [
+          "E694"
+        ]
+      },
+      {
+        "v": "1,500 sheets per roll",
+        "ev": [
+          "E695"
+        ]
+      },
+      {
+        "v": "5.60 in roll diameter",
+        "ev": [
+          "E696"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tork-472889",
+    "brand": "Tork",
+    "article": "472889",
+    "aliases": [],
+    "category": "toilet-paper",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-toilet-paper/472889",
+    "name": {
+      "v": "Tork OptiServe Coreless Toilet Paper - 1 ply",
+      "ev": [
+        "E697"
+      ]
+    },
+    "system_label": {
+      "v": "T5 - Coreless High-Capacity toilet paper system",
+      "ev": [
+        "E698"
+      ]
+    },
+    "system_codes": [
+      "T5"
+    ],
+    "units_per_case": {
+      "v": 18,
+      "ev": [
+        "E699"
       ]
     },
     "unit_label": "rolls",
     "ply": {
       "v": "1-ply",
       "ev": [
-        "E261"
+        "E700"
       ]
     },
     "per_unit": [
       {
-        "v": "299.92 ft per roll",
+        "v": "866.67 ft per roll",
         "ev": [
-          "E262"
+          "E701"
         ]
       },
       {
-        "v": "305 sheets per roll",
+        "v": "2,600 sheets per roll",
         "ev": [
-          "E263"
+          "E702"
+        ]
+      },
+      {
+        "v": "5.60 in roll diameter",
+        "ev": [
+          "E703"
         ]
       }
     ]
   },
   {
-    "id": "tork-121202",
+    "id": "tork-mb540a",
     "brand": "Tork",
-    "article": "121202",
+    "article": "MB540A",
     "aliases": [],
-    "category": "centerfeed",
-    "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/121202",
+    "category": "hand-towel-folded",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MB540A",
     "name": {
-      "v": "Tork Centerfeed Paper Towel White M2",
+      "v": "Tork Universal Multifold Hand Towel",
       "ev": [
-        "E264"
+        "E704"
       ]
     },
-    "per_unit": []
+    "system_label": {
+      "v": "H2 - Multifold Hand Towel System",
+      "ev": [
+        "E705"
+      ]
+    },
+    "system_codes": [
+      "H2"
+    ],
+    "units_per_case": {
+      "v": 16,
+      "ev": [
+        "E706"
+      ]
+    },
+    "unit_label": "packs",
+    "ply": {
+      "v": "1-ply",
+      "ev": [
+        "E707"
+      ]
+    },
+    "per_unit": [
+      {
+        "v": "250 towels per pack",
+        "ev": [
+          "E708"
+        ]
+      },
+      {
+        "v": "4,000 towels per case",
+        "ev": [
+          "E709"
+        ]
+      }
+    ],
+    "lifecycle": {
+      "replaces": [
+        {
+          "article": "WP48500",
+          "ev": [
+            "E710"
+          ]
+        },
+        {
+          "article": "420483",
+          "ev": [
+            "E711"
+          ]
+        },
+        {
+          "article": "SB1840A",
+          "ev": [
+            "E712"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "tork-mb579",
+    "brand": "Tork",
+    "article": "MB579",
+    "aliases": [],
+    "category": "hand-towel-folded",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MB579",
+    "name": {
+      "v": "Tork Premium Soft Xpress Multifold Hand Towel",
+      "ev": [
+        "E713"
+      ]
+    },
+    "system_label": {
+      "v": "H2 - Multifold Hand Towel System",
+      "ev": [
+        "E714"
+      ]
+    },
+    "system_codes": [
+      "H2"
+    ],
+    "units_per_case": {
+      "v": 16,
+      "ev": [
+        "E715"
+      ]
+    },
+    "unit_label": "packs",
+    "ply": {
+      "v": "2-ply",
+      "ev": [
+        "E716"
+      ]
+    },
+    "per_unit": [
+      {
+        "v": "135 towels per pack",
+        "ev": [
+          "E717"
+        ]
+      },
+      {
+        "v": "2,160 towels per case",
+        "ev": [
+          "E718"
+        ]
+      }
+    ],
+    "lifecycle": {
+      "replaces": [
+        {
+          "article": "MB573",
+          "ev": [
+            "E719"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "tork-mk520a",
+    "brand": "Tork",
+    "article": "MK520A",
+    "aliases": [],
+    "category": "hand-towel-folded",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MK520A",
+    "name": {
+      "v": "Tork Multifold Hand Towel Natural H2",
+      "ev": [
+        "E720"
+      ]
+    },
+    "system_label": {
+      "v": "H2 - Multifold Hand Towel System",
+      "ev": [
+        "E721"
+      ]
+    },
+    "system_codes": [
+      "H2"
+    ],
+    "units_per_case": {
+      "v": 16,
+      "ev": [
+        "E722"
+      ]
+    },
+    "unit_label": "packs",
+    "ply": {
+      "v": "1-ply",
+      "ev": [
+        "E723"
+      ]
+    },
+    "per_unit": [
+      {
+        "v": "250 towels per pack",
+        "ev": [
+          "E724"
+        ]
+      },
+      {
+        "v": "4,000 towels per case",
+        "ev": [
+          "E725"
+        ]
+      }
+    ],
+    "lifecycle": {
+      "replaces": [
+        {
+          "article": "WP48000",
+          "ev": [
+            "E726"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "tork-mk530a",
+    "brand": "Tork",
+    "article": "MK530A",
+    "aliases": [],
+    "category": "hand-towel-folded",
+    "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MK530A",
+    "name": {
+      "v": "Tork Multifold Hand Towel Natural H2",
+      "ev": [
+        "E727"
+      ]
+    },
+    "system_label": {
+      "v": "H2 - Multifold Hand Towel System",
+      "ev": [
+        "E728"
+      ]
+    },
+    "system_codes": [
+      "H2"
+    ],
+    "units_per_case": {
+      "v": 16,
+      "ev": [
+        "E729"
+      ]
+    },
+    "unit_label": "packs",
+    "ply": {
+      "v": "1-ply",
+      "ev": [
+        "E730"
+      ]
+    },
+    "per_unit": [
+      {
+        "v": "250 towels per pack",
+        "ev": [
+          "E731"
+        ]
+      },
+      {
+        "v": "4,000 towels per case",
+        "ev": [
+          "E732"
+        ]
+      }
+    ]
   }
 ]

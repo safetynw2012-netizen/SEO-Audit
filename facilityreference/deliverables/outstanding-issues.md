@@ -1,124 +1,148 @@
 # Outstanding issues for independent review
 
-Tork preview, built 2026-12-22. Nothing here has been deployed or submitted to a search
-engine. The public build is blocked until sections 1 and 2 are resolved.
+Tork preview, rebuilt 2026-12-23. Nothing here has been deployed or submitted to a search
+engine. The public build is refused until sections 1 and 2 are resolved.
 
-## 1. The build package and master specification were never available
+## 1. The build package and master specification are still missing
 
 `FacilityReference-Build.zip`, the master specification, the researched dataset, the page
 briefs and the existing build-blocking tests could not be found anywhere this session
-could reach: not in the repository, not on the build machine, not in uploaded files, not in
-Google Drive or Gmail, and not in any other session. The user's computer folders were
-listed as unavailable.
+could reach. Checked again on 2026-12-23: the repository, the build machine, the upload
+folders, Google Drive, Gmail, other sessions and published artifacts. The owner's computer
+folders are listed as unavailable to a cloud session.
 
-Everything in this preview was therefore built from the written build directive and the
-research already in the repository. That means:
+Everything in this preview was built from the written build directive, Tork's own
+website and manuals, and the keyword research already in the repository. So:
 
 - **The 25-page list is my selection**, not the one in the page briefs. It is in
-  `url-inventory.csv`. It needs comparing with the briefs, page by page.
-- **The dataset was collected fresh** (see section 2). It needs comparing with the
-  researched dataset. Where they differ, neither should be assumed right until checked
-  against Tork's page.
-- **The 38 build-blocking tests are new.** They cover the rules stated in the directive.
-  Any test in the original package that has no equivalent here needs adding.
-- Architecture decisions that the master specification may have made differently: static
-  site with no dependencies, JSON data files, one page per dispenser family with colour
-  variants grouped, URL scheme `/tork/<dispenser-name>/`.
+  `url-inventory.csv` and needs comparing with the briefs, page by page.
+- **The dataset was read fresh from Tork** (section 2). It needs comparing with the
+  researched dataset. Where they differ, Tork's current page decides.
+- **The 42 build-blocking tests are new.** They cover the rules in the directive. Any
+  test in the original package with no equivalent here needs adding.
+- Decisions the master specification may have made differently: a static site with no
+  dependencies, JSON data files, one page per dispenser family with colour variants
+  grouped, and the URL scheme `/tork/<dispenser-name>/`.
 
-## 2. Every product fact still needs a direct check against Tork's website
+**What is needed:** the zip, or the specification and briefs, placed in the repository,
+uploaded to the session, or put in a Google Drive folder the session can read.
 
-The build machine could not open torkglobal.com (blocked by its network policy). Facts
-were read through a web-search relay limited to torkglobal.com, which returns a written
-summary of a page, not the page itself. Only US pages (`/us/en/`) were accepted.
+## 2. Evidence: read directly from Tork and machine-checked, not yet independently reviewed
 
-Summaries of the same page did not always agree. In particular, they disagreed on whether
-a dispenser page's compatible-products block listed article numbers or only the system
-name. A pairing was recorded when at least one summary attributed that article number to
-that dispenser on a US page.
+This replaces the earlier position, in which every fact had come through a search relay.
 
-Consequences:
+Tork's website and its manual host were opened to the build machine on 2026-12-23. The
+data was then rebuilt from the source:
 
-- All 332 ledger entries are marked `search-relay` / `pending-direct-check`.
-- Of 88 dispenser and refill pairs, **13 were seen on both the dispenser page and the
-  refill page; 75 were seen on one page only** (54 on a refill page, 21 on a dispenser
-  page). The one-page rows are the most likely to be wrong and should be checked first.
-  `compatibility-matrix.csv` has a `confidence` column.
-- Step-by-step procedures were paraphrased from summaries of Tork's guides. The wording
-  and order of steps need checking against the guides.
+- 106 sources are stored in `sources/tork/` with their download time and checksum:
+  79 product pages, 7 how-to guides and 20 manuals. `source-snapshots.csv` lists them.
+  93 of them are cited.
+- All 1,113 ledger entries carry the exact wording they rest on. The build checks that
+  the wording is in the stored copy and stops if it is not. All 1,113 pass.
+- All 1,113 are marked `pending-independent-review`. The check above proves the wording
+  exists. It does not prove it was applied to the right article number or summarised
+  fairly. A person who did not enter the data has to do that. `review/README.md` has
+  the steps.
 
-Until this check is done, the site's central claim ("Tork lists this refill for this
-dispenser") is unproven for most rows. The preview banner says so on every page.
+What the reviewer should know about how wording was matched:
 
-## 3. Fields left empty because no manufacturer evidence was found
+| Where the wording was found | Entries | What that means |
+| --- | --- | --- |
+| Product data inside the page | 966 | Tork's product pages are generated from a product record embedded in the page. These entries quote a field from it as a label and value, such as `Spec Height: 14.65 in` or `Works with: [290088]`. The same values are visible on the page. The label is mine; the value is Tork's. |
+| Visible page text | 79 | Verbatim sentences from product pages and how-to guides. |
+| PDF text layer | 68 | Verbatim text from manuals. |
+
+### Compatibility
+
+- Tork's pages list **151** dispenser and refill pairs for the 27 dispensers. Every one
+  is listed on the dispenser's page and again on the refill's page. A pair that is not
+  on both pages is not shown, and a test fails if the site and Tork's lists differ.
+- The earlier search-relay dataset had 88 pairs. All 88 are confirmed; none was wrong.
+  It was missing 63.
+- The visible "Works with" block on a Tork dispenser page shows eight products until it
+  is expanded. The full list is in the page's product record. A reviewer checking by
+  eye needs to expand it.
+
+### Procedures
+
+30 step-by-step procedures. 11 come from manuals that name the article numbers. 19 come
+from Tork's general how-to guides, which do not name article numbers. Each procedure
+carries a scope line saying which kind it is. Steps are my paraphrase; the quoted
+wording under Sources is Tork's. The reviewer should read the steps against the guide.
+
+## 3. Fields filled and fields left empty
 
 Of 27 dispensers (full table in `field-coverage.csv`):
 
-| Field | Dispensers with evidence |
-| --- | --- |
-| Compatible refill SKUs | 27 |
-| Replacement key part number | 0 |
-| Battery type | 2 |
-| Battery quantity | 0 |
-| Indicator light meanings | 2 |
-| Troubleshooting procedure | 22 |
-| Opening instructions | 20 |
-| Loading instructions | 10 |
-| Installation and mounting | 8 |
-| Manufacturer manual | 0 |
-| Replacement components | 6 |
-| Discontinued / successor | 3 |
-| Dimensions | 13 |
-| Colour | 24 |
+| Field | Dispensers with evidence | Before (search relay) |
+| --- | --- | --- |
+| Compatible refill SKUs | 27 | 27 |
+| Replacement key part number | 6 | 0 |
+| Battery type | 4 | 2 |
+| Battery quantity | 4 | 0 |
+| Battery life | 4 | not counted |
+| Indicator light or refill indicator | 15 | 2 |
+| Troubleshooting procedure | 27 | 22 |
+| Opening instructions | 23 | 20 |
+| Loading instructions | 12 | 10 |
+| Mounting type (wall or counter) | 27 | 8, counted together with installation |
+| Installation statement or mounting height | 12 | see the line above |
+| Cleaning and upkeep | 16 | not counted |
+| Manufacturer manual or document | 25 | 0 |
+| Replacement parts from a service manual | 6 | 0 |
+| Accessories | 6 | 6 |
+| Discontinued, replaced or replacing | 7 | 3 |
+| Dimensions | 27 | 13 |
+| Colour | 27 | 24 |
 
-What that means in practice:
+All 50 refills now have a manufacturer case size.
 
-- **Keys.** No US Tork page gave a key part number or key type. The keys page reports
-  only what Tork says (use a key from another Tork dispenser, or contact Tork; do not
-  force the lock). There is measured demand for this ("tork paper towel dispenser key",
-  320 searches a month), and the page cannot yet answer "which key do I buy".
-- **Manuals.** No PDF or manual link surfaced through search for any dispenser. Tork has
-  instruction-video pages (for example `torkglobal.com/iv/h5/ele/`) that are outside the
-  US path and were not used.
-- **Batteries.** Type is recorded only for the Matic Automatic (5511284, 5511204), and
-  only because Tork's battery-life footnote names a battery; quantity is not stated
-  anywhere. PeakServe Automatic has a battery-life figure but no type or count.
-- **Indicator lights.** Only the sensor soap dispenser has light meanings (flashing red,
-  steady red), from Tork's soap guide. Nothing was found for towel dispensers, including
-  the "yellow light flashing" query seen in autocomplete.
-- **Mounting heights.** None found. The soap install guide gives only a 6-inch clearance.
+Why the remaining gaps exist:
+
+- **Key part number (21 empty).** Tork's service manuals for the T2, T26 and M2
+  dispensers name key 200260, and the M2 manual calls it the key "for all Tork
+  dispensers". The part number is shown on a model page only where that model's own
+  manual names it. The keys page quotes the "for all Tork dispensers" line. Whether to
+  show 200260 on every lockable model is a decision for the reviewer.
+- **Batteries (23 empty).** Most of the dispensers are manual. For the sensor soap
+  dispenser (571608, 571600) Tork's product pages give no battery type. Tork's general
+  soap guide says four C batteries for Intuition sensor dispensers; that is shown as a
+  procedure with its scope stated, and the battery field is left empty.
+- **Replacement parts (21 empty).** Only the T2, T26 and M2 service manuals list part
+  numbers.
+- **Mounting height (15 empty).** Stated only in the T2, T26 and M2 manuals. The
+  PeakServe Automatic manual gives placement limits but its height is in a drawing.
+- **Manuals (2 empty).** Tork's pages for 5511284 and 5511204 list no document.
+- **Picture-only manuals.** The manuals for 581500/581508, 553020/553028,
+  552520/552528, the OptiServe 4-roll and most of the 571600/571608 manual are drawings
+  with little or no text. They are linked, and no steps are described from them.
 
 ## 4. Specific facts the reviewer should look at
 
-| Item | What is uncertain | What the preview does |
+| Item | What to check | What the preview does |
 | --- | --- | --- |
-| 5510282 and its refills | First search listed six refills; later searches listed two on the dispenser page and two more from refill pages | Shows 290088, 290094, 290095, 290096 |
-| 5511284, 5511204 battery | "Duracell MN1300DBK 1.5V alkaline" comes from a test footnote, not a specification line | Shown with that qualification; quantity empty |
-| 5511284, 5511204 dimensions | Returned figures look like carton sizes | Left empty |
-| Matic feed and jam steps | Tork's guide says "Tork Matic"; the "push the bar" step describes the manual dispenser | Applied to 5510282 and 5510202 only, not the Automatic |
-| 290094 roll length | Returned as 300 ft, short beside sibling rolls at 575 to 900 ft | Left empty |
-| 105066 case size | Page prints 3,240 towels per case and 270 per bundle; 12 bundles is that division, supported by adapter pages showing 12 | Shown as 12 bundles; ledger states the basis |
-| 105065 with 552520, 552538 | Not confirmed on a US page | Page says it is confirmed for 552528 and 552530 only |
-| 105065 with 552540 | Rests on the battery-life sentence naming 105065 | Recorded; one-side |
-| 552548 capacity | Returned as 1,230 towels, the Mini's figure | Left empty |
-| 552540 dimensions | Width and length appear swapped | Left empty |
-| 553028, 553020, 302030 colour | Not in the page titles returned | Left empty |
-| 302028, 302030, 302020 system | Title says H2, system field says "H23 - Standard Multifold Towel" | Shown as printed, with the discrepancy noted |
-| MB579 | Two US URLs disagree (2-ply, 16 packs vs 1-ply, 12 units) | Case size and ply left empty |
-| 420590, 424824 case size | Conflicting counts between snippets | Left empty |
-| 472884 case size | 36 on its own page, 12 on a dispenser page card | Shown as 36 |
-| 581508, 581500 dimensions | Height and depth look transposed on Tork's page | Left empty |
-| 581508 replaces 570028A, 571508 | Attributed to a listing page, not the product page | Shown; cited to the listing page |
-| 571608, 571600 batteries | "4 C batteries" is from Tork's guide for Intuition sensor soap dispensers, not the product pages | Shown as a procedure with that scope; battery field empty |
-| 401800 with 581508, 581500 | The named list was on the Canadian page only | Not recorded for those two |
-| 100230 with 559028A | Appears only under "you might also be interested in" | Not recorded |
-| Key direction | Key method turns clockwise; push-button method turns counter-clockwise. Probably the two lock modes, but worth reading on the page | Shown as two separate methods |
-| 290096 | Two names on the US site | Uses the category-page name |
+| PeakServe Automatic yellow light (552540, 552548) | The manual shows a yellow light under the heading "Paper", followed by loading steps. It is a drawing; the only text is the word "Yellow". Ledger entry E143. | Describes what the manual shows and does not state a meaning beyond it |
+| Matic Automatic power (5511284, 5511204) | Tork's record gives dispenser type "Manual" while its benefits list says "Sensor" | Shows sensor operated, cited to the benefits line |
+| Matic Automatic battery type | "Four D alkaline" is from the AC power kit manual for the Matic Automatic, not the dispenser's own page. The page's footnote names Duracell MN1300 (a D cell). | Shown, cited to both |
+| Dimension labels | Tork's height, width and depth look swapped on some pages: 553020/553028 (height 4.25 in, depth 18.50 in), 581500/581508 (height 3.90 in, depth 11.40 in), 552540/552548 (width 4.04 in), 5511204/5511284 (depth 15.35 in) | Shown exactly as Tork lists them, labelled "as listed by Tork" |
+| 473620 against 473628 | Same dispenser in two colours, but Tork lists different sizes (7.36 x 13.07 x 13.07 in against 12.71 x 12.60 x 6.85 in), different systems (T7 against T7 and T5) and two more refills for the black one (472887, 472889) | Shown per article number, with a note that the lists differ |
+| 110291A with 555620, 555628 | The 2018 T26 service manual lists it as a refill option. Neither current product page does. | Not shown |
+| 555620, 555628 | Tork marks both "will be discontinued soon" and names no successor | Notice shown on the page |
+| 302020, 302028, 302030 system | Tork lists both "H23 - Standard Multifold Towel" and "H2 - Multifold Hand Towel System" | Both shown as printed |
+| 290088 name | Tork's page spells it "1-Py" | Shown as Tork spells it |
+| Matic feed and jam steps | Tork's guide says "Tork Matic"; the steps describe pushing a bar | Applied to the manual 5510282 and 5510202 only |
+| Sensor soap lights and batteries (571608, 571600) | From Tork's guide for Intuition sensor soap dispensers. The product pages do not use the Intuition name. | Shown with that scope stated |
+| Lost-key advice | From Tork's guides; applied to every dispenser except the countertop models, which open with buttons | Shown with scope |
+| Key direction | Key method turns clockwise; switching to push-button turns counter-clockwise | Shown as two separate methods |
+| Refill names | Some refills share a name on Tork's site (420580 and 424824; MK520A and MK530A; three centerfeed rolls) | Told apart by article number, case size and sheet count |
 
-The collectors' full notes, including everything not found, are in `research-raw/`.
+Questions from the earlier report that the direct read settled: 5510282 takes six
+refills; 290094 is 300 ft; MB579 is 2-ply in cases of 16; 100230 is listed for 559028A;
+401800 is listed for 581508 and 581500; 105065 is listed for every PeakServe model.
 
 ## 5. Not present, by design or for want of information
 
-- **No Amazon links, ASINs or prices.** amazon.com could not be opened from the build
+- **No Amazon links, ASINs or prices.** amazon.com cannot be opened from the build
   machine and no ASIN was verified. `data/amazon.json` is empty and `links_active` is
   false. No Associates tag is known. Each refill row shows "Amazon listing not yet
   verified" in the preview and nothing in a public build.
@@ -129,16 +153,26 @@ The collectors' full notes, including everything not found, are in `research-raw
   project setup are not included because nothing is being deployed.
 - **Checked in Chromium only**, at 1280 px and 390 px. Not checked in Safari or Firefox,
   and not with a screen reader.
+- **Source copies are dated 2026-12-23.** If Tork changes a page, `npm run
+  fetch:sources` then `npm run seed` rebuilds from the current pages and stops on any
+  wording that has gone.
+- **The stored copies hold Tork's text.** They are in the repository so the check can
+  be repeated. They are not published by the site. Whether to keep them in a private
+  repository only is the owner's call.
 
 ## 6. Scope notes
 
-- The two PeakServe pages (full size and Mini) were merged into one because the
-  duplicate-content test found them 78% alike. The freed slot went to the Mini Jumbo T2
-  toilet paper dispenser (555028A, 555020A). The count is still 25.
-- Tork SmartOne has no US pages and is not covered.
-- Dispensers researched but not on the site are in `research-raw/` (for example Matic
-  stainless and recessed models, Xpress Mini, OptiCore, Jumbo T1, stainless S4). None is
-  linked or rendered.
+- Still 25 pages. No page is generated automatically; adding a dispenser without
+  assigning it to a listed page fails the build.
+- The two PeakServe pages (full size and Mini) are one page because the
+  duplicate-content test found them 78% alike. The freed slot is the Mini Jumbo T2.
+- The first research pass (search relay) is kept in `research-raw/` as a record. The
+  site no longer reads it.
+- Dispensers Tork lists but the site does not cover (for example Matic stainless and
+  recessed models, Xpress Mini, OptiCore, Jumbo T1, stainless S4) are not linked or
+  rendered.
 - Keyword measurements for the 51 queued phrases and 30 brand phrases are in
   `research/` in the repository. The expansion recommendations are in
-  `research/expansion-candidates-2026-12-22.md`.
+  `research/expansion-candidates-2026-12-22.md`. The five expansion manufacturers'
+  websites and amazon.com are still closed to the build machine, so those
+  recommendations rest on search results and measured keyword data, not on direct reads.

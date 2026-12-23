@@ -1,0 +1,36 @@
+{
+ "id": "tork:manual:tork-peakserve-standard-mini-mountingguide-final",
+ "kind": "manual",
+ "brand": "Tork",
+ "url": "https://tork-images.essity.com/images-c5/583/292583/original/tork-peakserve-standard-mini-mountingguide-final.pdf",
+ "fetched_at": "2026-12-23T01:57:07.683Z",
+ "http_status": 200,
+ "bytes": 1160154,
+ "sha256": "92634c465b9d7715beb4caee4ead008bafb4aaee42bb7157596c67df36d66ae3",
+ "pages": 1,
+ "words_in_text_layer": 0,
+ "linked_from": [
+  {
+   "sku": "552528",
+   "type": "Drilling Template",
+   "product_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552528"
+  },
+  {
+   "sku": "552520",
+   "type": "Drilling Template",
+   "product_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552520"
+  },
+  {
+   "sku": "552538",
+   "type": "Drilling Template",
+   "product_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552538"
+  },
+  {
+   "sku": "552530",
+   "type": "Drilling Template",
+   "product_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552530"
+  }
+ ],
+ "title": "tork-peakserve-standard-mini-mountingguide-final",
+ "text": "\f"
+}

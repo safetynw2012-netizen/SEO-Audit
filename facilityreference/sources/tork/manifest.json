@@ -1,0 +1,453 @@
+{
+ "brand": "Tork",
+ "note": "Every URL here is a Tork (Essity) US page. Product pages marked manuals:true also have the PDF documents they link downloaded.",
+ "products": [
+  {
+   "sku": "5510282",
+   "role": "dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5510282",
+   "manuals": true
+  },
+  {
+   "sku": "5510202",
+   "role": "dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5510202",
+   "manuals": true
+  },
+  {
+   "sku": "5511284",
+   "role": "dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5511284",
+   "manuals": true
+  },
+  {
+   "sku": "5511204",
+   "role": "dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5511204",
+   "manuals": true
+  },
+  {
+   "sku": "552528",
+   "role": "dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552528",
+   "manuals": true
+  },
+  {
+   "sku": "552520",
+   "role": "dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552520",
+   "manuals": true
+  },
+  {
+   "sku": "552538",
+   "role": "dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552538",
+   "manuals": true
+  },
+  {
+   "sku": "552530",
+   "role": "dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552530",
+   "manuals": true
+  },
+  {
+   "sku": "552548",
+   "role": "dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552548",
+   "manuals": true
+  },
+  {
+   "sku": "552540",
+   "role": "dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552540",
+   "manuals": true
+  },
+  {
+   "sku": "553028",
+   "role": "dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553028",
+   "manuals": true
+  },
+  {
+   "sku": "553020",
+   "role": "dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553020",
+   "manuals": true
+  },
+  {
+   "sku": "302028",
+   "role": "dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/302028",
+   "manuals": true
+  },
+  {
+   "sku": "302030",
+   "role": "dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/302030",
+   "manuals": true
+  },
+  {
+   "sku": "302020",
+   "role": "dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/302020",
+   "manuals": true
+  },
+  {
+   "sku": "581508",
+   "role": "dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/581508",
+   "manuals": true
+  },
+  {
+   "sku": "581500",
+   "role": "dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/581500",
+   "manuals": true
+  },
+  {
+   "sku": "571608",
+   "role": "dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571608",
+   "manuals": true
+  },
+  {
+   "sku": "571600",
+   "role": "dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571600",
+   "manuals": true
+  },
+  {
+   "sku": "559028A",
+   "role": "dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-cleaning-dispensers/centerfeed-dispensers/559028A",
+   "manuals": true
+  },
+  {
+   "sku": "559020A",
+   "role": "dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-cleaning-dispensers/centerfeed-dispensers/559020A",
+   "manuals": true
+  },
+  {
+   "sku": "473628",
+   "role": "dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/coreless-toilet-paper-dispensers/473628",
+   "manuals": true
+  },
+  {
+   "sku": "473620",
+   "role": "dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/coreless-toilet-paper-dispensers/473620",
+   "manuals": true
+  },
+  {
+   "sku": "555628",
+   "role": "dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/other-toilet-paper-and-system-dispensers/555628",
+   "manuals": true
+  },
+  {
+   "sku": "555620",
+   "role": "dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/other-toilet-paper-and-system-dispensers/555620",
+   "manuals": true
+  },
+  {
+   "sku": "555028A",
+   "role": "dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-toilet-paper-dispensers/555028A",
+   "manuals": true
+  },
+  {
+   "sku": "555020A",
+   "role": "dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-toilet-paper-dispensers/555020A",
+   "manuals": true
+  },
+  {
+   "sku": "351004",
+   "role": "accessory",
+   "url": "https://www.torkglobal.com/us/en/product/351004",
+   "manuals": true
+  },
+  {
+   "sku": "555123",
+   "role": "accessory",
+   "url": "https://www.torkglobal.com/us/en/product/555123",
+   "manuals": true
+  },
+  {
+   "sku": "100230",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/100230"
+  },
+  {
+   "sku": "101293",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/101293"
+  },
+  {
+   "sku": "101298",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/101298"
+  },
+  {
+   "sku": "105065",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/continuous-hand-towels/105065"
+  },
+  {
+   "sku": "105066",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/continuous-hand-towels/105066"
+  },
+  {
+   "sku": "11020602",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/jumbo-toilet-papers/11020602"
+  },
+  {
+   "sku": "110292A",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/other-toilet-paper-and-systems/110292A"
+  },
+  {
+   "sku": "120133",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/120133"
+  },
+  {
+   "sku": "12013903",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/jumbo-toilet-papers/12013903"
+  },
+  {
+   "sku": "12024402",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/jumbo-toilet-papers/12024402"
+  },
+  {
+   "sku": "120932",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/120932"
+  },
+  {
+   "sku": "121201",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/121201"
+  },
+  {
+   "sku": "121202",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/121202"
+  },
+  {
+   "sku": "121204",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/121204"
+  },
+  {
+   "sku": "121211",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/121211"
+  },
+  {
+   "sku": "130251A",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/130251A"
+  },
+  {
+   "sku": "132451A",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/industrial-wiping-papers/132451A"
+  },
+  {
+   "sku": "290088",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290088"
+  },
+  {
+   "sku": "290089",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290089"
+  },
+  {
+   "sku": "290092A",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290092A"
+  },
+  {
+   "sku": "290094",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290094"
+  },
+  {
+   "sku": "290095",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290095"
+  },
+  {
+   "sku": "290096",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290096"
+  },
+  {
+   "sku": "400020",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400020"
+  },
+  {
+   "sku": "400031",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400031"
+  },
+  {
+   "sku": "400032",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400032"
+  },
+  {
+   "sku": "400033",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/shower-cream-refills/400033"
+  },
+  {
+   "sku": "400217",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-sanitizer-refills/400217"
+  },
+  {
+   "sku": "401800",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401800"
+  },
+  {
+   "sku": "401801",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401801"
+  },
+  {
+   "sku": "401804",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401804"
+  },
+  {
+   "sku": "401811",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401811"
+  },
+  {
+   "sku": "401813",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-sanitizer-refills/401813"
+  },
+  {
+   "sku": "401815",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401815"
+  },
+  {
+   "sku": "420580",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/420580"
+  },
+  {
+   "sku": "420590",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/420590"
+  },
+  {
+   "sku": "424824",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/424824"
+  },
+  {
+   "sku": "424834",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/424834"
+  },
+  {
+   "sku": "424835",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/424835"
+  },
+  {
+   "sku": "472880",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-toilet-paper/472880"
+  },
+  {
+   "sku": "472881",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-toilet-paper/472881"
+  },
+  {
+   "sku": "472882",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-toilet-paper/472882"
+  },
+  {
+   "sku": "472884",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-toilet-paper/472884"
+  },
+  {
+   "sku": "472885",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-toilet-paper/472885"
+  },
+  {
+   "sku": "472887",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-toilet-paper/472887"
+  },
+  {
+   "sku": "472889",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-toilet-paper/472889"
+  },
+  {
+   "sku": "MB540A",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MB540A"
+  },
+  {
+   "sku": "MB579",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MB579"
+  },
+  {
+   "sku": "MK520A",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MK520A"
+  },
+  {
+   "sku": "MK530A",
+   "role": "refill",
+   "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MK530A"
+  }
+ ],
+ "articles": [
+  {
+   "url": "https://www.torkglobal.com/us/en/about/blog/how-to-open-and-maintain-a-paper-towel-dispenser"
+  },
+  {
+   "url": "https://www.torkglobal.com/us/en/about/blog/how-to-open-a-tork-paper-hand-towel-dispenser-without-a-key"
+  },
+  {
+   "url": "https://www.torkglobal.com/us/en/about/blog/how-to-open-and-maintain-a-toilet-paper-dispenser"
+  },
+  {
+   "url": "https://www.torkglobal.com/us/en/about/blog/how-to-refill-a-tork-coreless-toilet-paper-holder"
+  },
+  {
+   "url": "https://www.torkglobal.com/us/en/about/blog/how-to-open-and-refill-a-soap-dispenser"
+  },
+  {
+   "url": "https://www.torkglobal.com/us/en/about/blog/how-to-install-a-tork-soap-dispenser"
+  },
+  {
+   "url": "https://www.torkglobal.com/us/en/about/blog/how-to-install-and-refill-a-tork-centerfeed-dispenser"
+  }
+ ]
+}

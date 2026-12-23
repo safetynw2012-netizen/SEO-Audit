@@ -1,5 +1,5 @@
 {
- "ran": "2026-12-22T23:40:07.948Z",
+ "ran": "2026-12-23T02:16:15.031Z",
  "browser": "Chromium (Playwright)",
  "viewports": {
   "desktop": {
@@ -1395,7 +1395,7 @@
   {
    "name": "desktop flow: dispenser number shows its refills",
    "ok": true,
-   "detail": "290088,290094,290095,290096"
+   "detail": "290088,290089,290092A,290094,290095,290096"
   },
   {
    "name": "desktop flow: spaced model number resolves to the same dispenser",
@@ -1410,7 +1410,7 @@
   {
    "name": "desktop flow: refill number shows its dispensers",
    "ok": true,
-   "detail": "5510202,5510282,5511204"
+   "detail": "5510202,5510282,5511204,5511284"
   },
   {
    "name": "desktop flow: name search finds the PeakServe Mini",
@@ -1525,7 +1525,7 @@
   {
    "name": "mobile flow: dispenser number shows its refills",
    "ok": true,
-   "detail": "290088,290094,290095,290096"
+   "detail": "290088,290089,290092A,290094,290095,290096"
   },
   {
    "name": "mobile flow: spaced model number resolves to the same dispenser",
@@ -1540,7 +1540,7 @@
   {
    "name": "mobile flow: refill number shows its dispensers",
    "ok": true,
-   "detail": "5510202,5510282,5511204"
+   "detail": "5510202,5510282,5511204,5511284"
   },
   {
    "name": "mobile flow: name search finds the PeakServe Mini",

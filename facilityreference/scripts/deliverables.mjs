@@ -4,6 +4,7 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
 import { ROOT, loadDb, makeContext } from './lib.mjs';
 import { SITE } from '../src/templates.mjs';
+import { loadSources, checkQuote } from './lib-sources.mjs';
 
 const db = loadDb();
 const ctx = makeContext(db, 'preview');
@@ -37,8 +38,12 @@ for (const r of db.refills) walk(r, `refill ${r.article}`);
 for (const a of db.accessories) walk(a, `accessory ${a.article}`);
 for (const c of db.compat) use(c.ev, `fits ${art(c.dispenser)}+${art(c.refill)}`);
 for (const p of db.procedures) use(p.ev, `procedure ${p.id}`);
-const led = [['evidence_id', 'brand', 'publisher', 'source_url', 'source_page_title', 'claim_recorded', 'date_read', 'how_it_was_read', 'review_status', 'used_by']];
-for (const e of db.evidence) led.push([e.id, e.brand, e.publisher, e.url, e.page_title, e.claim, e.accessed, e.method, e.review, [...usedBy.get(e.id)].join('; ')]);
+const sources = loadSources();
+const led = [['evidence_id', 'brand', 'publisher', 'source_kind', 'source_url', 'source_title', 'claim_recorded', 'exact_wording_from_source', 'wording_found_in', 'date_read', 'how_it_was_read', 'machine_check', 'review_status', 'stored_copy', 'stored_copy_sha256', 'manual_linked_from', 'note', 'used_by']];
+for (const e of db.evidence) {
+  const check = checkQuote(sources, e.source_id, e.quote);
+  led.push([e.id, e.brand, e.publisher, e.source_kind, e.url, e.page_title, e.claim, e.quote, e.quote_in, e.accessed, e.method, check.ok ? 'quote-found' : `FAILED: ${check.why}`, e.review, e.source_file, e.source_sha256, (e.linked_from ?? []).join(' '), e.note ?? '', [...usedBy.get(e.id)].join('; ')]);
+}
 writeFileSync(path.join(out, 'evidence-ledger.csv'), csv(led));
 
 // ---- Compatibility matrix
@@ -52,16 +57,20 @@ writeFileSync(path.join(out, 'compatibility-matrix.csv'), csv(cm));
 // ---- Fields left empty (no manufacturer evidence found)
 const FIELDS = [
   ['Compatible refill SKUs', (d) => db.compat.some((c) => c.dispenser === d.id)],
-  ['Replacement key part number', (d) => /\b\d{5,}\b/.test(d.key?.v ?? '')],
+  ['Replacement key part number', (d) => d.key_part_number],
   ['Battery type', (d) => d.battery?.type],
   ['Battery quantity', (d) => d.battery?.quantity],
-  ['Indicator light meanings', (d) => db.procedures.some((p) => p.topic === 'indicator' && p.applies_to.dispensers?.includes(d.id))],
+  ['Battery life', (d) => d.battery?.life],
+  ['Indicator light meanings', (d) => d.indicator?.length || db.procedures.some((p) => p.topic === 'indicator' && p.applies_to.dispensers?.includes(d.id))],
   ['Troubleshooting procedure', (d) => db.procedures.some((p) => p.topic === 'troubleshooting' && p.applies_to.dispensers?.includes(d.id))],
   ['Opening instructions', (d) => db.procedures.some((p) => p.topic === 'opening' && p.applies_to.dispensers?.includes(d.id))],
   ['Loading instructions', (d) => db.procedures.some((p) => p.topic === 'loading' && p.applies_to.dispensers?.includes(d.id))],
-  ['Installation and mounting', (d) => d.mounting || db.procedures.some((p) => p.topic === 'installation' && p.applies_to.dispensers?.includes(d.id))],
+  ['Mounting type', (d) => d.mounting],
+  ['Installation and mounting height', (d) => d.installation?.length || db.procedures.some((p) => p.topic === 'installation' && p.applies_to.dispensers?.includes(d.id))],
+  ['Cleaning and upkeep', (d) => db.procedures.some((p) => p.topic === 'maintenance' && p.applies_to.dispensers?.includes(d.id))],
   ['Manufacturer manual', (d) => d.manuals?.length],
-  ['Replacement components', (d) => d.components?.length],
+  ['Replacement parts (service manual)', (d) => d.components?.some((c) => c.kind === 'replacement-part')],
+  ['Accessories', (d) => d.components?.some((c) => c.kind === 'accessory')],
   ['Discontinued / successor', (d) => d.lifecycle && (d.lifecycle.status || d.lifecycle.replaces?.length || d.lifecycle.replaced_by)],
   ['Dimensions', (d) => d.dimensions],
   ['Colour', (d) => d.color],
@@ -71,4 +80,11 @@ for (const d of db.dispensers) cov.push([d.article, ...FIELDS.map(([, has]) => (
 cov.push(['dispensers with evidence', ...FIELDS.map(([, has]) => `${db.dispensers.filter((d) => has(d)).length} of ${db.dispensers.length}`)]);
 writeFileSync(path.join(out, 'field-coverage.csv'), csv(cov));
 
-console.log(`deliverables/: url-inventory.csv (${inv.length - 1}), evidence-ledger.csv (${led.length - 1}), compatibility-matrix.csv (${cm.length - 1}), field-coverage.csv (${cov.length - 2} dispensers)`);
+// ---- Stored manufacturer sources and how many statements rest on each
+const perSource = new Map();
+for (const e of db.evidence) perSource.set(e.source_id, (perSource.get(e.source_id) ?? 0) + 1);
+const src = [['source_id', 'kind', 'url', 'title', 'fetched_at', 'sha256_of_download', 'bytes', 'pdf_pages', 'words_in_text_layer', 'stored_copy', 'statements_cited']];
+for (const s of [...sources.values()].sort((a, b) => a.id.localeCompare(b.id))) src.push([s.id, s.kind, s.url, s.title, s.fetched_at, s.sha256, s.bytes ?? '', s.pages ?? '', s.words_in_text_layer ?? '', s.file, perSource.get(s.id) ?? 0]);
+writeFileSync(path.join(out, 'source-snapshots.csv'), csv(src));
+
+console.log(`deliverables/: source-snapshots.csv (${src.length - 1}), url-inventory.csv (${inv.length - 1}), evidence-ledger.csv (${led.length - 1}), compatibility-matrix.csv (${cm.length - 1}), field-coverage.csv (${cov.length - 2} dispensers)`);

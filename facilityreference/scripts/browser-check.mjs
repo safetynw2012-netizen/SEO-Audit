@@ -152,7 +152,7 @@ for (const vp of Object.keys(VIEWPORTS)) {
   await page.goto(base + '/tools/refill-finder/');
   check('no-JS: finder page still lists every dispenser with its refills', (await page.locator('main table.data tbody tr').count()) >= db.dispensers.length);
   await page.goto(base + '/tork/matic-hand-towel-roll-dispenser/');
-  check('no-JS: model page shows refills and the formula', (await page.locator('.answer table tbody tr').count()) === 5 && (await page.locator('[data-calc-out]').innerText()).includes('rounded up'));
+  check('no-JS: model page shows refills and the formula', (await page.locator('.answer table tbody tr').count()) === db.compat.filter((c) => c.dispenser === 'tork-5510282').length && (await page.locator('[data-calc-out]').innerText()).includes('rounded up'));
   await page.goto(base + '/'); await page.fill('#q', '5510282'); await page.press('#q', 'Enter'); await page.waitForURL('**/tools/refill-finder/?q=5510282');
   check('no-JS: home search still reaches the finder page', true);
   await context.close();

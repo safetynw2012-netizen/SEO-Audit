@@ -18,7 +18,11 @@ test('a production build is refused until independent review is recorded', () =>
 
 test('the gate lists unverified evidence as a blocker', () => {
   const blockers = productionBlockers(loadDb());
-  assert.ok(blockers.some((b) => /have not been confirmed against the live manufacturer page/.test(b)));
+  assert.ok(blockers.some((b) => /have not been marked verified by the independent reviewer/.test(b)));
+  assert.ok(!blockers.some((b) => /not found in their stored manufacturer source/.test(b)), 'every quote is present in its stored source');
+  const broken = structuredClone(loadDb());
+  broken.evidence[0].quote = 'a sentence the manufacturer never wrote';
+  assert.ok(productionBlockers(broken).some((b) => /1 of \d+ evidence quotes are not found in their stored manufacturer source/.test(b)));
 });
 
 test('a buy link renders only for a verified ASIN with links switched on', () => {
@@ -48,6 +52,14 @@ test('a field with no evidence is not rendered', () => {
   const page = db.pages.find((p) => p.path === '/tork/peakserve-continuous-hand-towel-dispenser/');
   const html = renderModel(makeContext(db, 'preview'), page);
   assert.doesNotMatch(html, /<dt>Batteries<\/dt>/, 'no battery fact on file for the manual PeakServe');
-  assert.doesNotMatch(html, /<dt>Lock and key<\/dt>/);
-  assert.doesNotMatch(html, /id="docs-h"/, 'no manuals on file');
+  assert.doesNotMatch(html, /<dt>Key part number<\/dt>/, 'no manual names a key part for the PeakServe');
+  assert.doesNotMatch(html, /id="parts-h"/, 'no replacement parts on file');
+  assert.match(html, /id="docs-h"/, 'manuals linked from the product pages are shown');
+  // Remove the evidence-backed fields and they disappear from the page rather than showing a guess.
+  const stripped = structuredClone(db);
+  for (const d of stripped.dispensers) { d.manuals = []; delete d.capacity; delete d.key; }
+  const bare = renderModel(makeContext(stripped, 'preview'), page);
+  assert.doesNotMatch(bare, /id="docs-h"/);
+  assert.doesNotMatch(bare, /<dt>Capacity<\/dt>/);
+  assert.doesNotMatch(bare, /<dt>Lock and key<\/dt>/);
 });

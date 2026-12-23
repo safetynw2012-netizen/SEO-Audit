@@ -1,0 +1,244 @@
+{
+ "id": "tork:product:100230",
+ "kind": "product",
+ "brand": "Tork",
+ "sku": "100230",
+ "url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/100230",
+ "final_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/100230",
+ "fetched_at": "2026-12-23T01:55:43.468Z",
+ "http_status": 200,
+ "bytes": 670430,
+ "sha256": "91f013ede95a2a677fe9f5c2b432b3d79797a28074227af341e0b26147d402e8",
+ "title": "Tork Premium Extra Soft Centerfeed Hand Towel, 1-Ply, White",
+ "record": {
+  "productSku": "100230",
+  "productName": "Tork Premium Extra Soft Centerfeed Hand Towel, 1-Ply, White",
+  "productType": "Refill",
+  "brand": "Tork",
+  "category": "Centerfeed towel",
+  "subCategory": "Centerfeed Portion Control",
+  "variants": null,
+  "successorProductIds": null,
+  "replacingProductIds": null,
+  "isDiscontinued": false,
+  "productStatus": "",
+  "localStatus": "ZA",
+  "validFrom": null,
+  "description": "Tork Premium Extra Soft Centerfeed Hand Towels offer one-at-a-time service, and reduces waste. High capacity, reduces labor and refills. High absorbency, means less towels used. Touch only the dispensing towel reduces cross contamination. This product does not contain recycled fiber. Available in an Easy Handling Carry Box.",
+  "uniqueSellingPoints": [
+   "Enables an easy, one-handed operation and controlled consumption, limiting both over-consumption and waste.",
+   "Hygienic - Touch only the dispensing towel and reduce cross contamination.",
+   "High quality and high absorbency, means fewer towels used and enhanced patron experience."
+  ],
+  "references": [],
+  "systemName": "M2 - Centerfeed hand towel system",
+  "systemCode": "M2",
+  "quality": "Premium",
+  "designLine": "",
+  "dispenserType": "",
+  "dispenserPlacement": null,
+  "dispenserSize": "",
+  "compatibleProducts": [
+   "559020A",
+   "559028A",
+   "659020",
+   "659028"
+  ],
+  "coN_Pieces": 1,
+  "coN_PackagingMaterial": "Roll",
+  "trP_Pieces": 6,
+  "trP_CON": 6,
+  "trP_Pieces_formatted": "6 (6 CON)",
+  "trP_PackagingMaterial": "Carton",
+  "paL_TRP": 60,
+  "productPDPURL": "product/wiping-cleaning/wiping-papers/centerfeed-papers/100230",
+  "formattedAttribute": "Premium, White",
+  "color": [
+   "White"
+  ],
+  "systems": [
+   {
+    "code": "M2",
+    "name": "M2 - Centerfeed hand towel system"
+   }
+  ],
+  "keyBenefits": [
+   {
+    "short": "Multipurpose",
+    "long": "Will handle a wide range of wiping tasks."
+   },
+   {
+    "short": "Easy core removal",
+    "long": "SmartCore® - for fast and easy core removal when refilling"
+   },
+   {
+    "short": "100 % Recycled",
+    "long": "Sustainable product made from 100% recycled fibers."
+   }
+  ],
+  "specialDemands": [],
+  "productDataAttributes": [
+   {
+    "name": "System",
+    "value": "M2 - Centerfeed hand towel system"
+   },
+   {
+    "name": "Quality",
+    "value": "Premium"
+   },
+   {
+    "name": "Roll length",
+    "value": "299.92 ft"
+   },
+   {
+    "name": "Roll width",
+    "value": "7.70 in"
+   },
+   {
+    "name": "Roll diameter",
+    "value": "7.80 in"
+   },
+   {
+    "name": "Number of sheets",
+    "value": "305"
+   },
+   {
+    "name": "Sheet length",
+    "value": "11.80 in"
+   },
+   {
+    "name": "Ply",
+    "value": "1"
+   },
+   {
+    "name": "Print",
+    "value": "No"
+   },
+   {
+    "name": "Embossing",
+    "value": "Yes"
+   },
+   {
+    "name": "Color",
+    "value": "White"
+   },
+   {
+    "name": "Folding type",
+    "value": "Roll"
+   }
+  ],
+  "attributes": [
+   {
+    "code": "roll-length",
+    "name": "Roll length",
+    "unit": "ft",
+    "value": "299.918"
+   },
+   {
+    "code": "roll-width",
+    "name": "Roll width",
+    "unit": "in",
+    "value": "7.7"
+   },
+   {
+    "code": "roll-diameter",
+    "name": "Roll diameter",
+    "unit": "in",
+    "value": "7.8"
+   },
+   {
+    "code": "roll-gross-weight",
+    "name": "Roll Gross Weight",
+    "unit": "lb",
+    "value": "2.181002"
+   },
+   {
+    "code": "roll-net-weight",
+    "name": "Roll/Piece Net Weight",
+    "unit": "lb",
+    "value": "2.18099"
+   },
+   {
+    "code": "number-of-sheets",
+    "name": "Number of Sheets",
+    "unit": null,
+    "value": "305"
+   },
+   {
+    "code": "sheet-length",
+    "name": "Sheet length",
+    "unit": "in",
+    "value": "11.8"
+   },
+   {
+    "code": "core-inner-diameter",
+    "name": "Core inside diameter",
+    "unit": "in",
+    "value": "2.9"
+   },
+   {
+    "code": "ply",
+    "name": "Ply",
+    "unit": null,
+    "value": "1"
+   },
+   {
+    "code": "print",
+    "name": "Print",
+    "unit": null,
+    "value": "false"
+   },
+   {
+    "code": "fiber-type",
+    "name": "Fibre Type",
+    "unit": null,
+    "value": "Nonwoven"
+   },
+   {
+    "code": "piece-technology",
+    "name": "Piece technology",
+    "unit": null,
+    "value": "DRC"
+   },
+   {
+    "code": "total-grammage",
+    "name": "Total Grammage",
+    "unit": "lb/ft2",
+    "value": "0.007"
+   },
+   {
+    "code": "number-of-sheets",
+    "name": "Number of Sheets",
+    "unit": null,
+    "value": "305"
+   },
+   {
+    "code": "folding-type",
+    "name": "Folding type",
+    "unit": null,
+    "value": "Roll"
+   },
+   {
+    "code": "embossing",
+    "name": "Embossing",
+    "unit": null,
+    "value": "true"
+   },
+   {
+    "code": "unfolded-length",
+    "name": "Unfolded length",
+    "unit": "in",
+    "value": "12"
+   },
+   {
+    "code": "unfolded-width",
+    "name": "Unfolded Width",
+    "unit": "in",
+    "value": "7.7"
+   }
+  ],
+  "productDocuments": [],
+  "downloads": []
+ },
+ "page_text": "Back\nHome\n/\nWiping & Cleaning\n/\nWiping papers\n/\nCenterfeed papers\n/\nTork Premium Extra Soft Centerfeed Hand Towel, 1-Ply, White\n1 / 7\n1 of 7\n100230\nTork Premium Extra Soft Centerfeed Hand Towel, 1-Ply, White\nRoll length\n299.92 ft\nNumber of plies\n1\nRolls per case\n6\nDownload data sheet\nKey benefits\nDescription\nSpecs\nDelivery\nResources\nReviews\nKey benefits\nMultipurpose\nWill handle a wide range of wiping tasks.\nEasy core removal\nSmartCore® - for fast and easy core removal when refilling\n100 % Recycled\nSustainable product made from 100% recycled fibers.\nDescription\nTork Premium Extra Soft Centerfeed Hand Towels offer one-at-a-time service, and reduces waste. High capacity, reduces labor and refills. High absorbency, means less towels used. Touch only the dispensing towel reduces cross contamination. This product does not contain recycled fiber. Available in an Easy Handling Carry Box.\nEnables an easy, one-handed operation and controlled consumption, limiting both over-consumption and waste.\nHygienic - Touch only the dispensing towel and reduce cross contamination.\nHigh quality and high absorbency, means fewer towels used and enhanced patron experience.\nWorks with\n559020A\nTork Centerfeed Towel Dispenser White M2\n559028A\nTork Industrial Centerfeed Towel Dispenser Black M2\n659020\nTork Centerfeed Industrial Paper Towel Dispenser White M2\n659028\nTork Centerfeed Dispenser Red and Smoke M2\nProduct specifications\nSystem\nM2 - Centerfeed hand towel system\nQuality\nPremium\nRoll length\n299.92 ft\nRoll width\n7.70 in\nRoll diameter\n7.80 in\nNumber of sheets\n305\nSheet length\n11.80 in\nPly\n1\nPrint\nNo\nEmbossing\nYes\nColor\nWhite\nFolding type\nRoll\nDelivery details\nConsumer units (CON)\nTransport Units (TRP)\nPallet (PAL)\nEAN\n73286619563\n10073286619560\n7322540842821\nPackage material\nRoll\nCarton\n-\nUnits\n1\n6 (6 CON)\n360(60 TRP)\nGross weight\n2.18 lb\n15.13 lb\n907.56 lb\nHeight\n7.80 in\n8.50 in\n102 in\nLength\n7.72 in\n24.02 in\n48 in\nWidth\n7.80 in\n15.98 in\n40 in\nNet weight\n2.18 lb\n13.09 lb\n785.16 lb\nVolume\n0.27 ft3\n1.89 ft3\n113.33 ft3\nLayer per Pallet\n-\n-\n12\nTransport Units per Layer\n-\n-\n5\nConsumer units (CON)\nEAN\n73286619563\nPackage material\nRoll\nUnits\n1\nGross weight\n2.18 lb\nHeight\n7.80 in\nLength\n7.72 in\nWidth\n7.80 in\nNet weight\n2.18 lb\nVolume\n0.27 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nTransport Units (TRP)\nEAN\n10073286619560\nPackage material\nCarton\nUnits\n6 (6 CON)\nGross weight\n15.13 lb\nHeight\n8.50 in\nLength\n24.02 in\nWidth\n15.98 in\nNet weight\n13.09 lb\nVolume\n1.89 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nPallet (PAL)\nEAN\n7322540842821\nPackage material\n-\nUnits\n360(60 TRP)\nGross weight\n907.56 lb\nHeight\n102 in\nLength\n48 in\nWidth\n40 in\nNet weight\n785.16 lb\nVolume\n113.33 ft3\nLayer per Pallet\n12\nTransport Units per Layer\n5\nResources\nReviews\nTork Premium Extra Soft Centerfeed Hand Towel, 1-Ply, White\nWhere to buy"
+}

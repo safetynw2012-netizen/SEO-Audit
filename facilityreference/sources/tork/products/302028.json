@@ -1,0 +1,197 @@
+{
+ "id": "tork:product:302028",
+ "kind": "product",
+ "brand": "Tork",
+ "sku": "302028",
+ "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/302028",
+ "final_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/302028",
+ "fetched_at": "2026-12-23T01:55:20.330Z",
+ "http_status": 200,
+ "bytes": 742265,
+ "sha256": "26d5b25d13554aa4eaa1ff72d0d541fd58c077ba538100bdfd561271adef5a9d",
+ "title": "Tork Xpress® Countertop Multifold Hand Towel Dispenser Black H2",
+ "record": {
+  "productSku": "302028",
+  "productName": "Tork Xpress® Countertop Multifold Hand Towel Dispenser Black H2",
+  "productType": "Dispenser",
+  "brand": "Tork",
+  "category": "Paper towels",
+  "subCategory": "Multifold Hand Towels",
+  "variants": [
+   "302020",
+   "302028"
+  ],
+  "successorProductIds": null,
+  "replacingProductIds": [
+   "301089A"
+  ],
+  "isDiscontinued": false,
+  "productStatus": "",
+  "localStatus": "ZA",
+  "validFrom": null,
+  "description": "The Tork Xpress Countertop Multifold Hand Towel Dispenser is part of the Elevation Design line and serves as a great alternative to providing a stack of loose towels on the washroom  counter top. Tork Elevation dispensers have a functional, modern design, that makes a lasting impression on your guests.",
+  "uniqueSellingPoints": [
+   "One-at-a-time dispensing for reduced consumption and increased hygiene",
+   "Upscale look and better hygiene instead of the stacked paper towels",
+   "Compact size ideal when space is limited or mounting not possible",
+   "Easy maintanance with refill indicator that shows when a new refill is close to being needed",
+   "Effortless cleaning and intuitive refilling saves time"
+  ],
+  "references": [],
+  "systemName": "H23 - Standard Multifold Towel",
+  "systemCode": "H23",
+  "quality": "Universal",
+  "designLine": "Elevation",
+  "dispenserType": "Manual",
+  "dispenserPlacement": [
+   "Counter"
+  ],
+  "dispenserSize": "Standard",
+  "compatibleProducts": [
+   "424824",
+   "420580",
+   "101293",
+   "101298",
+   "MB579"
+  ],
+  "coN_Pieces": 1,
+  "coN_PackagingMaterial": "Box",
+  "trP_Pieces": 1,
+  "trP_CON": 1,
+  "trP_Pieces_formatted": "1 (1 CON)",
+  "trP_PackagingMaterial": "Carton",
+  "paL_TRP": 136,
+  "productPDPURL": "product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/302028",
+  "formattedAttribute": "Manual, Black",
+  "color": [
+   "Black"
+  ],
+  "systems": [
+   {
+    "code": "H23",
+    "name": "H23 - Standard Multifold Towel"
+   },
+   {
+    "code": "H2",
+    "name": "H2 - Multifold Hand Towel System"
+   }
+  ],
+  "keyBenefits": [
+   {
+    "short": "Single sheet dispensing",
+    "long": "Reduce waste with economical single-sheet dispensing"
+   },
+   {
+    "short": "Medium Traffic",
+    "long": "Suitable for medium traffic areas such as office buildings"
+   },
+   {
+    "short": "Refill indicator",
+    "long": "Easy to use and maintain, this dispenser comes with a refill indicator and a viewing window"
+   }
+  ],
+  "specialDemands": [
+   {
+    "code": "ADA compliant",
+    "description": "Meets the accessibility requirements of the U.S. Americans with Disabilities Act (ADA), helping ensure the dispenser can be used by people with a wide range of abilities."
+   }
+  ],
+  "productDataAttributes": [
+   {
+    "name": "System",
+    "value": "H23 - Standard Multifold Towel"
+   },
+   {
+    "name": "Quality",
+    "value": "Universal"
+   },
+   {
+    "name": "Height",
+    "value": "7.92 in"
+   },
+   {
+    "name": "Width",
+    "value": "12.68 in"
+   },
+   {
+    "name": "Depth",
+    "value": "4.56 in"
+   },
+   {
+    "name": "Material",
+    "value": "Plastic"
+   },
+   {
+    "name": "Color",
+    "value": "Black"
+   }
+  ],
+  "attributes": [
+   {
+    "code": "roll-net-weight",
+    "name": "Roll/Piece Net Weight",
+    "unit": "lb",
+    "value": "3.049053"
+   },
+   {
+    "code": "kind-of-material",
+    "name": "Dispenser Material",
+    "unit": null,
+    "value": "Plastic"
+   },
+   {
+    "code": "product-size",
+    "name": "Size",
+    "unit": null,
+    "value": "Standard"
+   },
+   {
+    "code": "dispenser-placement",
+    "name": "Dispenser Placement",
+    "unit": null,
+    "value": "Counter"
+   },
+   {
+    "code": "dispenser-type",
+    "name": "Dispenser Type",
+    "unit": null,
+    "value": "Manual"
+   },
+   {
+    "code": "length-without-packaging",
+    "name": "Product length/depth (without packaging)",
+    "unit": "in",
+    "value": "4.56"
+   },
+   {
+    "code": "width-without-packaging",
+    "name": "Product width (without packaging)",
+    "unit": "in",
+    "value": "12.68"
+   },
+   {
+    "code": "height-without-packaging",
+    "name": "Product height (without packaging)",
+    "unit": "in",
+    "value": "7.92"
+   }
+  ],
+  "productDocuments": [
+   {
+    "type": "Mounting Instructions",
+    "url": "https://tork-images.essity.com/images-c5/282/376282/original/how-to-fix-a-dislodged-spring-instructions-for-xpress-countertop-dispenser.pdf"
+   },
+   {
+    "type": "Mounting Instructions",
+    "url": "https://tork-images.essity.com/images-c5/618/362618/original/302020-302028-302030-main-spring-replacement-instructions.pdf"
+   }
+  ],
+  "downloads": [
+   {
+    "title": "MOUNTING INSTRUCTIONS VIDEO",
+    "url": "https://youtu.be/zeARaic7TMI"
+   }
+  ]
+ },
+ "page_text": "Back\nHome\n/\nPaper hand towels\n/\nDispensers\n/\nMultifold Hand Towel dispensers\n/\nTork Xpress® Countertop Multifold Hand Towel Dispenser Black H2\nThis product replaces\n301089A\n1 / 9\n1 of 9\n302028\nTork Xpress\n®\nCountertop Multifold Hand Towel Dispenser Black H2\nColor\n+ More\nDesign Line\nElevation\nDispenser Type\nManual\nSub Category\nMultifold Hand Towels\nDownload data sheet\nCertified by\nLearn more\nADA compliant\nKey benefits\nDescription\nSpecs\nDelivery\nResources\nReviews\nKey benefits\nSingle sheet dispensing\nReduce waste with economical single-sheet dispensing\nMedium Traffic\nSuitable for medium traffic areas such as office buildings\nRefill indicator\nEasy to use and maintain, this dispenser comes with a refill indicator and a viewing window\nDescription\nThe Tork Xpress Countertop Multifold Hand Towel Dispenser is part of the Elevation Design line and serves as a great alternative to providing a stack of loose towels on the washroom counter top. Tork Elevation dispensers have a functional, modern design, that makes a lasting impression on your guests.\nOne-at-a-time dispensing for reduced consumption and increased hygiene\nUpscale look and better hygiene instead of the stacked paper towels\nCompact size ideal when space is limited or mounting not possible\nEasy maintanance with refill indicator that shows when a new refill is close to being needed\nEffortless cleaning and intuitive refilling saves time\nWorks with\n101293\nTork Advanced Xpress® Multifold Hand Towel, 3-Panel\n101298\nTork Xpress Soft Multifold Hand Towel, 4 panel\n420580\nTork Multifold Hand Towel White H2\n424824\nTork Multifold Hand Towel White H2\nMB579\nTork Premium Soft Xpress Multifold Hand Towel\nProduct specifications\nSystem\nH23 - Standard Multifold Towel\nQuality\nUniversal\nHeight\n7.92 in\nWidth\n12.68 in\nDepth\n4.56 in\nMaterial\nPlastic\nColor\nBlack\nDelivery details\nConsumer units (CON)\nTransport Units (TRP)\nPallet (PAL)\nEAN\n10073286625783\n10073286625783\n7322540844603\nPackage material\nBox\nCarton\n-\nUnits\n1\n1 (1 CON)\n136(136 TRP)\nGross weight\n3.05 lb\n3.95 lb\n536.99 lb\nHeight\n7.91 in\n10.87 in\n87 in\nLength\n12.68 in\n15.12 in\n47.25 in\nWidth\n4.57 in\n6.73 in\n37 in\nNet weight\n3.05 lb\n3.05 lb\n414.67 lb\nVolume\n0.27 ft3\n0.64 ft3\n88.02 ft3\nLayer per Pallet\n-\n-\n8\nTransport Units per Layer\n-\n-\n17\nConsumer units (CON)\nEAN\n10073286625783\nPackage material\nBox\nUnits\n1\nGross weight\n3.05 lb\nHeight\n7.91 in\nLength\n12.68 in\nWidth\n4.57 in\nNet weight\n3.05 lb\nVolume\n0.27 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nTransport Units (TRP)\nEAN\n10073286625783\nPackage material\nCarton\nUnits\n1 (1 CON)\nGross weight\n3.95 lb\nHeight\n10.87 in\nLength\n15.12 in\nWidth\n6.73 in\nNet weight\n3.05 lb\nVolume\n0.64 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nPallet (PAL)\nEAN\n7322540844603\nPackage material\n-\nUnits\n136(136 TRP)\nGross weight\n536.99 lb\nHeight\n87 in\nLength\n47.25 in\nWidth\n37 in\nNet weight\n414.67 lb\nVolume\n88.02 ft3\nLayer per Pallet\n8\nTransport Units per Layer\n17\nResources\nReviews"
+}

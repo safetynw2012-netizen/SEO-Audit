@@ -2,11 +2,14 @@
 // refuses to write a site when validateData() returns any error.
 import { normalize } from './lookup.mjs';
 
+// Where a brand's evidence may come from: its US website, and the file host its product pages link manuals from.
 export const MANUFACTURER_SOURCES = {
-  Tork: { publisher: 'Tork (Essity)', urlPattern: /^https:\/\/www\.torkglobal\.com\/us\/en\//i },
+  Tork: { publisher: 'Tork (Essity)', urlPattern: /^https:\/\/www\.torkglobal\.com\/us\/en\//i, manualPattern: /^https:\/\/tork-images\.essity\.com\/.+\.pdf$/i },
 };
+export const EVIDENCE_METHODS = ['direct-fetch'];
+export const REVIEW_STATES = ['pending-independent-review', 'independent-verified'];
 export const PAGE_LIMIT = 25;
-export const FACT_KEYS = ['name', 'color', 'system_label', 'power', 'capacity', 'dimensions', 'mounting', 'key', 'units_per_case', 'ply', 'note'];
+export const FACT_KEYS = ['name', 'color', 'system_label', 'power', 'capacity', 'dimensions', 'material', 'mounting', 'key', 'key_part_number', 'units_per_case', 'ply', 'note'];
 
 const isFact = (x) => x && typeof x === 'object' && !Array.isArray(x) && 'v' in x;
 
@@ -21,10 +24,16 @@ export function validateData(db) {
     if (!/^E\d{3,}$/.test(e.id ?? '')) err(`evidence: bad id ${JSON.stringify(e.id)}`);
     if (ev.has(e.id)) err(`evidence: duplicate id ${e.id}`);
     ev.set(e.id, e);
-    for (const k of ['brand', 'url', 'claim', 'accessed', 'method', 'review']) if (!e[k]) err(`evidence ${e.id}: missing ${k}`);
+    for (const k of ['brand', 'url', 'claim', 'quote', 'source_id', 'source_sha256', 'accessed', 'method', 'review']) if (!e[k]) err(`evidence ${e.id}: missing ${k}`);
+    if (!EVIDENCE_METHODS.includes(e.method)) err(`evidence ${e.id}: method ${e.method} is not allowed (facts must be read from the manufacturer source directly)`);
+    if (!REVIEW_STATES.includes(e.review)) err(`evidence ${e.id}: review state ${e.review} is not allowed`);
+    if (e.review === 'independent-verified' && !(e.verified_by && e.verified_on)) err(`evidence ${e.id}: independent-verified needs verified_by and verified_on`);
     const src = MANUFACTURER_SOURCES[e.brand];
     if (!src) err(`evidence ${e.id}: brand ${e.brand} has no registered manufacturer source`);
-    else if (!src.urlPattern.test(e.url ?? '')) err(`evidence ${e.id}: ${e.url} is not a ${src.publisher} US page`);
+    else if (e.source_kind === 'manual') {
+      if (!src.manualPattern.test(e.url ?? '')) err(`evidence ${e.id}: ${e.url} is not a ${src.publisher} manual`);
+      if (!(e.linked_from ?? []).length || !e.linked_from.every((u) => src.urlPattern.test(u))) err(`evidence ${e.id}: a manual must be linked from a ${src.publisher} US product page`);
+    } else if (!src.urlPattern.test(e.url ?? '')) err(`evidence ${e.id}: ${e.url} is not a ${src.publisher} US page`);
     if (!/^\d{4}-\d{2}-\d{2}$/.test(e.accessed ?? '')) err(`evidence ${e.id}: accessed must be YYYY-MM-DD`);
   }
   const used = new Set();
@@ -61,7 +70,7 @@ export function validateData(db) {
       aliasOwner.set(k, rec.id);
     }
     for (const k of FACT_KEYS) if (k in rec) { checkFact(`${w}.${k}`, rec[k]); if (rec[k]) checkBrandEv(`${w}.${k}`, rec.brand, rec[k].ev); }
-    for (const k of ['indicator', 'per_unit']) for (const [i, f] of (rec[k] ?? []).entries()) { checkFact(`${w}.${k}[${i}]`, f); }
+    for (const k of ['indicator', 'per_unit', 'installation']) for (const [i, f] of (rec[k] ?? []).entries()) { checkFact(`${w}.${k}[${i}]`, f); }
     if (rec.battery) for (const k of ['type', 'quantity', 'life']) checkFact(`${w}.battery.${k}`, rec.battery[k]);
     for (const [i, m] of (rec.manuals ?? []).entries()) {
       if (!m.title || !m.url) err(`${w}.manuals[${i}]: title and url required`);
@@ -96,6 +105,13 @@ export function validateData(db) {
     seen.add(w);
     checkEv(w, row.ev);
     if (!Array.isArray(row.sides) || row.sides.length === 0 || row.sides.some((s) => !['dispenser_page', 'refill_page'].includes(s))) err(`${w}: sides must list dispenser_page and/or refill_page`);
+    // The cited pages must be the two products' own pages, each naming the other by article number.
+    const dRec = dispensers.find((d) => d.id === row.dispenser); const rRec = refills.find((r) => r.id === row.refill);
+    if (dRec && rRec) {
+      const es = (row.ev ?? []).map((id) => ev.get(id)).filter(Boolean);
+      if (row.sides.includes('dispenser_page') && !es.some((e) => e.url === dRec.source_url && e.quote?.includes(`[${rRec.article}]`))) err(`${w}: no quote from the dispenser page naming ${rRec.article}`);
+      if (row.sides.includes('refill_page') && !es.some((e) => e.url === rRec.source_url && e.quote?.includes(`[${dRec.article}]`))) err(`${w}: no quote from the refill page naming ${dRec.article}`);
+    }
     if (row.basis && /system|family|infer|assum/i.test(row.basis)) err(`${w}: compatibility may not rest on a system code or an assumption`);
   }
 

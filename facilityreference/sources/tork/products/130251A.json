@@ -1,0 +1,246 @@
+{
+ "id": "tork:product:130251A",
+ "kind": "product",
+ "brand": "Tork",
+ "sku": "130251A",
+ "url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/130251A",
+ "final_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/130251A",
+ "fetched_at": "2026-12-23T01:56:03.234Z",
+ "http_status": 200,
+ "bytes": 711255,
+ "sha256": "51fb0e55d62f93e5fc902685386271932308a197b3d2fa096efc04d0469f8da4",
+ "title": "Tork Paper Wiper, Centerfeed",
+ "record": {
+  "productSku": "130251A",
+  "productName": "Tork Paper Wiper, Centerfeed",
+  "productType": "Refill",
+  "brand": "Tork",
+  "category": "Centerfeed towel",
+  "subCategory": "Centerfeed towel",
+  "variants": null,
+  "successorProductIds": null,
+  "replacingProductIds": null,
+  "isDiscontinued": false,
+  "productStatus": "",
+  "localStatus": "ZA",
+  "validFrom": "2012-08-09T22:00:00Z",
+  "description": "Tork Paper Wiper is a multipurpose paper wiper designed for light wiping tasks. The Tork Paper Wiper is a good choice when economy matters most. This wiper can be used in the Tork® Performance Centrefeed dispenser, which is a compact versatile solution for professional environments where both hand and surface wiping is required.",
+  "uniqueSellingPoints": [
+   "Multipurpose cloth, handy for a wide range of tasks to limit the number of different cloths needed"
+  ],
+  "references": [],
+  "systemName": "M2 - Centerfeed hand towel system",
+  "systemCode": "M2",
+  "quality": "Universal",
+  "designLine": "",
+  "dispenserType": "",
+  "dispenserPlacement": null,
+  "dispenserSize": "",
+  "compatibleProducts": [
+   "559020A",
+   "559028A",
+   "659020",
+   "659028"
+  ],
+  "coN_Pieces": 1,
+  "coN_PackagingMaterial": "Roll",
+  "trP_Pieces": 4,
+  "trP_CON": 4,
+  "trP_Pieces_formatted": "4 (4 CON)",
+  "trP_PackagingMaterial": "Carton",
+  "paL_TRP": 90,
+  "productPDPURL": "product/wiping-cleaning/wiping-papers/centerfeed-papers/130251A",
+  "formattedAttribute": "Universal, White",
+  "color": [
+   "White"
+  ],
+  "systems": [
+   {
+    "code": "M2",
+    "name": "M2 - Centerfeed hand towel system"
+   }
+  ],
+  "keyBenefits": [
+   {
+    "short": "Multipurpose",
+    "long": "Will handle a wide range of wiping tasks."
+   },
+   {
+    "short": "Easy core removal",
+    "long": "SmartCore® - for fast and easy core removal when refilling"
+   },
+   {
+    "short": "100 % Recycled",
+    "long": "Sustainable product made from 100% recycled fibers."
+   }
+  ],
+  "specialDemands": [
+   {
+    "code": "Environmental Label",
+    "description": "Environmental Label"
+   }
+  ],
+  "productDataAttributes": [
+   {
+    "name": "System",
+    "value": "M2 - Centerfeed hand towel system"
+   },
+   {
+    "name": "Quality",
+    "value": "Universal"
+   },
+   {
+    "name": "Roll length",
+    "value": "419.79 ft"
+   },
+   {
+    "name": "Roll width",
+    "value": "9 in"
+   },
+   {
+    "name": "Roll diameter",
+    "value": "7.70 in"
+   },
+   {
+    "name": "Number of sheets",
+    "value": "325"
+   },
+   {
+    "name": "Sheet length",
+    "value": "15.50 in"
+   },
+   {
+    "name": "Ply",
+    "value": "2"
+   },
+   {
+    "name": "Print",
+    "value": "No"
+   },
+   {
+    "name": "Embossing",
+    "value": "No"
+   },
+   {
+    "name": "Color",
+    "value": "White"
+   },
+   {
+    "name": "Folding type",
+    "value": "Roll"
+   }
+  ],
+  "attributes": [
+   {
+    "code": "roll-length",
+    "name": "Roll length",
+    "unit": "ft",
+    "value": "419.7933"
+   },
+   {
+    "code": "roll-width",
+    "name": "Roll width",
+    "unit": "in",
+    "value": "9"
+   },
+   {
+    "code": "roll-diameter",
+    "name": "Roll diameter",
+    "unit": "in",
+    "value": "7.7"
+   },
+   {
+    "code": "roll-gross-weight",
+    "name": "Roll Gross Weight",
+    "unit": "lb",
+    "value": "3.358262"
+   },
+   {
+    "code": "roll-net-weight",
+    "name": "Roll/Piece Net Weight",
+    "unit": "lb",
+    "value": "3.35826"
+   },
+   {
+    "code": "number-of-sheets",
+    "name": "Number of Sheets",
+    "unit": null,
+    "value": "325"
+   },
+   {
+    "code": "sheet-length",
+    "name": "Sheet length",
+    "unit": "in",
+    "value": "15.5"
+   },
+   {
+    "code": "core-inner-diameter",
+    "name": "Core inside diameter",
+    "unit": "in",
+    "value": "2.94016"
+   },
+   {
+    "code": "ply",
+    "name": "Ply",
+    "unit": null,
+    "value": "2"
+   },
+   {
+    "code": "print",
+    "name": "Print",
+    "unit": null,
+    "value": "false"
+   },
+   {
+    "code": "brightness",
+    "name": "Brightness",
+    "unit": null,
+    "value": "80"
+   },
+   {
+    "code": "fiber-type",
+    "name": "Fibre Type",
+    "unit": null,
+    "value": "Recycled"
+   },
+   {
+    "code": "piece-technology",
+    "name": "Piece technology",
+    "unit": null,
+    "value": "DC/WC"
+   },
+   {
+    "code": "total-grammage",
+    "name": "Total Grammage",
+    "unit": "lb/ft2",
+    "value": "0.0066"
+   },
+   {
+    "code": "number-of-sheets",
+    "name": "Number of Sheets",
+    "unit": null,
+    "value": "325"
+   },
+   {
+    "code": "folding-type",
+    "name": "Folding type",
+    "unit": null,
+    "value": "Roll"
+   },
+   {
+    "code": "embossing",
+    "name": "Embossing",
+    "unit": null,
+    "value": "false"
+   }
+  ],
+  "productDocuments": [
+   {
+    "type": "Safety Data Sheet",
+    "url": "https://tork-images.essity.com/images-c5/599/381599/original/130251a-sds-tork-paper-wiper-centerfeed-english.pdf"
+   }
+  ],
+  "downloads": []
+ },
+ "page_text": "Back\nHome\n/\nWiping & Cleaning\n/\nWiping papers\n/\nCenterfeed papers\n/\nTork Paper Wiper, Centerfeed\n1 / 7\n1 of 7\n130251A\nTork Paper Wiper, Centerfeed\nRoll length\n419.79 ft\nNumber of plies\n2\nRolls per case\n4\nDownload data sheet\nCertified by\nLearn more\nEcoLogo\nHACCP\nKey benefits\nDescription\nSpecs\nDelivery\nResources\nReviews\nKey benefits\nMultipurpose\nWill handle a wide range of wiping tasks.\nEasy core removal\nSmartCore® - for fast and easy core removal when refilling\n100 % Recycled\nSustainable product made from 100% recycled fibers.\nDescription\nTork Paper Wiper is a multipurpose paper wiper designed for light wiping tasks. The Tork Paper Wiper is a good choice when economy matters most. This wiper can be used in the Tork® Performance Centrefeed dispenser, which is a compact versatile solution for professional environments where both hand and surface wiping is required.\nMultipurpose cloth, handy for a wide range of tasks to limit the number of different cloths needed\nWorks with\n559020A\nTork Centerfeed Towel Dispenser White M2\n559028A\nTork Industrial Centerfeed Towel Dispenser Black M2\n659020\nTork Centerfeed Industrial Paper Towel Dispenser White M2\n659028\nTork Centerfeed Dispenser Red and Smoke M2\nProduct specifications\nSystem\nM2 - Centerfeed hand towel system\nQuality\nUniversal\nRoll length\n419.79 ft\nRoll width\n9 in\nRoll diameter\n7.70 in\nNumber of sheets\n325\nSheet length\n15.50 in\nPly\n2\nPrint\nNo\nEmbossing\nNo\nColor\nWhite\nFolding type\nRoll\nDelivery details\nConsumer units (CON)\nTransport Units (TRP)\nPallet (PAL)\nEAN\n73286621115\n10073286621112\n7322540844450\nPackage material\nRoll\nCarton\n-\nUnits\n1\n4 (4 CON)\n360(90 TRP)\nGross weight\n3.36 lb\n14.82 lb\n1333.75 lb\nHeight\n7.72 in\n9.76 in\n97.50 in\nLength\n9.02 in\n15.87 in\n47.62 in\nWidth\n7.72 in\n15.87 in\n47.62 in\nNet weight\n3.36 lb\n13.43 lb\n1208.97 lb\nVolume\n0.31 ft3\n1.42 ft3\n127.98 ft3\nLayer per Pallet\n-\n-\n10\nTransport Units per Layer\n-\n-\n9\nConsumer units (CON)\nEAN\n73286621115\nPackage material\nRoll\nUnits\n1\nGross weight\n3.36 lb\nHeight\n7.72 in\nLength\n9.02 in\nWidth\n7.72 in\nNet weight\n3.36 lb\nVolume\n0.31 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nTransport Units (TRP)\nEAN\n10073286621112\nPackage material\nCarton\nUnits\n4 (4 CON)\nGross weight\n14.82 lb\nHeight\n9.76 in\nLength\n15.87 in\nWidth\n15.87 in\nNet weight\n13.43 lb\nVolume\n1.42 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nPallet (PAL)\nEAN\n7322540844450\nPackage material\n-\nUnits\n360(90 TRP)\nGross weight\n1333.75 lb\nHeight\n97.50 in\nLength\n47.62 in\nWidth\n47.62 in\nNet weight\n1208.97 lb\nVolume\n127.98 ft3\nLayer per Pallet\n10\nTransport Units per Layer\n9\nResources\nReviews"
+}

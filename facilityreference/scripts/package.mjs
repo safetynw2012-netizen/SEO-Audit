@@ -9,8 +9,8 @@ import { ROOT } from './lib.mjs';
 const out = path.join(ROOT, 'deliverables', 'facilityreference-source.zip');
 mkdirSync(path.dirname(out), { recursive: true });
 rmSync(out, { force: true });
-const include = ['package.json', 'README.md', '.gitignore', 'data', 'src', 'scripts', 'tests', 'review', 'research-raw',
-  'deliverables/url-inventory.csv', 'deliverables/evidence-ledger.csv', 'deliverables/compatibility-matrix.csv', 'deliverables/field-coverage.csv',
+const include = ['package.json', 'README.md', '.gitignore', 'data', 'src', 'scripts', 'tests', 'review', 'sources', 'research-raw',
+  'deliverables/url-inventory.csv', 'deliverables/evidence-ledger.csv', 'deliverables/compatibility-matrix.csv', 'deliverables/field-coverage.csv', 'deliverables/source-snapshots.csv',
   'deliverables/outstanding-issues.md', 'deliverables/opportunity-priorities.md', 'deliverables/test-results.txt', 'deliverables/browser-check.json'];
 const r = spawnSync('zip', ['-r', '-q', '-X', out, ...include], { cwd: ROOT, encoding: 'utf8' });
 if (r.status !== 0) { console.error(r.stderr || 'zip failed'); process.exit(1); }

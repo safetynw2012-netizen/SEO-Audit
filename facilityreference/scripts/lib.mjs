@@ -4,6 +4,7 @@ import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { buildIndex } from '../src/lib/lookup.mjs';
+import { loadSources, checkQuote } from './lib-sources.mjs';
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const DATA_FILES = ['evidence', 'dispensers', 'refills', 'accessories', 'compat', 'procedures', 'pages', 'amazon'];
@@ -30,7 +31,8 @@ export function loadApproval() {
 /**
  * Publication gate. A production build is refused unless
  *  - an independent reviewer has recorded approval of exactly this data,
- *  - every evidence entry has been confirmed against the live manufacturer page,
+ *  - every evidence quote is still found in its stored manufacturer source,
+ *  - the independent reviewer has marked every evidence entry as verified,
  *  - no "to be added before launch" placeholder remains.
  */
 export function productionBlockers(db) {
@@ -42,8 +44,10 @@ export function productionBlockers(db) {
     if (a.reviewer_is_independent !== true) out.push('review/approval.json must state reviewer_is_independent: true');
     if (a.data_sha256 !== dataHash()) out.push('review/approval.json was recorded for different data (hash mismatch)');
   }
-  const unchecked = db.evidence.filter((e) => e.review !== 'direct-verified');
-  if (unchecked.length) out.push(`${unchecked.length} of ${db.evidence.length} evidence entries have not been confirmed against the live manufacturer page`);
+  const broken = sourceErrors(db);
+  if (broken.length) out.push(`${broken.length} of ${db.evidence.length} evidence quotes are not found in their stored manufacturer source`);
+  const unchecked = db.evidence.filter((e) => e.review !== 'independent-verified');
+  if (unchecked.length) out.push(`${unchecked.length} of ${db.evidence.length} evidence entries have not been marked verified by the independent reviewer`);
   return out;
 }
 
@@ -58,4 +62,23 @@ export function makeContext(db, env) {
     if (p.type === 'refills') for (const r of p.refills ?? []) pageByRefill.set(r, p);
   }
   return { db, env, index, byId, evidence, pages: db.pages, pageByDispenser, pageByRefill, amazon: db.amazon, buildDate: new Date().toISOString().slice(0, 10) };
+}
+
+/**
+ * Build-blocking in every environment: each ledger entry must point at a stored copy of the
+ * manufacturer source, the copy must be the one the entry was written against, and the quoted
+ * wording must be in it.
+ */
+export function sourceErrors(db) {
+  const sources = loadSources();
+  const out = [];
+  for (const e of db.evidence) {
+    const s = sources.get(e.source_id);
+    if (!s) { out.push(`evidence ${e.id}: no stored copy of ${e.source_id}`); continue; }
+    if (s.url !== e.url) out.push(`evidence ${e.id}: url does not match the stored copy ${s.file}`);
+    if (s.sha256 !== e.source_sha256) out.push(`evidence ${e.id}: ${s.file} has changed since this entry was written (re-run the seed and re-check)`);
+    const r = checkQuote(sources, e.source_id, e.quote);
+    if (!r.ok) out.push(`evidence ${e.id}: ${r.why}`);
+  }
+  return out;
 }

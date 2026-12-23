@@ -1,0 +1,227 @@
+{
+ "id": "tork:product:12013903",
+ "kind": "product",
+ "brand": "Tork",
+ "sku": "12013903",
+ "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/jumbo-toilet-papers/12013903",
+ "final_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/jumbo-toilet-papers/12013903",
+ "fetched_at": "2026-12-23T01:55:53.945Z",
+ "http_status": 200,
+ "bytes": 714644,
+ "sha256": "bcdd9620340d5c5f747b08803efcb826e47c4e19afeeee7cdc2255f1fc33e8d4",
+ "title": "Tork Mini Jumbo Toilet Paper Roll White T2",
+ "record": {
+  "productSku": "12013903",
+  "productName": "Tork Mini Jumbo Toilet Paper Roll White T2",
+  "productType": "Refill",
+  "brand": "Tork",
+  "category": "Toilet paper",
+  "subCategory": "Jumbo Roll Toilet Paper Refills",
+  "variants": null,
+  "successorProductIds": null,
+  "replacingProductIds": [
+   "12013902"
+  ],
+  "isDiscontinued": false,
+  "productStatus": "",
+  "localStatus": "ZA",
+  "validFrom": "2012-07-02T22:00:00Z",
+  "description": "Tork Advanced Mini Jumbo Bath Tissue's high capacity provides fewer refills and reduces labor. Large size is pilfer proof, hard to conceal. Can't use at home. Reduced stub roll means less waste. Fewer cores and no wrappers leads to source reduction. Less storage space is needed. Rapid break-up capability is ideal for all plumbing systems. Made from 100% recycled fiber provides environmental benefits, and a positive image builder. Available in an Easy Handling Carry Box. Replaces 12013902. ECOLOGO® Certified.",
+  "uniqueSellingPoints": [
+   "No wrappers reduces packaging waste .",
+   "Tork bath tissue has rapid breakup, ideal for all plumbing systems"
+  ],
+  "references": [],
+  "systemName": "T2 - Mini Jumbo toilet paper system",
+  "systemCode": "T2",
+  "quality": "Advanced",
+  "designLine": "",
+  "dispenserType": "",
+  "dispenserPlacement": null,
+  "dispenserSize": "",
+  "compatibleProducts": [
+   "465500",
+   "555028A",
+   "555020A",
+   "555560",
+   "555568"
+  ],
+  "coN_Pieces": 1,
+  "coN_PackagingMaterial": "Roll",
+  "trP_Pieces": 12,
+  "trP_CON": 12,
+  "trP_Pieces_formatted": "12 (12 CON)",
+  "trP_PackagingMaterial": "Carton",
+  "paL_TRP": 65,
+  "productPDPURL": "product/toilet-paper/refills/jumbo-toilet-papers/12013903",
+  "formattedAttribute": "Advanced, White",
+  "color": [
+   "White"
+  ],
+  "systems": [
+   {
+    "code": "T2",
+    "name": "T2 - Mini Jumbo toilet paper system"
+   }
+  ],
+  "keyBenefits": [
+   {
+    "short": "High capacity",
+    "long": "Offers high capacity to serve more guests between refills. "
+   },
+   {
+    "short": "100 % Recycled",
+    "long": "Sustainable product made from 100% recycled fibers."
+   },
+   {
+    "short": "Tork Easy Handling ® Packaging",
+    "long": "Allows for easier carrying and disposal of packaging"
+   }
+  ],
+  "specialDemands": [
+   {
+    "code": "Environmental Label",
+    "description": "Environmental Label"
+   },
+   {
+    "code": "Tork Easy Handling ® Box",
+    "description": "Tork Easy Handling® Box – for easier carrying, opening and disposing of packaging"
+   }
+  ],
+  "productDataAttributes": [
+   {
+    "name": "System",
+    "value": "T2 - Mini Jumbo toilet paper system"
+   },
+   {
+    "name": "Quality",
+    "value": "Advanced"
+   },
+   {
+    "name": "Roll length",
+    "value": "1200 ft"
+   },
+   {
+    "name": "Roll width",
+    "value": "3.48 in"
+   },
+   {
+    "name": "Roll diameter",
+    "value": "7.40 in"
+   },
+   {
+    "name": "Core Inner Diameter",
+    "value": "2.30 in"
+   },
+   {
+    "name": "Ply",
+    "value": "1"
+   },
+   {
+    "name": "Print",
+    "value": "No"
+   },
+   {
+    "name": "Embossing",
+    "value": "No"
+   },
+   {
+    "name": "Color",
+    "value": "White"
+   },
+   {
+    "name": "Folding type",
+    "value": "Roll"
+   }
+  ],
+  "attributes": [
+   {
+    "code": "roll-length",
+    "name": "Roll length",
+    "unit": "ft",
+    "value": "1200"
+   },
+   {
+    "code": "roll-width",
+    "name": "Roll width",
+    "unit": "in",
+    "value": "3.47992"
+   },
+   {
+    "code": "roll-diameter",
+    "name": "Roll diameter",
+    "unit": "in",
+    "value": "7.4"
+   },
+   {
+    "code": "roll-gross-weight",
+    "name": "Roll Gross Weight",
+    "unit": "lb",
+    "value": "1.624001"
+   },
+   {
+    "code": "roll-net-weight",
+    "name": "Roll/Piece Net Weight",
+    "unit": "lb",
+    "value": "1.624001"
+   },
+   {
+    "code": "core-inner-diameter",
+    "name": "Core inside diameter",
+    "unit": "in",
+    "value": "2.3"
+   },
+   {
+    "code": "ply",
+    "name": "Ply",
+    "unit": null,
+    "value": "1"
+   },
+   {
+    "code": "print",
+    "name": "Print",
+    "unit": null,
+    "value": "false"
+   },
+   {
+    "code": "brightness",
+    "name": "Brightness",
+    "unit": null,
+    "value": "76"
+   },
+   {
+    "code": "fiber-type",
+    "name": "Fibre Type",
+    "unit": null,
+    "value": "Recycled"
+   },
+   {
+    "code": "piece-technology",
+    "name": "Piece technology",
+    "unit": null,
+    "value": "DC"
+   },
+   {
+    "code": "total-grammage",
+    "name": "Total Grammage",
+    "unit": "lb/ft2",
+    "value": "0.0029"
+   },
+   {
+    "code": "folding-type",
+    "name": "Folding type",
+    "unit": null,
+    "value": "Roll"
+   },
+   {
+    "code": "embossing",
+    "name": "Embossing",
+    "unit": null,
+    "value": "false"
+   }
+  ],
+  "productDocuments": [],
+  "downloads": []
+ },
+ "page_text": "Back\nHome\n/\nToilet paper\n/\nRefills\n/\nJumbo toilet papers\n/\nTork Mini Jumbo Toilet Paper Roll White T2\nThis product replaces\n12013902\n1 / 8\n1 of 8\n12013903\nTork Mini Jumbo Toilet Paper Roll White T2\nQuality\nAdvanced\nNumber of plies\n1\nUnits per case\n12\nDownload data sheet\nCertified by\nLearn more\nEcoLogo\nFSC Recycled credit\nTork Easy Handling ® Box\nKey benefits\nDescription\nSpecs\nDelivery\nResources\nReviews\nKey benefits\nHigh capacity\nOffers high capacity to serve more guests between refills.\n100 % Recycled\nSustainable product made from 100% recycled fibers.\nTork Easy Handling ® Packaging\nAllows for easier carrying and disposal of packaging\nDescription\nTork Advanced Mini Jumbo Bath Tissue's high capacity provides fewer refills and reduces labor. Large size is pilfer proof, hard to conceal. Can't use at home. Reduced stub roll means less waste. Fewer cores and no wrappers leads to source reduction. Less storage space is needed. Rapid break-up capability is ideal for all plumbing systems. Made from 100% recycled fiber provides environmental benefits, and a positive image builder. Available in an Easy Handling Carry Box. Replaces 12013902. ECOLOGO® Certified.\nNo wrappers reduces packaging waste .\nTork bath tissue has rapid breakup, ideal for all plumbing systems\nWorks with\n465500\nTork Mini Jumbo Toilet Paper Roll Dispenser Stainless Steel T2\n555020A\nTork Mini Jumbo Toilet Paper Roll Dispenser White T2\n555028A\nTork Mini Jumbo Toilet Paper Roll Dispenser Black T2\n555560\nTork Mini Jumbo 2-roll Toilet Paper Dispenser White\n555568\nTork Mini Jumbo 2-roll Toilet Paper Dispenser Black\nProduct specifications\nSystem\nT2 - Mini Jumbo toilet paper system\nQuality\nAdvanced\nRoll length\n1200 ft\nRoll width\n3.48 in\nRoll diameter\n7.40 in\nCore Inner Diameter\n2.30 in\nPly\n1\nPrint\nNo\nEmbossing\nNo\nColor\nWhite\nFolding type\nRoll\nDelivery details\nConsumer units (CON)\nTransport Units (TRP)\nPallet (PAL)\nEAN\n73286624031\n10073286624038\n7322540843651\nPackage material\nRoll\nCarton\n-\nUnits\n1\n12 (12 CON)\n780(65 TRP)\nGross weight\n1.62 lb\n21.29 lb\n1383.85 lb\nHeight\n7.40 in\n7.87 in\n102.38 in\nLength\n3.50 in\n22.99 in\n46.12 in\nWidth\n7.40 in\n15.39 in\n38.38 in\nNet weight\n1.62 lb\n19.49 lb\n1266.72 lb\nVolume\n0.11 ft3\n1.61 ft3\n104.87 ft3\nLayer per Pallet\n-\n-\n13\nTransport Units per Layer\n-\n-\n5\nConsumer units (CON)\nEAN\n73286624031\nPackage material\nRoll\nUnits\n1\nGross weight\n1.62 lb\nHeight\n7.40 in\nLength\n3.50 in\nWidth\n7.40 in\nNet weight\n1.62 lb\nVolume\n0.11 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nTransport Units (TRP)\nEAN\n10073286624038\nPackage material\nCarton\nUnits\n12 (12 CON)\nGross weight\n21.29 lb\nHeight\n7.87 in\nLength\n22.99 in\nWidth\n15.39 in\nNet weight\n19.49 lb\nVolume\n1.61 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nPallet (PAL)\nEAN\n7322540843651\nPackage material\n-\nUnits\n780(65 TRP)\nGross weight\n1383.85 lb\nHeight\n102.38 in\nLength\n46.12 in\nWidth\n38.38 in\nNet weight\n1266.72 lb\nVolume\n104.87 ft3\nLayer per Pallet\n13\nTransport Units per Layer\n5\nResources\nReviews"
+}

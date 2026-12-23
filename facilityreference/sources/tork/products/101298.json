@@ -1,0 +1,233 @@
+{
+ "id": "tork:product:101298",
+ "kind": "product",
+ "brand": "Tork",
+ "sku": "101298",
+ "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/101298",
+ "final_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/101298",
+ "fetched_at": "2026-12-23T01:55:46.135Z",
+ "http_status": 200,
+ "bytes": 748109,
+ "sha256": "3e0019ceb5c9f415bcf8620cedb8586fc19ce250d097c21218b57d9396e93db3",
+ "title": "Tork Xpress Soft Multifold Hand Towel, 4 panel",
+ "record": {
+  "productSku": "101298",
+  "productName": "Tork Xpress Soft Multifold Hand Towel, 4 panel",
+  "productType": "Refill",
+  "brand": "Tork",
+  "category": "Paper towels",
+  "subCategory": "Multifold Hand Towels",
+  "variants": null,
+  "successorProductIds": null,
+  "replacingProductIds": null,
+  "isDiscontinued": false,
+  "productStatus": "",
+  "localStatus": "ZA",
+  "validFrom": null,
+  "description": "Offering superior softness, this towel shows your customers what luxury feels like. Tork Premium Extra Soft Xpress® 4-Panel Multifold Hand Towels system creates ready-to-use towels with no towel \"Fall Out\" and portion control to deliver one towel every time. Ideal for medium traffic washrooms, fits small spaces and provides both comfort and hygiene to your guests. Fast absorbency helps to control usage, so you save on reduced waste and maintenance time. High-performance towels mean customers use less, resulting in greater cost savings and reduced waste. Embossing enhances hand feel and maximum absorbency.  Towels are easy to refill, reducing maintenance time and labor costs. ",
+  "uniqueSellingPoints": [
+   "A large, soft hand towel with a high quality feel that leaves a lasting impression",
+   "Extra soft: gentle on the hands with a high quality feel",
+   "With high-performance towels customers use fewer, resulting in greater cost savings",
+   "Attractive Tork Leaf décor: designed to make a great impression"
+  ],
+  "references": [],
+  "systemName": "H2 - Multifold Hand Towel System",
+  "systemCode": "H2",
+  "quality": "Premium",
+  "designLine": "",
+  "dispenserType": "",
+  "dispenserPlacement": null,
+  "dispenserSize": "",
+  "compatibleProducts": [
+   "553028",
+   "553020",
+   "553120",
+   "553128",
+   "302028",
+   "302020",
+   "309696",
+   "302030",
+   "309697",
+   "463002",
+   "73TR"
+  ],
+  "coN_Pieces": 94,
+  "coN_PackagingMaterial": "Sleeve",
+  "trP_Pieces": 1504,
+  "trP_CON": 16,
+  "trP_Pieces_formatted": "1504 (16 CON)",
+  "trP_PackagingMaterial": "Carton",
+  "paL_TRP": 70,
+  "productPDPURL": "product/paper-hand-towels/refills/multifold-hand-towels/101298",
+  "formattedAttribute": "Premium, White",
+  "color": [
+   "White"
+  ],
+  "systems": [
+   {
+    "code": "H2",
+    "name": "H2 - Multifold Hand Towel System"
+   }
+  ],
+  "keyBenefits": [
+   {
+    "short": "Embossing",
+    "long": "Attractive Tork Leaf décor: designed to make a great impression."
+   },
+   {
+    "short": "Super absorbent",
+    "long": "Superior absorption to save time and reduce waste."
+   },
+   {
+    "short": "Tork Easy Handling ® Packaging",
+    "long": "Allows for easier carrying and disposal of packaging"
+   },
+   {
+    "short": "Premium",
+    "long": "Experience exceptional softness and superior performance. Our top-tier products deliver both without compromising on style."
+   }
+  ],
+  "specialDemands": [
+   {
+    "code": "Tork Easy Handling ® Box",
+    "description": "Tork Easy Handling® Box – for easier carrying, opening and disposing of packaging"
+   }
+  ],
+  "productDataAttributes": [
+   {
+    "name": "System",
+    "value": "H2 - Multifold Hand Towel System"
+   },
+   {
+    "name": "Quality",
+    "value": "Premium"
+   },
+   {
+    "name": "Unfolded length",
+    "value": "12.80 in"
+   },
+   {
+    "name": "Unfolded width",
+    "value": "9.10 in"
+   },
+   {
+    "name": "Folded length",
+    "value": "3.20 in"
+   },
+   {
+    "name": "Ply",
+    "value": "2"
+   },
+   {
+    "name": "Print",
+    "value": "No"
+   },
+   {
+    "name": "Embossing",
+    "value": "Yes"
+   },
+   {
+    "name": "Color",
+    "value": "White"
+   },
+   {
+    "name": "Folding type",
+    "value": "Multifold M"
+   },
+   {
+    "name": "Sheets per bundle",
+    "value": "94"
+   }
+  ],
+  "attributes": [
+   {
+    "code": "roll-net-weight",
+    "name": "Roll/Piece Net Weight",
+    "unit": "lb",
+    "value": "0.00681"
+   },
+   {
+    "code": "ply",
+    "name": "Ply",
+    "unit": null,
+    "value": "2"
+   },
+   {
+    "code": "print",
+    "name": "Print",
+    "unit": null,
+    "value": "false"
+   },
+   {
+    "code": "brightness",
+    "name": "Brightness",
+    "unit": null,
+    "value": "80"
+   },
+   {
+    "code": "fiber-type",
+    "name": "Fibre Type",
+    "unit": null,
+    "value": "Virgin"
+   },
+   {
+    "code": "piece-technology",
+    "name": "Piece technology",
+    "unit": null,
+    "value": "ATMOS/ATMOS"
+   },
+   {
+    "code": "total-grammage",
+    "name": "Total Grammage",
+    "unit": "lb/ft2",
+    "value": "0.0052"
+   },
+   {
+    "code": "folding-type",
+    "name": "Folding type",
+    "unit": null,
+    "value": "Multifold M"
+   },
+   {
+    "code": "folded-length",
+    "name": "Folded length",
+    "unit": "in",
+    "value": "3.2"
+   },
+   {
+    "code": "folded-width",
+    "name": "Folded width",
+    "unit": "in",
+    "value": "9.1"
+   },
+   {
+    "code": "embossing",
+    "name": "Embossing",
+    "unit": null,
+    "value": "true"
+   },
+   {
+    "code": "unfolded-length",
+    "name": "Unfolded length",
+    "unit": "in",
+    "value": "12.8"
+   },
+   {
+    "code": "unfolded-width",
+    "name": "Unfolded Width",
+    "unit": "in",
+    "value": "9.1"
+   },
+   {
+    "code": "panel",
+    "name": "Panel",
+    "unit": null,
+    "value": "4"
+   }
+  ],
+  "productDocuments": [],
+  "downloads": []
+ },
+ "page_text": "Back\nHome\n/\nPaper hand towels\n/\nRefills\n/\nMultifold hand towels\n/\nTork Xpress Soft Multifold Hand Towel, 4 panel\n1 / 10\n1 of 10\n101298\nTork Xpress Soft Multifold Hand Towel, 4 panel\nQuality\nPremium\nNumber of plies\n2\nUnits per case\n1504\nDownload data sheet\nCertified by\nLearn more\nFSC MIX Credit\nCMA\nTork Easy Handling ® Box\nKey benefits\nDescription\nSpecs\nDelivery\nResources\nReviews\nKey benefits\nEmbossing\nAttractive Tork Leaf décor: designed to make a great impression.\nSuper absorbent\nSuperior absorption to save time and reduce waste.\nTork Easy Handling ® Packaging\nAllows for easier carrying and disposal of packaging\nPremium\nExperience exceptional softness and superior performance. Our top-tier products deliver both without compromising on style.\nDescription\nOffering superior softness, this towel shows your customers what luxury feels like. Tork Premium Extra Soft Xpress® 4-Panel Multifold Hand Towels system creates ready-to-use towels with no towel \"Fall Out\" and portion control to deliver one towel every time. Ideal for medium traffic washrooms, fits small spaces and provides both comfort and hygiene to your guests. Fast absorbency helps to control usage, so you save on reduced waste and maintenance time. High-performance towels mean customers use less, resulting in greater cost savings and reduced waste. Embossing enhances hand feel and maximum absorbency. Towels are easy to refill, reducing maintenance time and labor costs.\nA large, soft hand towel with a high quality feel that leaves a lasting impression\nExtra soft: gentle on the hands with a high quality feel\nWith high-performance towels customers use fewer, resulting in greater cost savings\nAttractive Tork Leaf décor: designed to make a great impression\nWorks with\n302020\nTork Xpress® Countertop Multifold Hand Towel Dispenser White H2\n302028\nTork Xpress® Countertop Multifold Hand Towel Dispenser Black H2\n302030\nTork Xpress® Countertop Multifold Hand Towel Dispenser H2\n309696\nTork Xpress® Medium Recessed Cabinet Towel Adapter White H2\n553020\nTork Xpress Multifold Hand Towel Dispenser\n553028\nTork Xpress Multifold Hand Towel Dispenser\n553120\nTork Xpress® Mini Multifold Hand Towel Dispenser White H2\n553128\nTork Xpress® Mini Multifold Hand Towel Dispenser Black H2\nProduct specifications\nSystem\nH2 - Multifold Hand Towel System\nQuality\nPremium\nUnfolded length\n12.80 in\nUnfolded width\n9.10 in\nFolded length\n3.20 in\nPly\n2\nPrint\nNo\nEmbossing\nYes\nColor\nWhite\nFolding type\nMultifold M\nSheets per bundle\n94\nDelivery details\nConsumer units (CON)\nTransport Units (TRP)\nPallet (PAL)\nEAN\n73286661630\n10073286661637\n7322541395449\nPackage material\nSleeve\nCarton\n-\nUnits\n94\n1504 (16 CON)\n105280(70 TRP)\nGross weight\n0.64 lb\n11.50 lb\n804.95 lb\nHeight\n9.12 in\n9.88 in\n98.75 in\nLength\n4.75 in\n20.63 in\n47.62 in\nWidth\n3.25 in\n13.50 in\n41.25 in\nNet weight\n0.64 lb\n10.25 lb\n717.29 lb\nVolume\n0.08 ft3\n1.59 ft3\n112.27 ft3\nLayer per Pallet\n-\n-\n10\nTransport Units per Layer\n-\n-\n7\nConsumer units (CON)\nEAN\n73286661630\nPackage material\nSleeve\nUnits\n94\nGross weight\n0.64 lb\nHeight\n9.12 in\nLength\n4.75 in\nWidth\n3.25 in\nNet weight\n0.64 lb\nVolume\n0.08 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nTransport Units (TRP)\nEAN\n10073286661637\nPackage material\nCarton\nUnits\n1504 (16 CON)\nGross weight\n11.50 lb\nHeight\n9.88 in\nLength\n20.63 in\nWidth\n13.50 in\nNet weight\n10.25 lb\nVolume\n1.59 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nPallet (PAL)\nEAN\n7322541395449\nPackage material\n-\nUnits\n105280(70 TRP)\nGross weight\n804.95 lb\nHeight\n98.75 in\nLength\n47.62 in\nWidth\n41.25 in\nNet weight\n717.29 lb\nVolume\n112.27 ft3\nLayer per Pallet\n10\nTransport Units per Layer\n7\nResources\nReviews"
+}

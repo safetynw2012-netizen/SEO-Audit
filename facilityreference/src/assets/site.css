@@ -105,8 +105,12 @@ ul.cards a:hover{border-color:var(--brand);box-shadow:0 1px 0 var(--brand)}
 .sources ol{padding-left:1.4em}
 .sources li{margin:.45em 0;overflow-wrap:anywhere}
 .sources li:target{background:var(--warn)}
-.src-claims{margin:.2em 0 0;padding-left:1.1em;color:var(--muted)}
-.src-claims li{margin:.1em 0}
+.src-claims{margin:.2em 0 0;color:var(--muted)}
+.src-claims summary{cursor:pointer;width:fit-content;padding:.15em 0}
+.src-claims ul{margin:.2em 0 0;padding-left:1.1em}
+.src-claims li{margin:.15em 0}
+.src-claims q{color:#3a4654}
+.src-kind,.for{color:var(--muted);font-size:.92em}
 .src-pub{font-weight:600}
 .src-date{color:var(--muted)}
 .prose{max-width:70ch}

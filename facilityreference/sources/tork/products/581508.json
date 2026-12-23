@@ -1,0 +1,220 @@
+{
+ "id": "tork:product:581508",
+ "kind": "product",
+ "brand": "Tork",
+ "sku": "581508",
+ "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/581508",
+ "final_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/581508",
+ "fetched_at": "2026-12-23T01:55:24.067Z",
+ "http_status": 200,
+ "bytes": 702246,
+ "sha256": "7b91c51eac4dbde28ccbbb0a939891229954786bdc1182bdd9761157899639a3",
+ "title": "Tork Soap and Sanitizer Dispenser Black S4",
+ "record": {
+  "productSku": "581508",
+  "productName": "Tork Soap and Sanitizer Dispenser Black S4",
+  "productType": "Dispenser",
+  "brand": "Tork",
+  "category": "Sanitizer",
+  "subCategory": "Foam sanitizer",
+  "variants": [
+   "581500",
+   "581508"
+  ],
+  "successorProductIds": null,
+  "replacingProductIds": [
+   "570028A",
+   "571508"
+  ],
+  "isDiscontinued": false,
+  "productStatus": "",
+  "localStatus": "ZA",
+  "validFrom": "2024-08-01T22:00:00Z",
+  "description": "The new manual Tork Soap and Sanitizer dispenser is a flexible and versatile dispenser system, compatible with all Tork S4 foam and liquid soaps and sanitizers. Allowing you to use one solution across your entire facility. These new and upgraded dispensers offer a variable dose size to optimize consumption, hygiene and experience. Plus, the transparent window allows you to check refill type and level. ",
+  "uniqueSellingPoints": [
+   "Multiple hygiene needs with 1 system - Wide range of soaps and sanitizers refills in foam, or liquid, to suit your business and users needs.",
+   "Gentle to skin formulas - Wide range of dermatologically tested, skin friendly pH soaps and sanitizers.",
+   "Reliable dispensing - Tested to last over 1 million pushes ",
+   "Easy to see refill - Transparent window makes refill always visible\n",
+   "Fast refilling in less than 10 seconds\n",
+   "Serves up to 1,650 visitors **",
+   "Controlled consumption - Foam soaps help reduce soap consumption by up to 50% vs liquid soap ***",
+   "Hygienic refilling - Factory sealed bottle with  a new pump for every refill helps reduce risk of contamination",
+   "Easy to use - Certified by Swedish Rheumatism Association, promoting good hand hygiene for all users",
+   "Deliver the right dose - Variable dose size to optimize consumption, hygiene and user experience.\n"
+  ],
+  "references": [
+   "** Based on Tork Foam soap with 0,4ml dose size and considering 1,5 pushes per visitor",
+   "*** Essity test: Using Tork Foam Soap vs Tork Liquid Soap in an Elevation dispenser"
+  ],
+  "systemName": "S4 - Soap and Sanitizer System",
+  "systemCode": "S4",
+  "quality": "Premium",
+  "designLine": "Elevation",
+  "dispenserType": "Manual",
+  "dispenserPlacement": [
+   "Wall"
+  ],
+  "dispenserSize": "Standard",
+  "compatibleProducts": [
+   "400217",
+   "400020",
+   "400032",
+   "401800",
+   "401811",
+   "401815",
+   "400033",
+   "401813",
+   "400031",
+   "401804",
+   "401801"
+  ],
+  "coN_Pieces": 1,
+  "coN_PackagingMaterial": "Box",
+  "trP_Pieces": 6,
+  "trP_CON": 6,
+  "trP_Pieces_formatted": "6 (6 CON)",
+  "trP_PackagingMaterial": "Carton",
+  "paL_TRP": 98,
+  "productPDPURL": "product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/581508",
+  "formattedAttribute": "Manual, Black",
+  "color": [
+   "Black"
+  ],
+  "systems": [
+   {
+    "code": "S4",
+    "name": "S4 - Soap and Sanitizer System"
+   }
+  ],
+  "keyBenefits": [
+   {
+    "short": "Elevation",
+    "long": "Leave a lasting impression on your guests with this sleek modern design"
+   },
+   {
+    "short": "Lockable",
+    "long": "Versatile lock mechanism helps control misuse"
+   },
+   {
+    "short": "High traffic",
+    "long": "Suitable for high traffic areas such as airports and sports arenas"
+   }
+  ],
+  "specialDemands": [
+   {
+    "code": "ADA compliant",
+    "description": "Meets the accessibility requirements of the U.S. Americans with Disabilities Act (ADA), helping ensure the dispenser can be used by people with a wide range of abilities."
+   },
+   {
+    "code": "Tork Vision Cleaning Enabled",
+    "description": "Tork Vision Cleaning Enabled"
+   },
+   {
+    "code": "Tork Easy Handling ® Box",
+    "description": "Tork Easy Handling® Box – for easier carrying, opening and disposing of packaging"
+   }
+  ],
+  "productDataAttributes": [
+   {
+    "name": "System",
+    "value": "S4 - Soap and Sanitizer System"
+   },
+   {
+    "name": "Quality",
+    "value": "Premium"
+   },
+   {
+    "name": "Height",
+    "value": "3.90 in"
+   },
+   {
+    "name": "Width",
+    "value": "4.40 in"
+   },
+   {
+    "name": "Depth",
+    "value": "11.40 in"
+   },
+   {
+    "name": "Material",
+    "value": "Plastic"
+   },
+   {
+    "name": "Color",
+    "value": "Black"
+   }
+  ],
+  "attributes": [
+   {
+    "code": "roll-net-weight",
+    "name": "Roll/Piece Net Weight",
+    "unit": "lb",
+    "value": "0.86"
+   },
+   {
+    "code": "kind-of-material",
+    "name": "Dispenser Material",
+    "unit": null,
+    "value": "Plastic"
+   },
+   {
+    "code": "product-size",
+    "name": "Size",
+    "unit": null,
+    "value": "Standard"
+   },
+   {
+    "code": "dispenser-placement",
+    "name": "Dispenser Placement",
+    "unit": null,
+    "value": "Wall"
+   },
+   {
+    "code": "dispenser-type",
+    "name": "Dispenser Type",
+    "unit": null,
+    "value": "Manual"
+   },
+   {
+    "code": "length-without-packaging",
+    "name": "Product length/depth (without packaging)",
+    "unit": "in",
+    "value": "11.4"
+   },
+   {
+    "code": "width-without-packaging",
+    "name": "Product width (without packaging)",
+    "unit": "in",
+    "value": "4.4"
+   },
+   {
+    "code": "height-without-packaging",
+    "name": "Product height (without packaging)",
+    "unit": "in",
+    "value": "3.9"
+   }
+  ],
+  "productDocuments": [
+   {
+    "type": "Mounting Instructions",
+    "url": "https://tork-images.essity.com/images-c5/629/520629/original/581500-581508-mounting-instructions-na.pdf"
+   },
+   {
+    "type": "Safety Data Sheet",
+    "url": "https://tork-images.essity.com/images-c5/227/663227/original/ec-doc-tork-automatic-soap-and-sanitizer-dispenser-iot-651610-651618-460017-2025-11-20-signed.pdf"
+   }
+  ],
+  "downloads": [
+   {
+    "title": "MOUNTING INSTRUCTIONS VIDEO",
+    "url": "https://www.torkglobal.com/iv/s4s5-manual-soap-system/el/s4-na/"
+   },
+   {
+    "title": "BIM OBJECT",
+    "url": "https://productsite.bimobject.com/en-us/essity-na/product/581508/essity-na/northamerica"
+   }
+  ]
+ },
+ "page_text": "Back\nHome\n/\nSoaps & Sanitizers\n/\nDispensers\n/\nSoaps and sanitizers dispensers\n/\nTork Soap and Sanitizer Dispenser Black S4\nThis product replaces\n570028A\n and\n571508\n1 / 7\n1 of 7\n581508\nTork Soap and Sanitizer Dispenser Black S4\nColor\n+ More\nDispenser Type\nManual\nDesign Line\nElevation\nDownload data sheet\nCertified by\nLearn more\nADA compliant\nTork Vision Cleaning Enabled\nTork Easy Handling ® Box\nKey benefits\nDescription\nSpecs\nDelivery\nResources\nReviews\nKey benefits\nElevation\nLeave a lasting impression on your guests with this sleek modern design\nLockable\nVersatile lock mechanism helps control misuse\nHigh traffic\nSuitable for high traffic areas such as airports and sports arenas\nDescription\nThe new manual Tork Soap and Sanitizer dispenser is a flexible and versatile dispenser system, compatible with all Tork S4 foam and liquid soaps and sanitizers. Allowing you to use one solution across your entire facility. These new and upgraded dispensers offer a variable dose size to optimize consumption, hygiene and experience. Plus, the transparent window allows you to check refill type and level.\nDisclaimers\nMultiple hygiene needs with 1 system - Wide range of soaps and sanitizers refills in foam, or liquid, to suit your business and users needs.\nGentle to skin formulas - Wide range of dermatologically tested, skin friendly pH soaps and sanitizers.\nReliable dispensing - Tested to last over 1 million pushes\nEasy to see refill - Transparent window makes refill always visible\nFast refilling in less than 10 seconds\nServes up to 1,650 visitors **\nControlled consumption - Foam soaps help reduce soap consumption by up to 50% vs liquid soap ***\nHygienic refilling - Factory sealed bottle with  a new pump for every refill helps reduce risk of contamination\nEasy to use - Certified by Swedish Rheumatism Association, promoting good hand hygiene for all users\nDeliver the right dose - Variable dose size to optimize consumption, hygiene and user experience.\nWorks with\n400020\nTork Odor-Control Hand Washing Liquid Soap\n400032\nTork Luxury Hand Washing Liquid Soap\n400033\nTork Hair & Body Wash\n400217\nTork Hand Sanitizing Alcohol Foam\n401800\nTork Clarity Hand Washing Foam Soap\n401811\nTork Extra Mild Hand Washing Foam Soap\n401813\nTork Hand Sanitizing Alcohol-free Foam\n401815\nTork Antimicrobial Hand Washing Foam Soap\nProduct specifications\nSystem\nS4 - Soap and Sanitizer System\nQuality\nPremium\nHeight\n3.90 in\nWidth\n4.40 in\nDepth\n11.40 in\nMaterial\nPlastic\nColor\nBlack\nDelivery details\nConsumer units (CON)\nTransport Units (TRP)\nPallet (PAL)\nEAN\n73286666819\n10073286666816\n7322542456934\nPackage material\nBox\nCarton\n-\nUnits\n1\n6 (6 CON)\n588(98 TRP)\nGross weight\n1.08 lb\n7.05 lb\n690.72 lb\nHeight\n3.90 in\n12.52 in\n87.64 in\nLength\n4.41 in\n12.68 in\n46.06 in\nWidth\n11.42 in\n9.88 in\n41.93 in\nNet weight\n0.86 lb\n5.16 lb\n505.68 lb\nVolume\n0.11 ft3\n0.91 ft3\n97.96 ft3\nLayer per Pallet\n-\n-\n7\nTransport Units per Layer\n-\n-\n14\nConsumer units (CON)\nEAN\n73286666819\nPackage material\nBox\nUnits\n1\nGross weight\n1.08 lb\nHeight\n3.90 in\nLength\n4.41 in\nWidth\n11.42 in\nNet weight\n0.86 lb\nVolume\n0.11 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nTransport Units (TRP)\nEAN\n10073286666816\nPackage material\nCarton\nUnits\n6 (6 CON)\nGross weight\n7.05 lb\nHeight\n12.52 in\nLength\n12.68 in\nWidth\n9.88 in\nNet weight\n5.16 lb\nVolume\n0.91 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nPallet (PAL)\nEAN\n7322542456934\nPackage material\n-\nUnits\n588(98 TRP)\nGross weight\n690.72 lb\nHeight\n87.64 in\nLength\n46.06 in\nWidth\n41.93 in\nNet weight\n505.68 lb\nVolume\n97.96 ft3\nLayer per Pallet\n7\nTransport Units per Layer\n14\nResources\nReviews\nDisclaimers\nFAQs\nIs the Tork Soap and Sanitizer Dispenser S4 compatible with all Tork soaps?\nYes, the Tork Soap and Sanitizer Dispenser S4 is compatible with all Tork S4 foam and liquid soaps and sanitizers.\nIs the Tork Soap and Sanitizer Dispenser Black S4 compatible with all Tork S4 products?\nYes, the Tork Soap and Sanitizer Dispenser Black S4 is compatible with all Tork S4 foam and liquid soaps and sanitizers.\nDoes the Tork S4 dispenser feature any system for checking refill levels?\nYes, the Tork S4 dispenser has a transparent window that allows you to easily check the refill type and level.\nTork Soap and Sanitizer Dispenser Black S4\nWhere to buy"
+}

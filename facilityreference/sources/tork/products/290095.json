@@ -1,0 +1,220 @@
+{
+ "id": "tork:product:290095",
+ "kind": "product",
+ "brand": "Tork",
+ "sku": "290095",
+ "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290095",
+ "final_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290095",
+ "fetched_at": "2026-12-23T01:56:10.176Z",
+ "http_status": 200,
+ "bytes": 722778,
+ "sha256": "c272e8db89b281185e18dac0cba867d7782543c692594f785ff0a2e89422ca41",
+ "title": "Tork Advanced Soft Matic® Hand Towel Roll, 1-Ply",
+ "record": {
+  "productSku": "290095",
+  "productName": "Tork Advanced Soft Matic® Hand Towel Roll, 1-Ply",
+  "productType": "Refill",
+  "brand": "Tork",
+  "category": "Paper towels",
+  "subCategory": "Roll towel",
+  "variants": null,
+  "successorProductIds": null,
+  "replacingProductIds": [
+   "290025"
+  ],
+  "isDiscontinued": false,
+  "productStatus": "",
+  "localStatus": "ZA",
+  "validFrom": "2012-06-19T22:00:00Z",
+  "description": "Quick-absorbing, thicker paper towel with improved softness and strength that feels more like cloth. Designed specifically for the Tork Elevation® Matic® Hand Towel Roll Dispensers, this Tork Advanced Soft Hand Towel offers a truly best-in-class product for no-touch, hygienic dispensing systems. Ideal for Class-A office buildings and upscale dining facilities.",
+  "uniqueSellingPoints": [
+   "Long-lasting rolls minimize maintenance costs while maximizing service.",
+   "Provides 1,136 towels/roll for the Tork Matic, 1,350 towels/roll with Intuition 8“ setting to meet high capacity needs.",
+   "One-at-a-time dispensing for reduced consumption and increased hygiene"
+  ],
+  "references": [],
+  "systemName": "H1 - Hand Towel Roll System",
+  "systemCode": "H1",
+  "quality": "Advanced",
+  "designLine": "",
+  "dispenserType": "",
+  "dispenserPlacement": null,
+  "dispenserSize": "",
+  "compatibleProducts": [
+   "5510202",
+   "5510282",
+   "5511284",
+   "5511204",
+   "461002",
+   "461022",
+   "461023",
+   "309051",
+   "461202",
+   "461222",
+   "461223"
+  ],
+  "coN_Pieces": 1,
+  "coN_PackagingMaterial": "Roll",
+  "trP_Pieces": 6,
+  "trP_CON": 6,
+  "trP_Pieces_formatted": "6 (6 CON)",
+  "trP_PackagingMaterial": "Carton",
+  "paL_TRP": 55,
+  "productPDPURL": "product/paper-hand-towels/refills/hand-towel-rolls/290095",
+  "formattedAttribute": "Advanced, White",
+  "color": [
+   "White"
+  ],
+  "systems": [
+   {
+    "code": "H1",
+    "name": "H1 - Hand Towel Roll System"
+   }
+  ],
+  "keyBenefits": [
+   {
+    "short": "Advanced",
+    "long": "Effectively balances cost and performance. These high-performance products are soft, attractive and reliable. "
+   },
+   {
+    "short": "Tork Easy Handling ® Packaging",
+    "long": "Allows for easier carrying and disposal of packaging"
+   }
+  ],
+  "specialDemands": [
+   {
+    "code": "Environmental Label",
+    "description": "Environmental Label"
+   },
+   {
+    "code": "Tork Easy Handling ® Box",
+    "description": "Tork Easy Handling® Box – for easier carrying, opening and disposing of packaging"
+   }
+  ],
+  "productDataAttributes": [
+   {
+    "name": "System",
+    "value": "H1 - Hand Towel Roll System"
+   },
+   {
+    "name": "Quality",
+    "value": "Advanced"
+   },
+   {
+    "name": "Roll Length",
+    "value": "900 ft"
+   },
+   {
+    "name": "Roll Width",
+    "value": "7.68 in"
+   },
+   {
+    "name": "Roll Diameter",
+    "value": "7.30 in"
+   },
+   {
+    "name": "Core Inner Diameter",
+    "value": "1.50 in"
+   },
+   {
+    "name": "Ply",
+    "value": "1"
+   },
+   {
+    "name": "Print",
+    "value": "No"
+   },
+   {
+    "name": "Color",
+    "value": "White"
+   },
+   {
+    "name": "Folding type",
+    "value": "Roll"
+   }
+  ],
+  "attributes": [
+   {
+    "code": "roll-length",
+    "name": "Roll length",
+    "unit": "ft",
+    "value": "900"
+   },
+   {
+    "code": "roll-width",
+    "name": "Roll width",
+    "unit": "in",
+    "value": "7.67992"
+   },
+   {
+    "code": "roll-diameter",
+    "name": "Roll diameter",
+    "unit": "in",
+    "value": "7.3"
+   },
+   {
+    "code": "roll-gross-weight",
+    "name": "Roll Gross Weight",
+    "unit": "lb",
+    "value": "22.7076"
+   },
+   {
+    "code": "roll-net-weight",
+    "name": "Roll/Piece Net Weight",
+    "unit": "lb",
+    "value": "3.648065"
+   },
+   {
+    "code": "core-inner-diameter",
+    "name": "Core inside diameter",
+    "unit": "in",
+    "value": "1.5"
+   },
+   {
+    "code": "ply",
+    "name": "Ply",
+    "unit": null,
+    "value": "1"
+   },
+   {
+    "code": "print",
+    "name": "Print",
+    "unit": null,
+    "value": "false"
+   },
+   {
+    "code": "brightness",
+    "name": "Brightness",
+    "unit": null,
+    "value": "77"
+   },
+   {
+    "code": "fiber-type",
+    "name": "Fibre Type",
+    "unit": null,
+    "value": "Virgin"
+   },
+   {
+    "code": "piece-technology",
+    "name": "Piece technology",
+    "unit": null,
+    "value": "ATMOS"
+   },
+   {
+    "code": "total-grammage",
+    "name": "Total Grammage",
+    "unit": "lb/ft2",
+    "value": "0.0039"
+   },
+   {
+    "code": "folding-type",
+    "name": "Folding type",
+    "unit": null,
+    "value": "Roll"
+   }
+  ],
+  "productDocuments": [],
+  "downloads": []
+ },
+ "page_text": "Back\nHome\n/\nPaper hand towels\n/\nRefills\n/\nHand towel rolls\n/\nTork Advanced Soft Matic® Hand Towel Roll, 1-Ply\nThis product replaces\n290025\n1 / 7\n1 of 7\n290095\nTork Advanced Soft Matic\n®\nHand Towel Roll, 1-Ply\nQuality\nAdvanced\nNumber of plies\n1\nUnits per case\n6\nDownload data sheet\nCertified by\nLearn more\nFSC MIX Credit\nCMA\nTork Easy Handling ® Box\nKey benefits\nDescription\nSpecs\nDelivery\nResources\nReviews\nKey benefits\nAdvanced\nEffectively balances cost and performance. These high-performance products are soft, attractive and reliable.\nTork Easy Handling ® Packaging\nAllows for easier carrying and disposal of packaging\nDescription\nQuick-absorbing, thicker paper towel with improved softness and strength that feels more like cloth. Designed specifically for the Tork Elevation® Matic® Hand Towel Roll Dispensers, this Tork Advanced Soft Hand Towel offers a truly best-in-class product for no-touch, hygienic dispensing systems. Ideal for Class-A office buildings and upscale dining facilities.\nLong-lasting rolls minimize maintenance costs while maximizing service.\nProvides 1,136 towels/roll for the Tork Matic, 1,350 towels/roll with Intuition 8“ setting to meet high capacity needs.\nOne-at-a-time dispensing for reduced consumption and increased hygiene\nWorks with\n309051\nTork Stainless Steel Recessed Frame and Waste Receptacle\n461002\nTork Matic® Hand Towel Dispenser\n461022\nTork Matic® Hand Towel Dispenser - Recessed\n461023\nTork Matic® Hand Towel Dispenser - In-wall Recessed\n5510202\nTork Matic® Paper Hand Towel Roll Dispenser White H1\n5510282\nTork Matic® Paper Hand Towel Roll Dispenser Black H1\n5511204\nTork Matic® Automatic Hand Towel Roll Dispenser - White\n5511284\nTork Matic® Automatic Hand Towel Roll Dispenser Black H1\nProduct specifications\nSystem\nH1 - Hand Towel Roll System\nQuality\nAdvanced\nRoll Length\n900 ft\nRoll Width\n7.68 in\nRoll Diameter\n7.30 in\nCore Inner Diameter\n1.50 in\nPly\n1\nPrint\nNo\nColor\nWhite\nFolding type\nRoll\nDelivery details\nConsumer units (CON)\nTransport Units (TRP)\nPallet (PAL)\nEAN\n73286624901\n10073286624908\n7322540844535\nPackage material\nRoll\nCarton\n-\nUnits\n1\n6 (6 CON)\n330(55 TRP)\nGross weight\n22.71 lb\n22.71 lb\n1248.92 lb\nHeight\n9.13 in\n9.13 in\n100.38 in\nLength\n15 in\n22.36 in\n45 in\nWidth\n22.37 in\n15 in\n37.38 in\nNet weight\n3.65 lb\n21.89 lb\n1203.86 lb\nVolume\n1.77 ft3\n1.77 ft3\n97.70 ft3\nLayer per Pallet\n-\n-\n11\nTransport Units per Layer\n-\n-\n5\nConsumer units (CON)\nEAN\n73286624901\nPackage material\nRoll\nUnits\n1\nGross weight\n22.71 lb\nHeight\n9.13 in\nLength\n15 in\nWidth\n22.37 in\nNet weight\n3.65 lb\nVolume\n1.77 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nTransport Units (TRP)\nEAN\n10073286624908\nPackage material\nCarton\nUnits\n6 (6 CON)\nGross weight\n22.71 lb\nHeight\n9.13 in\nLength\n22.36 in\nWidth\n15 in\nNet weight\n21.89 lb\nVolume\n1.77 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nPallet (PAL)\nEAN\n7322540844535\nPackage material\n-\nUnits\n330(55 TRP)\nGross weight\n1248.92 lb\nHeight\n100.38 in\nLength\n45 in\nWidth\n37.38 in\nNet weight\n1203.86 lb\nVolume\n97.70 ft3\nLayer per Pallet\n11\nTransport Units per Layer\n5\nResources\nReviews"
+}

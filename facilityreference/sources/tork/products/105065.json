@@ -1,0 +1,207 @@
+{
+ "id": "tork:product:105065",
+ "kind": "product",
+ "brand": "Tork",
+ "sku": "105065",
+ "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/continuous-hand-towels/105065",
+ "final_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/continuous-hand-towels/105065",
+ "fetched_at": "2026-12-23T01:55:47.698Z",
+ "http_status": 200,
+ "bytes": 728969,
+ "sha256": "bdebc1854580983b71de07ac7f11dcc6ab255f03344136bd147bb4a98b55cfc0",
+ "title": "Tork Advanced PeakServe Continuous Hand Towel",
+ "record": {
+  "productSku": "105065",
+  "productName": "Tork Advanced PeakServe Continuous Hand Towel",
+  "productType": "Refill",
+  "brand": "Tork",
+  "category": "Paper towels",
+  "subCategory": "Continuous Hand Towels",
+  "variants": null,
+  "successorProductIds": null,
+  "replacingProductIds": null,
+  "isDiscontinued": false,
+  "productStatus": "",
+  "localStatus": "ZA",
+  "validFrom": null,
+  "description": "Tork Advanced PeakServe Continuous Hand Towels means fewer washroom delays - gets guests in and out faster. Avoid run outs with 250% more hand towels and lower consumption thanks to one-at-a-time dispensing. Faster dispensing serves guests in 3 seconds - quicker than jet air drying time. Taking a towel is always smooth and easy with  our patented continuous towel system. More flexibility means more time to clean.  Top it up when it suits you with up to 600 more guests served between refills.  Double the towels you carry as they're compressed by 50%. Cut refill time in half with over 2000 towels per dispenser. Poly Bag Wrapped. ",
+  "uniqueSellingPoints": [
+   "Compressed hand towels for increased capacity, reducing maintenance time required",
+   "Continuous hand towels dispense smoothly, even between bundles, for a better restroom flow with no hold ups for guests",
+   "One-at-a-time dispensing for reduced consumption and increased hygiene"
+  ],
+  "references": [],
+  "systemName": "H5 - Continuous Hand Towel System",
+  "systemCode": "H5",
+  "quality": "Advanced",
+  "designLine": "",
+  "dispenserType": "",
+  "dispenserPlacement": null,
+  "dispenserSize": "",
+  "compatibleProducts": [
+   "552528",
+   "552520",
+   "552521",
+   "552522",
+   "552540",
+   "552548",
+   "552538",
+   "552530"
+  ],
+  "coN_Pieces": 410,
+  "coN_PackagingMaterial": "Banderole",
+  "trP_Pieces": 4920,
+  "trP_CON": 12,
+  "trP_Pieces_formatted": "4920 (12 CON)",
+  "trP_PackagingMaterial": "Plastic",
+  "paL_TRP": 120,
+  "productPDPURL": "product/paper-hand-towels/refills/continuous-hand-towels/105065",
+  "formattedAttribute": "Advanced, White",
+  "color": [
+   "White"
+  ],
+  "systems": [
+   {
+    "code": "H5",
+    "name": "H5 - Continuous Hand Towel System"
+   }
+  ],
+  "keyBenefits": [],
+  "specialDemands": [],
+  "productDataAttributes": [
+   {
+    "name": "System",
+    "value": "H5 - Continuous Hand Towel System"
+   },
+   {
+    "name": "Quality",
+    "value": "Advanced"
+   },
+   {
+    "name": "Unfolded length",
+    "value": "8.90 in"
+   },
+   {
+    "name": "Unfolded width",
+    "value": "7.90 in"
+   },
+   {
+    "name": "Folded length",
+    "value": "3.20 in"
+   },
+   {
+    "name": "Ply",
+    "value": "1"
+   },
+   {
+    "name": "Print",
+    "value": "No"
+   },
+   {
+    "name": "Embossing",
+    "value": "Yes"
+   },
+   {
+    "name": "Color",
+    "value": "White"
+   },
+   {
+    "name": "Folding type",
+    "value": "Continuous"
+   },
+   {
+    "name": "Sheets per bundle",
+    "value": "410"
+   }
+  ],
+  "attributes": [
+   {
+    "code": "roll-gross-weight",
+    "name": "Roll Gross Weight",
+    "unit": "lb",
+    "value": "0.00289"
+   },
+   {
+    "code": "roll-net-weight",
+    "name": "Roll/Piece Net Weight",
+    "unit": "lb",
+    "value": "0.002835"
+   },
+   {
+    "code": "ply",
+    "name": "Ply",
+    "unit": null,
+    "value": "1"
+   },
+   {
+    "code": "print",
+    "name": "Print",
+    "unit": null,
+    "value": "false"
+   },
+   {
+    "code": "brightness",
+    "name": "Brightness",
+    "unit": null,
+    "value": "85"
+   },
+   {
+    "code": "fiber-type",
+    "name": "Fibre Type",
+    "unit": null,
+    "value": "Virgin"
+   },
+   {
+    "code": "piece-technology",
+    "name": "Piece technology",
+    "unit": null,
+    "value": "ATMOS"
+   },
+   {
+    "code": "total-grammage",
+    "name": "Total Grammage",
+    "unit": "lb/ft2",
+    "value": "0.0036"
+   },
+   {
+    "code": "folding-type",
+    "name": "Folding type",
+    "unit": null,
+    "value": "Continuous"
+   },
+   {
+    "code": "folded-length",
+    "name": "Folded length",
+    "unit": "in",
+    "value": "3.2"
+   },
+   {
+    "code": "folded-width",
+    "name": "Folded width",
+    "unit": "in",
+    "value": "7.9"
+   },
+   {
+    "code": "embossing",
+    "name": "Embossing",
+    "unit": null,
+    "value": "true"
+   },
+   {
+    "code": "unfolded-length",
+    "name": "Unfolded length",
+    "unit": "in",
+    "value": "8.9"
+   },
+   {
+    "code": "unfolded-width",
+    "name": "Unfolded Width",
+    "unit": "in",
+    "value": "7.9"
+   }
+  ],
+  "productDocuments": [],
+  "downloads": []
+ },
+ "page_text": "Back\nHome\n/\nPaper hand towels\n/\nRefills\n/\nContinuous hand towels\n/\nTork Advanced PeakServe Continuous Hand Towel\n1 / 9\n1 of 9\n105065\nTork Advanced PeakServe Continuous Hand Towel\nQuality\nAdvanced\nNumber of plies\n1\nUnits per case\n4920\nDownload data sheet\nCertified by\nLearn more\nFSC MIX Credit\nCMA\nDescription\nSpecs\nDelivery\nResources\nReviews\nDescription\nTork Advanced PeakServe Continuous Hand Towels means fewer washroom delays - gets guests in and out faster. Avoid run outs with 250% more hand towels and lower consumption thanks to one-at-a-time dispensing. Faster dispensing serves guests in 3 seconds - quicker than jet air drying time. Taking a towel is always smooth and easy with our patented continuous towel system. More flexibility means more time to clean. Top it up when it suits you with up to 600 more guests served between refills. Double the towels you carry as they're compressed by 50%. Cut refill time in half with over 2000 towels per dispenser. Poly Bag Wrapped.\nCompressed hand towels for increased capacity, reducing maintenance time required\nContinuous hand towels dispense smoothly, even between bundles, for a better restroom flow with no hold ups for guests\nOne-at-a-time dispensing for reduced consumption and increased hygiene\nWorks with\n552520\nTork PeakServe® Continuous™ Paper Hand Towel Dispenser White H5\n552521\nTork PeakServe® Small Recessed Cabinet Paper Hand Towel Adapter H5\n552522\nTork PeakServe® Large Recessed Cabinet Paper Hand Towel Adapter H5\n552528\nTork PeakServe® Continuous™ Paper Hand Towel Dispenser Black H5\n552530\nTork PeakServe® Mini Continuous™ Paper Hand Towel Dispenser White H5\n552538\nTork PeakServe® Mini Continuous™ Paper Hand Towel Dispenser Black H5\n552540\nTork PeakServe® Automatic Continuous™ Paper Hand Towel Dispenser White H5\n552548\nTork PeakServe® Automatic Continuous™ Paper Hand Towel Dispenser Black H5\nProduct specifications\nSystem\nH5 - Continuous Hand Towel System\nQuality\nAdvanced\nUnfolded length\n8.90 in\nUnfolded width\n7.90 in\nFolded length\n3.20 in\nPly\n1\nPrint\nNo\nEmbossing\nYes\nColor\nWhite\nFolding type\nContinuous\nSheets per bundle\n410\nDelivery details\nConsumer units (CON)\nTransport Units (TRP)\nPallet (PAL)\nEAN\n73286645869\n10073286645866\n7322540927085\nPackage material\nBanderole\nPlastic\n-\nUnits\n410\n4920 (12 CON)\n590400(120 TRP)\nGross weight\n1.19 lb\n14.34 lb\n1720.93 lb\nHeight\n3.94 in\n7.91 in\n79.13 in\nLength\n7.91 in\n15.75 in\n47.24 in\nWidth\n3.31 in\n9.80 in\n39.21 in\nNet weight\n1.16 lb\n13.95 lb\n1674.24 lb\nVolume\n0.06 ft3\n0.71 ft3\n84.84 ft3\nLayer per Pallet\n-\n-\n10\nTransport Units per Layer\n-\n-\n12\nConsumer units (CON)\nEAN\n73286645869\nPackage material\nBanderole\nUnits\n410\nGross weight\n1.19 lb\nHeight\n3.94 in\nLength\n7.91 in\nWidth\n3.31 in\nNet weight\n1.16 lb\nVolume\n0.06 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nTransport Units (TRP)\nEAN\n10073286645866\nPackage material\nPlastic\nUnits\n4920 (12 CON)\nGross weight\n14.34 lb\nHeight\n7.91 in\nLength\n15.75 in\nWidth\n9.80 in\nNet weight\n13.95 lb\nVolume\n0.71 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nPallet (PAL)\nEAN\n7322540927085\nPackage material\n-\nUnits\n590400(120 TRP)\nGross weight\n1720.93 lb\nHeight\n79.13 in\nLength\n47.24 in\nWidth\n39.21 in\nNet weight\n1674.24 lb\nVolume\n84.84 ft3\nLayer per Pallet\n10\nTransport Units per Layer\n12\nResources\nReviews\nFAQs\nWhat is the capacity of the Tork PeakServe hand towel dispenser?\nThe Tork PeakServe hand towel dispenser can hold over 2000 towels, allowing for fewer refills.\nHow quickly does the Tork PeakServe dispense towels?\nThe Tork PeakServe dispenses towels in 3 seconds, which is faster than jet air drying time.\nHow quickly does the Tork PeakServe dispense towels?\nThe Tork PeakServe dispenses towels in 3 seconds, which is faster than jet air drying time."
+}

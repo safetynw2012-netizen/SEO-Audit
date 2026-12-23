@@ -1,0 +1,189 @@
+{
+ "id": "tork:product:559028A",
+ "kind": "product",
+ "brand": "Tork",
+ "sku": "559028A",
+ "url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-cleaning-dispensers/centerfeed-dispensers/559028A",
+ "final_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-cleaning-dispensers/centerfeed-dispensers/559028A",
+ "fetched_at": "2026-12-23T01:55:30.330Z",
+ "http_status": 200,
+ "bytes": 720383,
+ "sha256": "3b2d75a0d0d49c81e3fd26e823f50570beb579c498d208ca8832ddd0e43763b5",
+ "title": "Tork Industrial Centerfeed Towel Dispenser Black M2",
+ "record": {
+  "productSku": "559028A",
+  "productName": "Tork Industrial Centerfeed Towel Dispenser Black M2",
+  "productType": "Dispenser",
+  "brand": "Tork",
+  "category": "Centerfeed towel",
+  "subCategory": "Centerfeed Portion Control",
+  "variants": [
+   "559020A",
+   "559028A"
+  ],
+  "successorProductIds": null,
+  "replacingProductIds": null,
+  "isDiscontinued": false,
+  "productStatus": "",
+  "localStatus": "ZA",
+  "validFrom": null,
+  "description": "Tork Centerfeed dispenser in Elevation Design ideal solution for high traffic washrooms that seek an efficient hand towel solution that controls consumption and reduces waste with single sheet dispensing. Tork Elevation dispensers have a functional, modern design, that makes a lasting impression on your guests.",
+  "uniqueSellingPoints": [
+   "Single sheet dispensing for  portion and cross contamination control ",
+   "Versatile lock mechanism helps control misuse",
+   "One Hand operation makes it easy to use"
+  ],
+  "references": [],
+  "systemName": "M2 - Centerfeed hand towel system",
+  "systemCode": "M2",
+  "quality": "Universal",
+  "designLine": "Elevation",
+  "dispenserType": "Manual",
+  "dispenserPlacement": [
+   "Wall"
+  ],
+  "dispenserSize": "Standard",
+  "compatibleProducts": [
+   "120133",
+   "121201",
+   "120932",
+   "100230",
+   "121204",
+   "121211",
+   "121202",
+   "130251A",
+   "132451A"
+  ],
+  "coN_Pieces": 1,
+  "coN_PackagingMaterial": "Box",
+  "trP_Pieces": 1,
+  "trP_CON": 1,
+  "trP_Pieces_formatted": "1 (1 CON)",
+  "trP_PackagingMaterial": "Carton",
+  "paL_TRP": 120,
+  "productPDPURL": "product/wiping-cleaning/wiping-cleaning-dispensers/centerfeed-dispensers/559028A",
+  "formattedAttribute": "Manual, Black",
+  "color": [
+   "Black"
+  ],
+  "systems": [
+   {
+    "code": "M2",
+    "name": "M2 - Centerfeed hand towel system"
+   }
+  ],
+  "keyBenefits": [
+   {
+    "short": "Medium Traffic",
+    "long": "Suitable for medium traffic areas such as office buildings"
+   },
+   {
+    "short": "Single sheet dispensing",
+    "long": "Reduce waste with economical single-sheet dispensing"
+   },
+   {
+    "short": "Lockable",
+    "long": "Versatile lock mechanism helps control misuse"
+   }
+  ],
+  "specialDemands": [
+   {
+    "code": "ADA compliant",
+    "description": "Meets the accessibility requirements of the U.S. Americans with Disabilities Act (ADA), helping ensure the dispenser can be used by people with a wide range of abilities."
+   }
+  ],
+  "productDataAttributes": [
+   {
+    "name": "System",
+    "value": "M2 - Centerfeed hand towel system"
+   },
+   {
+    "name": "Quality",
+    "value": "Universal"
+   },
+   {
+    "name": "Height",
+    "value": "14.39 in"
+   },
+   {
+    "name": "Width",
+    "value": "9.42 in"
+   },
+   {
+    "name": "Depth",
+    "value": "8.95 in"
+   },
+   {
+    "name": "Material",
+    "value": "Plastic"
+   },
+   {
+    "name": "Color",
+    "value": "Black"
+   }
+  ],
+  "attributes": [
+   {
+    "code": "roll-net-weight",
+    "name": "Roll/Piece Net Weight",
+    "unit": "lb",
+    "value": "2.97501"
+   },
+   {
+    "code": "kind-of-material",
+    "name": "Dispenser Material",
+    "unit": null,
+    "value": "Plastic"
+   },
+   {
+    "code": "product-size",
+    "name": "Size",
+    "unit": null,
+    "value": "Standard"
+   },
+   {
+    "code": "dispenser-placement",
+    "name": "Dispenser Placement",
+    "unit": null,
+    "value": "Wall"
+   },
+   {
+    "code": "dispenser-type",
+    "name": "Dispenser Type",
+    "unit": null,
+    "value": "Manual"
+   },
+   {
+    "code": "length-without-packaging",
+    "name": "Product length/depth (without packaging)",
+    "unit": "in",
+    "value": "8.95"
+   },
+   {
+    "code": "width-without-packaging",
+    "name": "Product width (without packaging)",
+    "unit": "in",
+    "value": "9.42"
+   },
+   {
+    "code": "height-without-packaging",
+    "name": "Product height (without packaging)",
+    "unit": "in",
+    "value": "14.39"
+   }
+  ],
+  "productDocuments": [
+   {
+    "type": "Mounting Instructions",
+    "url": "https://tork-images.essity.com/images-c5/342/189342/original/559020a-559028a-elevation-m2-centerfeed-pro-dispenser-manual.pdf"
+   }
+  ],
+  "downloads": [
+   {
+    "title": "MOUNTING INSTRUCTIONS VIDEO",
+    "url": "https://www.youtube.com/playlist?list=PL3QjHYL7UkMBqqMWiCjUwu0MMfcu15hzP"
+   }
+  ]
+ },
+ "page_text": "Back\nHome\n/\nWiping & Cleaning\n/\nWiping & cleaning dispensers\n/\nCenterfeed dispensers\n/\nTork Industrial Centerfeed Towel Dispenser Black M2\n1 / 7\n1 of 7\n559028A\nTork Industrial Centerfeed Towel Dispenser Black M2\nColor\n+ More\nDesign Line\nElevation\nDispenser Placement\nWall\nDownload data sheet\nCertified by\nLearn more\nADA compliant\nKey benefits\nDescription\nSpecs\nDelivery\nResources\nReviews\nKey benefits\nMedium Traffic\nSuitable for medium traffic areas such as office buildings\nSingle sheet dispensing\nReduce waste with economical single-sheet dispensing\nLockable\nVersatile lock mechanism helps control misuse\nDescription\nTork Centerfeed dispenser in Elevation Design ideal solution for high traffic washrooms that seek an efficient hand towel solution that controls consumption and reduces waste with single sheet dispensing. Tork Elevation dispensers have a functional, modern design, that makes a lasting impression on your guests.\nSingle sheet dispensing for portion and cross contamination control\nVersatile lock mechanism helps control misuse\nOne Hand operation makes it easy to use\nWorks with\n100230\nTork Premium Extra Soft Centerfeed Hand Towel, 1-Ply, White\n120133\nTork Advanced Centerfeed Hand Towel, 1-Ply\n120932\nTork Advanced Soft Centerfeed Hand Towel, 2-Ply\n121201\nTork Advanced Soft Centerfeed Hand Towel, 2-Ply, White\n121202\nTork Advanced Soft Centerfeed Hand Towel, 2-Ply, White\n121204\nTork Advanced Soft Centerfeed Hand Towel, 2-Ply, White\n121211\nTork Advanced Soft Centerfeed Hand Towel\n130251A\nTork Paper Wiper, Centerfeed\nProduct specifications\nSystem\nM2 - Centerfeed hand towel system\nQuality\nUniversal\nHeight\n14.39 in\nWidth\n9.42 in\nDepth\n8.95 in\nMaterial\nPlastic\nColor\nBlack\nDelivery details\nConsumer units (CON)\nTransport Units (TRP)\nPallet (PAL)\nEAN\n10073286621426\n10073286621426\n7322540848526\nPackage material\nBox\nCarton\n-\nUnits\n1\n1 (1 CON)\n120(120 TRP)\nGross weight\n3.97 lb\n3.97 lb\n476.99 lb\nHeight\n14.39 in\n15.63 in\n93.75 in\nLength\n9.42 in\n9.76 in\n48.75 in\nWidth\n8.95 in\n9.37 in\n37.50 in\nNet weight\n2.98 lb\n2.97 lb\n357 lb\nVolume\n0.70 ft3\n0.83 ft3\n99.18 ft3\nLayer per Pallet\n-\n-\n6\nTransport Units per Layer\n-\n-\n20\nConsumer units (CON)\nEAN\n10073286621426\nPackage material\nBox\nUnits\n1\nGross weight\n3.97 lb\nHeight\n14.39 in\nLength\n9.42 in\nWidth\n8.95 in\nNet weight\n2.98 lb\nVolume\n0.70 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nTransport Units (TRP)\nEAN\n10073286621426\nPackage material\nCarton\nUnits\n1 (1 CON)\nGross weight\n3.97 lb\nHeight\n15.63 in\nLength\n9.76 in\nWidth\n9.37 in\nNet weight\n2.97 lb\nVolume\n0.83 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nPallet (PAL)\nEAN\n7322540848526\nPackage material\n-\nUnits\n120(120 TRP)\nGross weight\n476.99 lb\nHeight\n93.75 in\nLength\n48.75 in\nWidth\n37.50 in\nNet weight\n357 lb\nVolume\n99.18 ft3\nLayer per Pallet\n6\nTransport Units per Layer\n20\nResources\nReviews"
+}

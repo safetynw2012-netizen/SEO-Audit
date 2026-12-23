@@ -19,33 +19,94 @@
       ]
     },
     "system_label": {
-      "v": "H23 - Standard Multifold Towel (the page title says H2)",
+      "v": "H23 - Standard Multifold Towel; H2 - Multifold Hand Towel System",
       "ev": [
-        "E003"
+        "E003",
+        "E004"
+      ]
+    },
+    "system_codes": [
+      "H23",
+      "H2"
+    ],
+    "power": {
+      "v": "Manual",
+      "ev": [
+        "E005"
       ]
     },
     "dimensions": {
-      "v": "7.92 in high, 12.68 in wide, 4.56 in deep",
+      "v": "Height 7.92 in, Width 12.68 in, Depth 4.56 in (as listed by Tork)",
       "ev": [
-        "E004"
+        "E006",
+        "E007",
+        "E008"
+      ]
+    },
+    "material": {
+      "v": "Plastic",
+      "ev": [
+        "E009"
       ]
     },
     "mounting": {
       "v": "Countertop",
       "ev": [
-        "E005"
+        "E010"
       ]
     },
     "indicator": [
       {
         "v": "Refill indicator and viewing window",
         "ev": [
-          "E006"
+          "E011"
+        ]
+      },
+      {
+        "v": "Refill indicator shows when a new refill is close to being needed",
+        "ev": [
+          "E012"
         ]
       }
     ],
-    "manuals": [],
-    "components": []
+    "installation": [],
+    "manuals": [
+      {
+        "title": "Xpress Countertop: how to fix a dislodged spring (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/282/376282/original/how-to-fix-a-dislodged-spring-instructions-for-xpress-countertop-dispenser.pdf",
+        "ev": [
+          "E013"
+        ]
+      },
+      {
+        "title": "Xpress Countertop: main spring replacement instructions (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/618/362618/original/302020-302028-302030-main-spring-replacement-instructions.pdf",
+        "ev": [
+          "E014"
+        ]
+      },
+      {
+        "title": "Mounting instructions video",
+        "type": "Video",
+        "url": "https://youtu.be/zeARaic7TMI",
+        "ev": [
+          "E015"
+        ]
+      }
+    ],
+    "components": [],
+    "lifecycle": {
+      "replaces": [
+        {
+          "article": "301084A",
+          "ev": [
+            "E016"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "tork-302028",
@@ -57,35 +118,104 @@
     "name": {
       "v": "Tork Xpress Countertop Multifold Hand Towel Dispenser Black H2",
       "ev": [
-        "E007"
+        "E017"
       ]
     },
     "color": {
       "v": "Black",
       "ev": [
-        "E008"
+        "E018"
       ]
     },
     "system_label": {
-      "v": "H23 - Standard Multifold Towel (the page title says H2)",
+      "v": "H23 - Standard Multifold Towel; H2 - Multifold Hand Towel System",
       "ev": [
-        "E009"
+        "E019",
+        "E020"
+      ]
+    },
+    "system_codes": [
+      "H23",
+      "H2"
+    ],
+    "power": {
+      "v": "Manual",
+      "ev": [
+        "E021"
       ]
     },
     "dimensions": {
-      "v": "7.92 in high, 12.68 in wide, 4.56 in deep",
+      "v": "Height 7.92 in, Width 12.68 in, Depth 4.56 in (as listed by Tork)",
       "ev": [
-        "E010"
+        "E022",
+        "E023",
+        "E024"
+      ]
+    },
+    "material": {
+      "v": "Plastic",
+      "ev": [
+        "E025"
       ]
     },
     "mounting": {
       "v": "Countertop",
       "ev": [
-        "E011"
+        "E026"
       ]
     },
-    "manuals": [],
-    "components": []
+    "indicator": [
+      {
+        "v": "Refill indicator and viewing window",
+        "ev": [
+          "E027"
+        ]
+      },
+      {
+        "v": "Refill indicator shows when a new refill is close to being needed",
+        "ev": [
+          "E028"
+        ]
+      }
+    ],
+    "installation": [],
+    "manuals": [
+      {
+        "title": "Xpress Countertop: how to fix a dislodged spring (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/282/376282/original/how-to-fix-a-dislodged-spring-instructions-for-xpress-countertop-dispenser.pdf",
+        "ev": [
+          "E029"
+        ]
+      },
+      {
+        "title": "Xpress Countertop: main spring replacement instructions (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/618/362618/original/302020-302028-302030-main-spring-replacement-instructions.pdf",
+        "ev": [
+          "E030"
+        ]
+      },
+      {
+        "title": "Mounting instructions video",
+        "type": "Video",
+        "url": "https://youtu.be/zeARaic7TMI",
+        "ev": [
+          "E031"
+        ]
+      }
+    ],
+    "components": [],
+    "lifecycle": {
+      "replaces": [
+        {
+          "article": "301089A",
+          "ev": [
+            "E032"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "tork-302030",
@@ -97,23 +227,98 @@
     "name": {
       "v": "Tork Xpress Countertop Multifold Hand Towel Dispenser H2",
       "ev": [
-        "E012"
+        "E033"
+      ]
+    },
+    "color": {
+      "v": "Stainless steel look",
+      "ev": [
+        "E034"
       ]
     },
     "system_label": {
-      "v": "H23 - Standard Multifold Towel (the page title says H2)",
+      "v": "H23 - Standard Multifold Towel; H2 - Multifold Hand Towel System",
       "ev": [
-        "E013"
+        "E035",
+        "E036"
+      ]
+    },
+    "system_codes": [
+      "H23",
+      "H2"
+    ],
+    "power": {
+      "v": "Manual",
+      "ev": [
+        "E037"
+      ]
+    },
+    "dimensions": {
+      "v": "Height 7.92 in, Width 12.68 in, Depth 4.56 in (as listed by Tork)",
+      "ev": [
+        "E038",
+        "E039",
+        "E040"
+      ]
+    },
+    "material": {
+      "v": "Metal/Plastic",
+      "ev": [
+        "E041"
       ]
     },
     "mounting": {
       "v": "Countertop",
       "ev": [
-        "E014"
+        "E042"
       ]
     },
-    "manuals": [],
-    "components": []
+    "indicator": [
+      {
+        "v": "Refill indicator and viewing window",
+        "ev": [
+          "E043"
+        ]
+      }
+    ],
+    "installation": [],
+    "manuals": [
+      {
+        "title": "Xpress Countertop: how to fix a dislodged spring (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/282/376282/original/how-to-fix-a-dislodged-spring-instructions-for-xpress-countertop-dispenser.pdf",
+        "ev": [
+          "E044"
+        ]
+      },
+      {
+        "title": "Xpress Countertop: main spring replacement instructions (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/618/362618/original/302020-302028-302030-main-spring-replacement-instructions.pdf",
+        "ev": [
+          "E045"
+        ]
+      },
+      {
+        "title": "Mounting instructions video",
+        "type": "Video",
+        "url": "https://youtu.be/hUPjwPiLxYQ",
+        "ev": [
+          "E046"
+        ]
+      }
+    ],
+    "components": [],
+    "lifecycle": {
+      "replaces": [
+        {
+          "article": "301087A",
+          "ev": [
+            "E047"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "tork-473620",
@@ -121,26 +326,86 @@
     "article": "473620",
     "aliases": [],
     "category": "toilet-paper",
-    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/coreless-roll-dispenser/473620",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/coreless-toilet-paper-dispensers/473620",
     "name": {
       "v": "Tork OptiServe 4-Roll Coreless Toilet Paper Dispenser White T7/T5",
       "ev": [
-        "E015"
+        "E048"
       ]
     },
     "color": {
       "v": "White",
       "ev": [
-        "E016"
+        "E049"
       ]
     },
     "system_label": {
-      "v": "T7/T5",
+      "v": "T7 - Coreless toilet paper system",
       "ev": [
-        "E017"
+        "E050"
       ]
     },
-    "manuals": [],
+    "system_codes": [
+      "T7"
+    ],
+    "power": {
+      "v": "Manual",
+      "ev": [
+        "E051"
+      ]
+    },
+    "capacity": {
+      "v": "Holds 4 compact rolls; Tork says that serves up to 312 guests",
+      "ev": [
+        "E052"
+      ]
+    },
+    "dimensions": {
+      "v": "Height 7.36 in, Width 13.07 in, Depth 13.07 in (as listed by Tork)",
+      "ev": [
+        "E053",
+        "E054",
+        "E055"
+      ]
+    },
+    "material": {
+      "v": "Plastic",
+      "ev": [
+        "E056"
+      ]
+    },
+    "mounting": {
+      "v": "Wall mounted",
+      "ev": [
+        "E057"
+      ]
+    },
+    "key": {
+      "v": "Lockable",
+      "ev": [
+        "E058"
+      ]
+    },
+    "indicator": [],
+    "installation": [],
+    "manuals": [
+      {
+        "title": "OptiServe coreless 4-roll dispenser instruction manual (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/482/541482/original/tork-optiserve-coreless-toilet-paper-4-roll-dispenser-instruction-manual.pdf",
+        "ev": [
+          "E059"
+        ]
+      },
+      {
+        "title": "Mounting instructions video",
+        "type": "Video",
+        "url": "https://www.torkglobal.com/iv/coreless/4roll/",
+        "ev": [
+          "E060"
+        ]
+      }
+    ],
     "components": []
   },
   {
@@ -149,44 +414,88 @@
     "article": "473628",
     "aliases": [],
     "category": "toilet-paper",
-    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/coreless-roll-dispenser/473628",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/coreless-toilet-paper-dispensers/473628",
     "name": {
       "v": "Tork OptiServe 4-Roll Coreless Toilet Paper Dispenser Black T7/T5",
       "ev": [
-        "E018"
+        "E061"
       ]
     },
     "color": {
       "v": "Black",
       "ev": [
-        "E019"
+        "E062"
       ]
     },
     "system_label": {
-      "v": "T7/T5",
+      "v": "T7 - Coreless toilet paper system; T5 - Coreless High-Capacity toilet paper system",
       "ev": [
-        "E020"
+        "E063",
+        "E064"
+      ]
+    },
+    "system_codes": [
+      "T7",
+      "T5"
+    ],
+    "power": {
+      "v": "Manual",
+      "ev": [
+        "E065"
       ]
     },
     "capacity": {
       "v": "Holds 4 compact rolls; Tork says that serves up to 312 guests",
       "ev": [
-        "E021"
+        "E066"
       ]
     },
     "dimensions": {
-      "v": "12.71 in high, 12.60 in wide, 6.85 in long",
+      "v": "Height 12.71 in, Width 12.60 in, Depth 6.85 in (as listed by Tork)",
       "ev": [
-        "E022"
+        "E067",
+        "E068",
+        "E069"
+      ]
+    },
+    "material": {
+      "v": "Plastic",
+      "ev": [
+        "E070"
+      ]
+    },
+    "mounting": {
+      "v": "Wall mounted",
+      "ev": [
+        "E071"
       ]
     },
     "key": {
-      "v": "Lockable (Tork's page does not state the key type)",
+      "v": "Lockable",
       "ev": [
-        "E023"
+        "E072"
       ]
     },
-    "manuals": [],
+    "indicator": [],
+    "installation": [],
+    "manuals": [
+      {
+        "title": "OptiServe coreless 4-roll dispenser instruction manual (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/482/541482/original/tork-optiserve-coreless-toilet-paper-4-roll-dispenser-instruction-manual.pdf",
+        "ev": [
+          "E073"
+        ]
+      },
+      {
+        "title": "Mounting instructions video",
+        "type": "Video",
+        "url": "https://www.torkglobal.com/iv/coreless/4roll/",
+        "ev": [
+          "E074"
+        ]
+      }
+    ],
     "components": []
   },
   {
@@ -199,28 +508,84 @@
     "name": {
       "v": "Tork PeakServe Continuous Paper Hand Towel Dispenser White H5",
       "ev": [
-        "E024"
+        "E075"
       ]
     },
     "color": {
       "v": "White",
       "ev": [
-        "E025"
+        "E076"
       ]
     },
     "system_label": {
-      "v": "H5",
+      "v": "H5 - Continuous Hand Towel System",
       "ev": [
-        "E026"
+        "E077"
+      ]
+    },
+    "system_codes": [
+      "H5"
+    ],
+    "power": {
+      "v": "Manual",
+      "ev": [
+        "E078"
       ]
     },
     "capacity": {
       "v": "Over 2,100 towels",
       "ev": [
-        "E027"
+        "E079"
       ]
     },
-    "manuals": [],
+    "dimensions": {
+      "v": "Height 28.74 in, Width 14.57 in, Depth 3.98 in (as listed by Tork)",
+      "ev": [
+        "E080",
+        "E081",
+        "E082"
+      ]
+    },
+    "material": {
+      "v": "Plastic",
+      "ev": [
+        "E083"
+      ]
+    },
+    "mounting": {
+      "v": "Wall mounted",
+      "ev": [
+        "E084"
+      ]
+    },
+    "indicator": [],
+    "installation": [],
+    "manuals": [
+      {
+        "title": "PeakServe 552520 and 552528 instruction manual (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/474/173474/original/552520-552528-elevation-h5-peakserve-dispenser-manual.pdf",
+        "ev": [
+          "E085"
+        ]
+      },
+      {
+        "title": "PeakServe and PeakServe Mini mounting guide (PDF)",
+        "type": "Mounting template",
+        "url": "https://tork-images.essity.com/images-c5/583/292583/original/tork-peakserve-standard-mini-mountingguide-final.pdf",
+        "ev": [
+          "E086"
+        ]
+      },
+      {
+        "title": "Mounting instructions video",
+        "type": "Video",
+        "url": "https://www.torkglobal.com/iv/h5/ele/",
+        "ev": [
+          "E087"
+        ]
+      }
+    ],
     "components": []
   },
   {
@@ -233,34 +598,84 @@
     "name": {
       "v": "Tork PeakServe Continuous Paper Hand Towel Dispenser Black H5",
       "ev": [
-        "E028"
+        "E088"
       ]
     },
     "color": {
       "v": "Black",
       "ev": [
-        "E029"
+        "E089"
       ]
     },
     "system_label": {
-      "v": "H5",
+      "v": "H5 - Continuous Hand Towel System",
       "ev": [
-        "E030"
+        "E090"
+      ]
+    },
+    "system_codes": [
+      "H5"
+    ],
+    "power": {
+      "v": "Manual",
+      "ev": [
+        "E091"
       ]
     },
     "capacity": {
       "v": "Over 2,100 towels",
       "ev": [
-        "E031"
+        "E092"
       ]
     },
     "dimensions": {
-      "v": "28.74 in high, 14.57 in wide, 3.98 in deep",
+      "v": "Height 28.74 in, Width 14.57 in, Depth 3.98 in (as listed by Tork)",
       "ev": [
-        "E032"
+        "E093",
+        "E094",
+        "E095"
       ]
     },
-    "manuals": [],
+    "material": {
+      "v": "Plastic",
+      "ev": [
+        "E096"
+      ]
+    },
+    "mounting": {
+      "v": "Wall mounted",
+      "ev": [
+        "E097"
+      ]
+    },
+    "indicator": [],
+    "installation": [],
+    "manuals": [
+      {
+        "title": "PeakServe 552520 and 552528 instruction manual (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/474/173474/original/552520-552528-elevation-h5-peakserve-dispenser-manual.pdf",
+        "ev": [
+          "E098"
+        ]
+      },
+      {
+        "title": "PeakServe and PeakServe Mini mounting guide (PDF)",
+        "type": "Mounting template",
+        "url": "https://tork-images.essity.com/images-c5/583/292583/original/tork-peakserve-standard-mini-mountingguide-final.pdf",
+        "ev": [
+          "E099"
+        ]
+      },
+      {
+        "title": "Mounting instructions video",
+        "type": "Video",
+        "url": "https://www.torkglobal.com/iv/h5/ele/",
+        "ev": [
+          "E100"
+        ]
+      }
+    ],
     "components": []
   },
   {
@@ -273,28 +688,84 @@
     "name": {
       "v": "Tork PeakServe Mini Continuous Paper Hand Towel Dispenser White H5",
       "ev": [
-        "E033"
+        "E101"
       ]
     },
     "color": {
       "v": "White",
       "ev": [
-        "E034"
+        "E102"
       ]
     },
     "system_label": {
-      "v": "H5",
+      "v": "H5 - Continuous Hand Towel System",
       "ev": [
-        "E035"
+        "E103"
+      ]
+    },
+    "system_codes": [
+      "H5"
+    ],
+    "power": {
+      "v": "Manual",
+      "ev": [
+        "E104"
       ]
     },
     "capacity": {
       "v": "1,230 towels",
       "ev": [
-        "E036"
+        "E105"
       ]
     },
-    "manuals": [],
+    "dimensions": {
+      "v": "Height 19.30 in, Width 14.44 in, Depth 3.97 in (as listed by Tork)",
+      "ev": [
+        "E106",
+        "E107",
+        "E108"
+      ]
+    },
+    "material": {
+      "v": "Plastic",
+      "ev": [
+        "E109"
+      ]
+    },
+    "mounting": {
+      "v": "Wall mounted",
+      "ev": [
+        "E110"
+      ]
+    },
+    "indicator": [],
+    "installation": [],
+    "manuals": [
+      {
+        "title": "PeakServe Mini 552530 and 552538 instruction manual (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/299/273299/original/552530-552538.pdf",
+        "ev": [
+          "E111"
+        ]
+      },
+      {
+        "title": "PeakServe and PeakServe Mini mounting guide (PDF)",
+        "type": "Mounting template",
+        "url": "https://tork-images.essity.com/images-c5/583/292583/original/tork-peakserve-standard-mini-mountingguide-final.pdf",
+        "ev": [
+          "E112"
+        ]
+      },
+      {
+        "title": "Mounting instructions video",
+        "type": "Video",
+        "url": "https://www.torkglobal.com/iv/h5/ele/",
+        "ev": [
+          "E113"
+        ]
+      }
+    ],
     "components": []
   },
   {
@@ -307,34 +778,84 @@
     "name": {
       "v": "Tork PeakServe Mini Continuous Paper Hand Towel Dispenser Black H5",
       "ev": [
-        "E037"
+        "E114"
       ]
     },
     "color": {
       "v": "Black",
       "ev": [
-        "E038"
+        "E115"
       ]
     },
     "system_label": {
-      "v": "H5",
+      "v": "H5 - Continuous Hand Towel System",
       "ev": [
-        "E039"
+        "E116"
+      ]
+    },
+    "system_codes": [
+      "H5"
+    ],
+    "power": {
+      "v": "Manual",
+      "ev": [
+        "E117"
       ]
     },
     "capacity": {
       "v": "1,230 towels",
       "ev": [
-        "E040"
+        "E118"
       ]
     },
     "dimensions": {
-      "v": "19.30 in high, 14.44 in wide, 3.97 in deep",
+      "v": "Height 19.30 in, Width 14.44 in, Depth 3.97 in (as listed by Tork)",
       "ev": [
-        "E041"
+        "E119",
+        "E120",
+        "E121"
       ]
     },
-    "manuals": [],
+    "material": {
+      "v": "Plastic",
+      "ev": [
+        "E122"
+      ]
+    },
+    "mounting": {
+      "v": "Wall mounted",
+      "ev": [
+        "E123"
+      ]
+    },
+    "indicator": [],
+    "installation": [],
+    "manuals": [
+      {
+        "title": "PeakServe Mini 552530 and 552538 instruction manual (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/299/273299/original/552530-552538.pdf",
+        "ev": [
+          "E124"
+        ]
+      },
+      {
+        "title": "PeakServe and PeakServe Mini mounting guide (PDF)",
+        "type": "Mounting template",
+        "url": "https://tork-images.essity.com/images-c5/583/292583/original/tork-peakserve-standard-mini-mountingguide-final.pdf",
+        "ev": [
+          "E125"
+        ]
+      },
+      {
+        "title": "Mounting instructions video",
+        "type": "Video",
+        "url": "https://www.torkglobal.com/iv/h5/ele/",
+        "ev": [
+          "E126"
+        ]
+      }
+    ],
     "components": []
   },
   {
@@ -347,45 +868,138 @@
     "name": {
       "v": "Tork PeakServe Automatic Continuous Paper Hand Towel Dispenser White H5",
       "ev": [
-        "E042"
+        "E127"
       ]
     },
     "color": {
       "v": "White",
       "ev": [
-        "E043"
+        "E128"
       ]
     },
     "system_label": {
-      "v": "H5",
+      "v": "H5 - Continuous Hand Towel System",
       "ev": [
-        "E044"
+        "E129"
       ]
     },
+    "system_codes": [
+      "H5"
+    ],
     "power": {
-      "v": "Battery powered",
+      "v": "Sensor operated (touch-free)",
       "ev": [
-        "E045"
+        "E130"
+      ]
+    },
+    "capacity": {
+      "v": "1,230 towels",
+      "ev": [
+        "E131"
+      ]
+    },
+    "dimensions": {
+      "v": "Height 25.15 in, Width 4.04 in, Depth 14.46 in (as listed by Tork)",
+      "ev": [
+        "E132",
+        "E133",
+        "E134"
+      ]
+    },
+    "material": {
+      "v": "Plastic",
+      "ev": [
+        "E135"
+      ]
+    },
+    "mounting": {
+      "v": "Wall mounted",
+      "ev": [
+        "E136"
       ]
     },
     "battery": {
-      "type": null,
-      "quantity": null,
+      "type": {
+        "v": "D alkaline (LR20, 1.5 V); Tork says not to use rechargeable batteries",
+        "ev": [
+          "E137",
+          "E138"
+        ]
+      },
+      "quantity": {
+        "v": "4",
+        "ev": [
+          "E139"
+        ]
+      },
       "life": {
         "v": "At least 500,000 towels per battery set, measured by Tork with refill 105065",
         "ev": [
-          "E046"
+          "E140"
         ]
       }
     },
-    "manuals": [],
+    "indicator": [
+      {
+        "v": "Refill indicator and viewing window",
+        "ev": [
+          "E141"
+        ]
+      },
+      {
+        "v": "Red indicator light flashing: replace the batteries",
+        "ev": [
+          "E142"
+        ]
+      },
+      {
+        "v": "Yellow indicator light: the manual shows it under the heading \"Paper\", followed by the steps for adding towels",
+        "ev": [
+          "E143"
+        ]
+      }
+    ],
+    "installation": [
+      {
+        "v": "Not for outdoor or wet locations; it is not water-resistant",
+        "ev": [
+          "E144"
+        ]
+      },
+      {
+        "v": "Install where the temperature stays between 41 and 86°F (5 to 30°C)",
+        "ev": [
+          "E145"
+        ]
+      }
+    ],
+    "manuals": [
+      {
+        "title": "PeakServe Automatic 552540 and 552548 operating instructions (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/744/655744/original/instruktionsmanual-552540-552548-na.pdf",
+        "ev": [
+          "E146"
+        ]
+      },
+      {
+        "title": "Mounting instructions video",
+        "type": "Video",
+        "url": "https://www.torkglobal.com/iv/h5/aut/default.html",
+        "ev": [
+          "E147"
+        ]
+      }
+    ],
     "components": [
       {
         "article": "351004",
         "name": "AC Power Adapter for Tork Matic Dispenser with Intuition Sensor and Tork PeakServe Automatic Dispenser",
-        "note": "Wall-plug alternative to batteries",
+        "note": "Wall-plug alternative to batteries. Tork says the batteries must be removed before connecting it",
+        "kind": "accessory",
         "ev": [
-          "E309"
+          "E322",
+          "E1039"
         ]
       }
     ]
@@ -400,45 +1014,138 @@
     "name": {
       "v": "Tork PeakServe Automatic Continuous Paper Hand Towel Dispenser Black H5",
       "ev": [
-        "E047"
+        "E148"
       ]
     },
     "color": {
       "v": "Black",
       "ev": [
-        "E048"
+        "E149"
       ]
     },
     "system_label": {
-      "v": "H5",
+      "v": "H5 - Continuous Hand Towel System",
       "ev": [
-        "E049"
+        "E150"
       ]
     },
+    "system_codes": [
+      "H5"
+    ],
     "power": {
-      "v": "Battery powered",
+      "v": "Sensor operated (touch-free)",
       "ev": [
-        "E050"
+        "E151"
+      ]
+    },
+    "capacity": {
+      "v": "1,230 towels",
+      "ev": [
+        "E152"
+      ]
+    },
+    "dimensions": {
+      "v": "Height 25.15 in, Width 4.04 in, Depth 14.46 in (as listed by Tork)",
+      "ev": [
+        "E153",
+        "E154",
+        "E155"
+      ]
+    },
+    "material": {
+      "v": "Plastic",
+      "ev": [
+        "E156"
+      ]
+    },
+    "mounting": {
+      "v": "Wall mounted",
+      "ev": [
+        "E157"
       ]
     },
     "battery": {
-      "type": null,
-      "quantity": null,
+      "type": {
+        "v": "D alkaline (LR20, 1.5 V); Tork says not to use rechargeable batteries",
+        "ev": [
+          "E137",
+          "E138"
+        ]
+      },
+      "quantity": {
+        "v": "4",
+        "ev": [
+          "E139"
+        ]
+      },
       "life": {
         "v": "At least 500,000 towels per battery set, measured by Tork with refill 105065",
         "ev": [
-          "E051"
+          "E158"
         ]
       }
     },
-    "manuals": [],
+    "indicator": [
+      {
+        "v": "Refill indicator and viewing window",
+        "ev": [
+          "E159"
+        ]
+      },
+      {
+        "v": "Red indicator light flashing: replace the batteries",
+        "ev": [
+          "E142"
+        ]
+      },
+      {
+        "v": "Yellow indicator light: the manual shows it under the heading \"Paper\", followed by the steps for adding towels",
+        "ev": [
+          "E143"
+        ]
+      }
+    ],
+    "installation": [
+      {
+        "v": "Not for outdoor or wet locations; it is not water-resistant",
+        "ev": [
+          "E144"
+        ]
+      },
+      {
+        "v": "Install where the temperature stays between 41 and 86°F (5 to 30°C)",
+        "ev": [
+          "E145"
+        ]
+      }
+    ],
+    "manuals": [
+      {
+        "title": "PeakServe Automatic 552540 and 552548 operating instructions (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/744/655744/original/instruktionsmanual-552540-552548-na.pdf",
+        "ev": [
+          "E160"
+        ]
+      },
+      {
+        "title": "Mounting instructions video",
+        "type": "Video",
+        "url": "https://www.torkglobal.com/iv/h5/aut/default.html",
+        "ev": [
+          "E161"
+        ]
+      }
+    ],
     "components": [
       {
         "article": "351004",
         "name": "AC Power Adapter for Tork Matic Dispenser with Intuition Sensor and Tork PeakServe Automatic Dispenser",
-        "note": "Wall-plug alternative to batteries",
+        "note": "Wall-plug alternative to batteries. Tork says the batteries must be removed before connecting it",
+        "kind": "accessory",
         "ev": [
-          "E309"
+          "E322",
+          "E1039"
         ]
       }
     ]
@@ -453,23 +1160,101 @@
     "name": {
       "v": "Tork Xpress Multifold Hand Towel Dispenser",
       "ev": [
-        "E052"
+        "E162"
+      ]
+    },
+    "color": {
+      "v": "White",
+      "ev": [
+        "E163"
       ]
     },
     "system_label": {
-      "v": "H2",
+      "v": "H2 - Multifold Hand Towel System",
       "ev": [
-        "E053"
+        "E164"
       ]
     },
-    "manuals": [],
+    "system_codes": [
+      "H2"
+    ],
+    "power": {
+      "v": "Manual",
+      "ev": [
+        "E165"
+      ]
+    },
+    "dimensions": {
+      "v": "Height 4.25 in, Width 12.25 in, Depth 18.50 in (as listed by Tork)",
+      "ev": [
+        "E166",
+        "E167",
+        "E168"
+      ]
+    },
+    "material": {
+      "v": "Plastic",
+      "ev": [
+        "E169"
+      ]
+    },
+    "mounting": {
+      "v": "Wall mounted",
+      "ev": [
+        "E170"
+      ]
+    },
+    "key": {
+      "v": "Lockable",
+      "ev": [
+        "E171"
+      ]
+    },
+    "indicator": [],
+    "installation": [],
+    "manuals": [
+      {
+        "title": "Xpress 553020 and 553028 instruction manual (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/77/522077/original/553020-553028-h2-instruction-manual.pdf",
+        "ev": [
+          "E172"
+        ]
+      },
+      {
+        "title": "Xpress 553020 and 553028 mounting guide (PDF)",
+        "type": "Mounting template",
+        "url": "https://tork-images.essity.com/images-c5/79/522079/original/553020-553028-h2-mounting-guide.pdf",
+        "ev": [
+          "E173"
+        ]
+      },
+      {
+        "title": "Elevation H2 towel dispenser 552020 and 552028 manual (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/185/386185/original/552020-552028-elevation-h2-interfold-towel-dispenser-manual.pdf",
+        "ev": [
+          "E174"
+        ]
+      },
+      {
+        "title": "Tork Level Sensor 3.0 instruction manual, an add-on sensor (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/50/510050/original/tork-level-sensor-30-instruction-manual-va.pdf",
+        "ev": [
+          "E175"
+        ]
+      }
+    ],
     "components": [
       {
         "article": "555123",
         "name": "Tork Xpress Adapter for Compressed Multifold Hand Towels",
         "note": "Only for dispensers made before 2019 with an oval mouth, when using compressed towels 424834 or 420590",
+        "kind": "accessory",
         "ev": [
-          "E311"
+          "E1037",
+          "E1040"
         ]
       }
     ]
@@ -484,29 +1269,101 @@
     "name": {
       "v": "Tork Xpress Multifold Hand Towel Dispenser",
       "ev": [
-        "E054"
+        "E176"
+      ]
+    },
+    "color": {
+      "v": "Black",
+      "ev": [
+        "E177"
       ]
     },
     "system_label": {
-      "v": "H2",
+      "v": "H2 - Multifold Hand Towel System",
       "ev": [
-        "E055"
+        "E178"
+      ]
+    },
+    "system_codes": [
+      "H2"
+    ],
+    "power": {
+      "v": "Manual",
+      "ev": [
+        "E179"
+      ]
+    },
+    "dimensions": {
+      "v": "Height 4.25 in, Width 12.25 in, Depth 18.50 in (as listed by Tork)",
+      "ev": [
+        "E180",
+        "E181",
+        "E182"
+      ]
+    },
+    "material": {
+      "v": "Plastic",
+      "ev": [
+        "E183"
+      ]
+    },
+    "mounting": {
+      "v": "Wall mounted",
+      "ev": [
+        "E184"
       ]
     },
     "key": {
-      "v": "Lockable (Tork's page does not state the key type)",
+      "v": "Lockable",
       "ev": [
-        "E056"
+        "E185"
       ]
     },
-    "manuals": [],
+    "indicator": [],
+    "installation": [],
+    "manuals": [
+      {
+        "title": "Xpress 553020 and 553028 instruction manual (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/77/522077/original/553020-553028-h2-instruction-manual.pdf",
+        "ev": [
+          "E186"
+        ]
+      },
+      {
+        "title": "Xpress 553020 and 553028 mounting guide (PDF)",
+        "type": "Mounting template",
+        "url": "https://tork-images.essity.com/images-c5/79/522079/original/553020-553028-h2-mounting-guide.pdf",
+        "ev": [
+          "E187"
+        ]
+      },
+      {
+        "title": "Elevation H2 towel dispenser 552020 and 552028 manual (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/185/386185/original/552020-552028-elevation-h2-interfold-towel-dispenser-manual.pdf",
+        "ev": [
+          "E188"
+        ]
+      },
+      {
+        "title": "Tork Level Sensor 3.0 instruction manual, an add-on sensor (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/50/510050/original/tork-level-sensor-30-instruction-manual-va.pdf",
+        "ev": [
+          "E189"
+        ]
+      }
+    ],
     "components": [
       {
         "article": "555123",
         "name": "Tork Xpress Adapter for Compressed Multifold Hand Towels",
         "note": "Only for dispensers made before 2019 with an oval mouth, when using compressed towels 424834 or 420590",
+        "kind": "accessory",
         "ev": [
-          "E311"
+          "E1037",
+          "E1040"
         ]
       }
     ]
@@ -517,33 +1374,160 @@
     "article": "555620",
     "aliases": [],
     "category": "toilet-paper",
-    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/mid-size-roll-dispensers/555620",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/other-toilet-paper-and-system-dispensers/555620",
     "name": {
       "v": "Tork Twin Toilet Paper Roll Dispenser White T26",
       "ev": [
-        "E057"
+        "E190"
       ]
     },
     "color": {
       "v": "White",
       "ev": [
-        "E058"
+        "E191"
       ]
     },
     "system_label": {
-      "v": "T26",
+      "v": "T26 - High-Capacity plugged core toilet paper system",
       "ev": [
-        "E059"
+        "E192"
+      ]
+    },
+    "system_codes": [
+      "T26"
+    ],
+    "power": {
+      "v": "Manual",
+      "ev": [
+        "E193"
       ]
     },
     "capacity": {
       "v": "Holds 60% more tissue than conventional bath tissue dispensers",
       "ev": [
-        "E060"
+        "E194"
       ]
     },
-    "manuals": [],
-    "components": []
+    "dimensions": {
+      "v": "Height 14.20 in, Width 6.30 in, Depth 6.46 in (as listed by Tork)",
+      "ev": [
+        "E195",
+        "E196",
+        "E197"
+      ]
+    },
+    "material": {
+      "v": "Plastic",
+      "ev": [
+        "E198"
+      ]
+    },
+    "mounting": {
+      "v": "Wall mounted",
+      "ev": [
+        "E199"
+      ]
+    },
+    "key": {
+      "v": "Lockable",
+      "ev": [
+        "E200"
+      ]
+    },
+    "key_part_number": {
+      "v": "200260",
+      "ev": [
+        "E201"
+      ]
+    },
+    "indicator": [],
+    "installation": [
+      {
+        "v": "Mount the bottom of the dispenser 27.5 in (70 cm) above the finished floor for standard access",
+        "ev": [
+          "E202"
+        ]
+      },
+      {
+        "v": "A full-size 11 x 17 in mounting template is in the original packaging",
+        "ev": [
+          "E203"
+        ]
+      }
+    ],
+    "manuals": [
+      {
+        "title": "T26 dispenser 555620 and 555628 service and parts manual (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/222/189222/original/555620-555628-elevation-t26-high-capacity-tissue-dispenser-manual.pdf",
+        "ev": [
+          "E204"
+        ]
+      },
+      {
+        "title": "Mounting instructions video",
+        "type": "Video",
+        "url": "https://youtu.be/71ziaJIfWws",
+        "ev": [
+          "E205"
+        ]
+      }
+    ],
+    "components": [
+      {
+        "article": "200260",
+        "name": "Tork key",
+        "note": "",
+        "kind": "replacement-part",
+        "ev": [
+          "E201"
+        ]
+      },
+      {
+        "article": "200262-20",
+        "name": "Tork lock assembly",
+        "note": "Remove the lock retainer clip with pliers or a screwdriver, swap the lock, refit the clip",
+        "kind": "replacement-part",
+        "ev": [
+          "E206",
+          "E207"
+        ]
+      },
+      {
+        "article": "225566N",
+        "name": "Hood assembly, white (hood, 2 E-clips, 2 hinge pins)",
+        "note": "",
+        "kind": "replacement-part",
+        "ev": [
+          "E208"
+        ]
+      },
+      {
+        "article": "T26-E2WN",
+        "name": "Mandrel (spindle), white",
+        "note": "",
+        "kind": "replacement-part",
+        "ev": [
+          "E209"
+        ]
+      }
+    ],
+    "lifecycle": {
+      "status": {
+        "v": "Tork says this product will be discontinued soon and is available while supplies last",
+        "ev": [
+          "E210"
+        ]
+      },
+      "replaces": [
+        {
+          "article": "555620A",
+          "ev": [
+            "E211"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "tork-555628",
@@ -551,57 +1535,160 @@
     "article": "555628",
     "aliases": [],
     "category": "toilet-paper",
-    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/mid-size-roll-dispensers/555628",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/other-toilet-paper-and-system-dispensers/555628",
     "name": {
       "v": "Tork Twin Toilet Paper Dispenser Black T26",
       "ev": [
-        "E061"
+        "E212"
       ]
     },
     "color": {
       "v": "Black",
       "ev": [
-        "E062"
+        "E213"
       ]
     },
     "system_label": {
-      "v": "T26",
+      "v": "T26 - High-Capacity plugged core toilet paper system",
       "ev": [
-        "E063"
+        "E214"
+      ]
+    },
+    "system_codes": [
+      "T26"
+    ],
+    "power": {
+      "v": "Manual",
+      "ev": [
+        "E215"
       ]
     },
     "capacity": {
       "v": "Holds 60% more tissue than conventional bath tissue dispensers",
       "ev": [
-        "E064"
+        "E216"
       ]
     },
     "dimensions": {
-      "v": "14.20 in high, 6.30 in wide, 6.46 in deep",
+      "v": "Height 14.20 in, Width 6.30 in, Depth 6.46 in (as listed by Tork)",
       "ev": [
-        "E065"
+        "E217",
+        "E218",
+        "E219"
+      ]
+    },
+    "material": {
+      "v": "Plastic",
+      "ev": [
+        "E220"
+      ]
+    },
+    "mounting": {
+      "v": "Wall mounted",
+      "ev": [
+        "E221"
       ]
     },
     "key": {
-      "v": "Lockable (Tork's page does not state the key type)",
+      "v": "Lockable",
       "ev": [
-        "E066"
+        "E222"
       ]
     },
+    "key_part_number": {
+      "v": "200260",
+      "ev": [
+        "E201"
+      ]
+    },
+    "indicator": [],
+    "installation": [
+      {
+        "v": "Mount the bottom of the dispenser 27.5 in (70 cm) above the finished floor for standard access",
+        "ev": [
+          "E202"
+        ]
+      },
+      {
+        "v": "A full-size 11 x 17 in mounting template is in the original packaging",
+        "ev": [
+          "E203"
+        ]
+      }
+    ],
+    "manuals": [
+      {
+        "title": "T26 dispenser 555620 and 555628 service and parts manual (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/222/189222/original/555620-555628-elevation-t26-high-capacity-tissue-dispenser-manual.pdf",
+        "ev": [
+          "E223"
+        ]
+      },
+      {
+        "title": "Mounting instructions video",
+        "type": "Video",
+        "url": "https://youtu.be/71ziaJIfWws",
+        "ev": [
+          "E224"
+        ]
+      }
+    ],
+    "components": [
+      {
+        "article": "200260",
+        "name": "Tork key",
+        "note": "",
+        "kind": "replacement-part",
+        "ev": [
+          "E201"
+        ]
+      },
+      {
+        "article": "200262-20",
+        "name": "Tork lock assembly",
+        "note": "Remove the lock retainer clip with pliers or a screwdriver, swap the lock, refit the clip",
+        "kind": "replacement-part",
+        "ev": [
+          "E206",
+          "E207"
+        ]
+      },
+      {
+        "article": "225567N",
+        "name": "Hood assembly, black (hood, 2 E-clips, 2 hinge pins)",
+        "note": "",
+        "kind": "replacement-part",
+        "ev": [
+          "E225"
+        ]
+      },
+      {
+        "article": "T26-E2BN",
+        "name": "Mandrel (spindle), black",
+        "note": "",
+        "kind": "replacement-part",
+        "ev": [
+          "E226"
+        ]
+      }
+    ],
     "lifecycle": {
-      "status": null,
+      "status": {
+        "v": "Tork says this product will be discontinued soon and is available while supplies last",
+        "ev": [
+          "E227"
+        ]
+      },
       "replaces": [
         {
           "article": "555628A",
           "ev": [
-            "E067"
+            "E228"
           ]
         }
-      ],
-      "replaced_by": null
-    },
-    "manuals": [],
-    "components": []
+      ]
+    }
   },
   {
     "id": "tork-571600",
@@ -613,78 +1700,160 @@
     "name": {
       "v": "Tork Automatic Soap and Sanitizer Dispenser White S4",
       "ev": [
-        "E068"
+        "E229"
       ]
     },
     "color": {
       "v": "White",
       "ev": [
-        "E069"
+        "E230"
       ]
     },
     "system_label": {
-      "v": "S4",
+      "v": "S4 - Soap and Sanitizer System",
       "ev": [
-        "E070"
+        "E231"
       ]
     },
-    "dimensions": {
-      "v": "10.90 in high, 4.41 in wide, 5.04 in deep",
-      "ev": [
-        "E071"
-      ]
-    },
-    "manuals": [],
-    "components": []
-  },
-  {
-    "id": "tork-571608",
-    "brand": "Tork",
-    "article": "571608",
-    "aliases": [
-      "Tork Intuition Sensor Skincare Dispenser Black S4"
+    "system_codes": [
+      "S4"
     ],
-    "category": "soap-sanitizer",
-    "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571608",
-    "name": {
-      "v": "Tork Automatic Soap and Sanitizer Dispenser Black S4",
-      "ev": [
-        "E072"
-      ]
-    },
-    "color": {
-      "v": "Black",
-      "ev": [
-        "E073"
-      ]
-    },
-    "system_label": {
-      "v": "S4",
-      "ev": [
-        "E074"
-      ]
-    },
     "power": {
-      "v": "Sensor operated",
+      "v": "Sensor operated (touch-free)",
       "ev": [
-        "E075"
+        "E232"
       ]
     },
     "dimensions": {
-      "v": "10.90 in high, 4.41 in wide, 5.04 in deep",
+      "v": "Height 10.90 in, Width 4.41 in, Depth 5.04 in (as listed by Tork)",
       "ev": [
-        "E076"
+        "E233",
+        "E234",
+        "E235"
+      ]
+    },
+    "material": {
+      "v": "Plastic",
+      "ev": [
+        "E236"
+      ]
+    },
+    "mounting": {
+      "v": "Wall mounted",
+      "ev": [
+        "E237"
       ]
     },
     "indicator": [
       {
         "v": "LED refill indicator that shows when maintenance is needed",
         "ev": [
-          "E077"
+          "E238"
         ]
       }
     ],
-    "manuals": [],
+    "installation": [],
+    "manuals": [
+      {
+        "title": "Automatic soap dispenser 571600 and 571608 manual (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/351/189351/original/571600-571608-foam-skincare-auto-dispenser-manual.pdf",
+        "ev": [
+          "E239"
+        ]
+      },
+      {
+        "title": "Mounting instructions video",
+        "type": "Video",
+        "url": "https://www.youtube.com/playlist?list=PL3QjHYL7UkMDVg3aodpkqm9bHwqGyjFlD",
+        "ev": [
+          "E240"
+        ]
+      }
+    ],
+    "components": []
+  },
+  {
+    "id": "tork-571608",
+    "brand": "Tork",
+    "article": "571608",
+    "aliases": [],
+    "category": "soap-sanitizer",
+    "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571608",
+    "name": {
+      "v": "Tork Automatic Soap and Sanitizer Dispenser Black S4",
+      "ev": [
+        "E241"
+      ]
+    },
+    "color": {
+      "v": "Black",
+      "ev": [
+        "E242"
+      ]
+    },
+    "system_label": {
+      "v": "S4 - Soap and Sanitizer System",
+      "ev": [
+        "E243"
+      ]
+    },
+    "system_codes": [
+      "S4"
+    ],
+    "power": {
+      "v": "Sensor operated (touch-free)",
+      "ev": [
+        "E244"
+      ]
+    },
+    "dimensions": {
+      "v": "Height 10.90 in, Width 4.41 in, Depth 5.04 in (as listed by Tork)",
+      "ev": [
+        "E245",
+        "E246",
+        "E247"
+      ]
+    },
+    "material": {
+      "v": "Plastic",
+      "ev": [
+        "E248"
+      ]
+    },
+    "mounting": {
+      "v": "Wall mounted",
+      "ev": [
+        "E249"
+      ]
+    },
+    "indicator": [
+      {
+        "v": "LED refill indicator that shows when maintenance is needed",
+        "ev": [
+          "E250"
+        ]
+      }
+    ],
+    "installation": [],
+    "manuals": [
+      {
+        "title": "Automatic soap dispenser 571600 and 571608 manual (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/351/189351/original/571600-571608-foam-skincare-auto-dispenser-manual.pdf",
+        "ev": [
+          "E251"
+        ]
+      },
+      {
+        "title": "Mounting instructions video",
+        "type": "Video",
+        "url": "https://www.youtube.com/playlist?list=PL3QjHYL7UkMDVg3aodpkqm9bHwqGyjFlD",
+        "ev": [
+          "E252"
+        ]
+      }
+    ],
     "components": []
   },
   {
@@ -697,47 +1866,106 @@
     "name": {
       "v": "Tork Soap and Sanitizer Dispenser White S4",
       "ev": [
-        "E078"
+        "E253"
       ]
     },
     "color": {
       "v": "White",
       "ev": [
-        "E079"
+        "E254"
       ]
     },
     "system_label": {
-      "v": "S4",
+      "v": "S4 - Soap and Sanitizer System",
       "ev": [
-        "E080"
+        "E255"
       ]
     },
+    "system_codes": [
+      "S4"
+    ],
     "power": {
       "v": "Manual",
       "ev": [
-        "E081"
+        "E256"
       ]
     },
+    "capacity": {
+      "v": "One refill serves up to 1,650 visitors",
+      "ev": [
+        "E257"
+      ]
+    },
+    "dimensions": {
+      "v": "Height 3.90 in, Width 4.40 in, Depth 11.40 in (as listed by Tork)",
+      "ev": [
+        "E258",
+        "E259",
+        "E260"
+      ]
+    },
+    "material": {
+      "v": "Plastic",
+      "ev": [
+        "E261"
+      ]
+    },
+    "mounting": {
+      "v": "Wall mounted",
+      "ev": [
+        "E262"
+      ]
+    },
+    "key": {
+      "v": "Lockable",
+      "ev": [
+        "E263"
+      ]
+    },
+    "indicator": [
+      {
+        "v": "Transparent window keeps the refill visible",
+        "ev": [
+          "E264"
+        ]
+      }
+    ],
+    "installation": [],
+    "manuals": [
+      {
+        "title": "Soap and sanitizer dispenser 581500 and 581508 mounting instructions (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/629/520629/original/581500-581508-mounting-instructions-na.pdf",
+        "ev": [
+          "E265"
+        ]
+      },
+      {
+        "title": "Mounting instructions video",
+        "type": "Video",
+        "url": "https://www.torkglobal.com/iv/s4s5-manual-soap-system/el/s4-na/",
+        "ev": [
+          "E266"
+        ]
+      }
+    ],
+    "components": [],
     "lifecycle": {
-      "status": null,
       "replaces": [
         {
           "article": "570020A",
           "ev": [
-            "E082"
+            "E267"
           ]
         },
         {
           "article": "571501",
           "ev": [
-            "E083"
+            "E268"
           ]
         }
-      ],
-      "replaced_by": null
-    },
-    "manuals": [],
-    "components": []
+      ]
+    }
   },
   {
     "id": "tork-581508",
@@ -749,67 +1977,106 @@
     "name": {
       "v": "Tork Soap and Sanitizer Dispenser Black S4",
       "ev": [
-        "E084"
+        "E269"
       ]
     },
     "color": {
       "v": "Black",
       "ev": [
-        "E085"
+        "E270"
       ]
     },
     "system_label": {
-      "v": "S4",
+      "v": "S4 - Soap and Sanitizer System",
       "ev": [
-        "E086"
+        "E271"
       ]
     },
+    "system_codes": [
+      "S4"
+    ],
     "power": {
       "v": "Manual",
       "ev": [
-        "E087"
+        "E272"
       ]
     },
     "capacity": {
       "v": "One refill serves up to 1,650 visitors",
       "ev": [
-        "E088"
+        "E273"
+      ]
+    },
+    "dimensions": {
+      "v": "Height 3.90 in, Width 4.40 in, Depth 11.40 in (as listed by Tork)",
+      "ev": [
+        "E274",
+        "E275",
+        "E276"
+      ]
+    },
+    "material": {
+      "v": "Plastic",
+      "ev": [
+        "E277"
+      ]
+    },
+    "mounting": {
+      "v": "Wall mounted",
+      "ev": [
+        "E278"
       ]
     },
     "key": {
-      "v": "Lockable (Tork's page does not state the key type)",
+      "v": "Lockable",
       "ev": [
-        "E089"
+        "E279"
       ]
     },
     "indicator": [
       {
-        "v": "Transparent window to check refill type and level",
+        "v": "Transparent window keeps the refill visible",
         "ev": [
-          "E090"
+          "E280"
         ]
       }
     ],
+    "installation": [],
+    "manuals": [
+      {
+        "title": "Soap and sanitizer dispenser 581500 and 581508 mounting instructions (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/629/520629/original/581500-581508-mounting-instructions-na.pdf",
+        "ev": [
+          "E281"
+        ]
+      },
+      {
+        "title": "Mounting instructions video",
+        "type": "Video",
+        "url": "https://www.torkglobal.com/iv/s4s5-manual-soap-system/el/s4-na/",
+        "ev": [
+          "E282"
+        ]
+      }
+    ],
+    "components": [],
     "lifecycle": {
-      "status": null,
       "replaces": [
         {
           "article": "570028A",
           "ev": [
-            "E091"
+            "E283"
           ]
         },
         {
           "article": "571508",
           "ev": [
-            "E092"
+            "E284"
           ]
         }
-      ],
-      "replaced_by": null
-    },
-    "manuals": [],
-    "components": []
+      ]
+    }
   },
   {
     "id": "tork-5510202",
@@ -823,36 +2090,85 @@
     "name": {
       "v": "Tork Matic Paper Hand Towel Roll Dispenser White H1",
       "ev": [
-        "E093"
+        "E285"
       ]
     },
     "color": {
       "v": "White",
       "ev": [
-        "E094"
+        "E286"
       ]
     },
     "system_label": {
-      "v": "H1",
+      "v": "H1 - Hand Towel Roll System",
       "ev": [
-        "E095"
+        "E287"
+      ]
+    },
+    "system_codes": [
+      "H1"
+    ],
+    "power": {
+      "v": "Manual",
+      "ev": [
+        "E288"
       ]
     },
     "dimensions": {
-      "v": "14.65 in high, 13.20 in wide, 8.10 in deep",
+      "v": "Height 14.65 in, Width 13.20 in, Depth 8.10 in (as listed by Tork)",
       "ev": [
-        "E096"
+        "E289",
+        "E290",
+        "E291"
+      ]
+    },
+    "material": {
+      "v": "Plastic",
+      "ev": [
+        "E292"
+      ]
+    },
+    "mounting": {
+      "v": "Wall mounted",
+      "ev": [
+        "E293"
       ]
     },
     "indicator": [
       {
         "v": "Refill indicator and viewing window",
         "ev": [
-          "E097"
+          "E294"
         ]
       }
     ],
-    "manuals": [],
+    "installation": [],
+    "manuals": [
+      {
+        "title": "Mounting template for 5510202 and 5510282 (PDF)",
+        "type": "Mounting template",
+        "url": "https://tork-images.essity.com/images-c5/659/362659/original/5510202-5510282-dispenser-mounting-template.pdf",
+        "ev": [
+          "E295"
+        ]
+      },
+      {
+        "title": "Tork Level Sensor 3.0 instruction manual, an add-on sensor (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/50/510050/original/tork-level-sensor-30-instruction-manual-va.pdf",
+        "ev": [
+          "E296"
+        ]
+      },
+      {
+        "title": "Mounting instructions video",
+        "type": "Video",
+        "url": "https://www.torkglobal.com/iv/h1/na/mat/",
+        "ev": [
+          "E297"
+        ]
+      }
+    ],
     "components": []
   },
   {
@@ -868,36 +2184,85 @@
     "name": {
       "v": "Tork Matic Paper Hand Towel Roll Dispenser Black H1",
       "ev": [
-        "E098"
+        "E298"
       ]
     },
     "color": {
       "v": "Black",
       "ev": [
-        "E099"
+        "E299"
       ]
     },
     "system_label": {
-      "v": "H1",
+      "v": "H1 - Hand Towel Roll System",
       "ev": [
-        "E100"
+        "E300"
+      ]
+    },
+    "system_codes": [
+      "H1"
+    ],
+    "power": {
+      "v": "Manual",
+      "ev": [
+        "E301"
       ]
     },
     "dimensions": {
-      "v": "14.65 in high, 13.20 in wide, 8.10 in deep",
+      "v": "Height 14.65 in, Width 13.20 in, Depth 8.10 in (as listed by Tork)",
       "ev": [
-        "E101"
+        "E302",
+        "E303",
+        "E304"
+      ]
+    },
+    "material": {
+      "v": "Plastic",
+      "ev": [
+        "E305"
+      ]
+    },
+    "mounting": {
+      "v": "Wall mounted",
+      "ev": [
+        "E306"
       ]
     },
     "indicator": [
       {
         "v": "Refill indicator and viewing window",
         "ev": [
-          "E102"
+          "E307"
         ]
       }
     ],
-    "manuals": [],
+    "installation": [],
+    "manuals": [
+      {
+        "title": "Mounting template for 5510202 and 5510282 (PDF)",
+        "type": "Mounting template",
+        "url": "https://tork-images.essity.com/images-c5/659/362659/original/5510202-5510282-dispenser-mounting-template.pdf",
+        "ev": [
+          "E308"
+        ]
+      },
+      {
+        "title": "Tork Level Sensor 3.0 instruction manual, an add-on sensor (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/50/510050/original/tork-level-sensor-30-instruction-manual-va.pdf",
+        "ev": [
+          "E309"
+        ]
+      },
+      {
+        "title": "Mounting instructions video",
+        "type": "Video",
+        "url": "https://www.torkglobal.com/iv/h1/na/mat/",
+        "ev": [
+          "E310"
+        ]
+      }
+    ],
     "components": []
   },
   {
@@ -910,60 +2275,95 @@
     "category": "hand-towel-roll",
     "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5511204",
     "name": {
-      "v": "Tork Matic Automatic Hand Towel Roll Dispenser White H1",
+      "v": "Tork Matic Automatic Hand Towel Roll Dispenser - White",
       "ev": [
-        "E103"
+        "E311"
       ]
     },
     "color": {
       "v": "White",
       "ev": [
-        "E104"
+        "E312"
       ]
     },
     "system_label": {
-      "v": "H1",
+      "v": "H1 - Hand Towel Roll System",
       "ev": [
-        "E105"
+        "E313"
       ]
     },
+    "system_codes": [
+      "H1"
+    ],
     "power": {
-      "v": "Battery powered, sensor operated",
+      "v": "Sensor operated (touch-free)",
       "ev": [
-        "E106"
+        "E314"
       ]
+    },
+    "dimensions": {
+      "v": "Height 16.14 in, Width 9.84 in, Depth 15.35 in (as listed by Tork)",
+      "ev": [
+        "E315",
+        "E316",
+        "E317"
+      ]
+    },
+    "material": {
+      "v": "Plastic",
+      "ev": [
+        "E318"
+      ]
+    },
+    "mounting": {
+      "v": "Wall mounted",
+      "ev": [
+        "E319"
+      ]
+    },
+    "battery": {
+      "type": {
+        "v": "D alkaline",
+        "ev": [
+          "E320",
+          "E321",
+          "E322"
+        ]
+      },
+      "quantity": {
+        "v": "4",
+        "ev": [
+          "E320"
+        ]
+      },
+      "life": {
+        "v": "More than 220,000 towels, or up to 6 years, per battery set (Tork tested with refill 290095 and Duracell MN1300DBK 1.5V alkaline batteries)",
+        "ev": [
+          "E323",
+          "E324",
+          "E325"
+        ]
+      }
     },
     "indicator": [
       {
         "v": "Refill indicator and viewing window",
         "ev": [
-          "E107"
+          "E326"
         ]
       }
     ],
-    "battery": {
-      "type": {
-        "v": "Duracell MN1300DBK 1.5V alkaline (the battery Tork names in its battery-life figure)",
-        "ev": [
-          "E108"
-        ]
-      },
-      "quantity": null,
-      "life": {
-        "v": "Up to 6 years per battery set, measured by Tork with refill 290095 at 18 rolls a year",
-        "ev": [
-          "E109"
-        ]
-      }
-    },
+    "installation": [],
     "manuals": [],
     "components": [
       {
         "article": "351004",
         "name": "AC Power Adapter for Tork Matic Dispenser with Intuition Sensor and Tork PeakServe Automatic Dispenser",
-        "note": "Wall-plug alternative to batteries",
+        "note": "Wall-plug alternative to batteries. Tork says the batteries must be removed before connecting it",
+        "kind": "accessory",
         "ev": [
-          "E309"
+          "E322",
+          "E1039"
         ]
       }
     ]
@@ -980,50 +2380,94 @@
     "name": {
       "v": "Tork Matic Automatic Hand Towel Roll Dispenser Black H1",
       "ev": [
-        "E110"
+        "E327"
       ]
     },
     "color": {
       "v": "Black",
       "ev": [
-        "E111"
+        "E328"
       ]
     },
     "system_label": {
-      "v": "H1",
+      "v": "H1 - Hand Towel Roll System",
       "ev": [
-        "E112"
+        "E329"
       ]
     },
+    "system_codes": [
+      "H1"
+    ],
     "power": {
-      "v": "Battery powered, sensor operated",
+      "v": "Sensor operated (touch-free)",
       "ev": [
-        "E113"
+        "E330"
+      ]
+    },
+    "dimensions": {
+      "v": "Height 16.14 in, Width 9.84 in, Depth 15.35 in (as listed by Tork)",
+      "ev": [
+        "E331",
+        "E332",
+        "E333"
+      ]
+    },
+    "material": {
+      "v": "Plastic",
+      "ev": [
+        "E334"
+      ]
+    },
+    "mounting": {
+      "v": "Wall mounted",
+      "ev": [
+        "E335"
       ]
     },
     "battery": {
       "type": {
-        "v": "Duracell MN1300DBK 1.5V alkaline (the battery Tork names in its battery-life figure)",
+        "v": "D alkaline",
         "ev": [
-          "E114"
+          "E320",
+          "E321",
+          "E322"
         ]
       },
-      "quantity": null,
-      "life": {
-        "v": "Up to 6 years, or more than 220,000 towels, per battery set",
+      "quantity": {
+        "v": "4",
         "ev": [
-          "E115"
+          "E320"
+        ]
+      },
+      "life": {
+        "v": "More than 220,000 towels, or up to 6 years, per battery set (Tork tested with refill 290095 and Duracell MN1300DBK 1.5V alkaline batteries)",
+        "ev": [
+          "E336",
+          "E337",
+          "E338"
         ]
       }
     },
+    "indicator": [
+      {
+        "v": "Refill indicator and viewing window",
+        "ev": [
+          "E339"
+        ]
+      }
+    ],
+    "installation": [],
     "manuals": [],
     "components": [
       {
         "article": "351004",
         "name": "AC Power Adapter for Tork Matic Dispenser with Intuition Sensor and Tork PeakServe Automatic Dispenser",
-        "note": "Wall-plug alternative to batteries",
+        "note": "Wall-plug alternative to batteries. Tork says the batteries must be removed before connecting it",
+        "kind": "accessory",
         "ev": [
-          "E309"
+          "E322",
+          "E1039",
+          "E1041"
         ]
       }
     ]
@@ -1040,35 +2484,145 @@
     "name": {
       "v": "Tork Industrial Centerfeed Towel Dispenser Black M2",
       "ev": [
-        "E116"
+        "E340"
       ]
     },
     "color": {
       "v": "Black",
       "ev": [
-        "E117"
+        "E341"
       ]
     },
     "system_label": {
-      "v": "M2",
+      "v": "M2 - Centerfeed hand towel system",
       "ev": [
-        "E118"
+        "E342"
+      ]
+    },
+    "system_codes": [
+      "M2"
+    ],
+    "power": {
+      "v": "Manual",
+      "ev": [
+        "E343"
       ]
     },
     "dimensions": {
-      "v": "14.39 in high, 9.42 in wide, 8.95 in long",
+      "v": "Height 14.39 in, Width 9.42 in, Depth 8.95 in (as listed by Tork)",
       "ev": [
-        "E119"
+        "E344",
+        "E345",
+        "E346"
+      ]
+    },
+    "material": {
+      "v": "Plastic",
+      "ev": [
+        "E347"
+      ]
+    },
+    "mounting": {
+      "v": "Wall mounted",
+      "ev": [
+        "E348"
       ]
     },
     "key": {
-      "v": "Lockable (Tork's page does not state the key type)",
+      "v": "Lockable",
       "ev": [
-        "E120"
+        "E349"
       ]
     },
-    "manuals": [],
-    "components": []
+    "key_part_number": {
+      "v": "200260",
+      "ev": [
+        "E350"
+      ]
+    },
+    "indicator": [],
+    "installation": [
+      {
+        "v": "Bottom of the dispenser 47.25 in (120 cm) above the finished floor for standard access",
+        "ev": [
+          "E351"
+        ]
+      },
+      {
+        "v": "An installation sheet and mounting template come in the carton",
+        "ev": [
+          "E352"
+        ]
+      }
+    ],
+    "manuals": [
+      {
+        "title": "Centerfeed M2 559020A and 559028A service and parts manual (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/342/189342/original/559020a-559028a-elevation-m2-centerfeed-pro-dispenser-manual.pdf",
+        "ev": [
+          "E353"
+        ]
+      },
+      {
+        "title": "Mounting instructions video",
+        "type": "Video",
+        "url": "https://www.youtube.com/playlist?list=PL3QjHYL7UkMBqqMWiCjUwu0MMfcu15hzP",
+        "ev": [
+          "E354"
+        ]
+      }
+    ],
+    "components": [
+      {
+        "article": "200260",
+        "name": "Key for Tork dispensers",
+        "note": "",
+        "kind": "replacement-part",
+        "ev": [
+          "E350"
+        ]
+      },
+      {
+        "article": "225593P",
+        "name": "M2 Elevation hood, black",
+        "note": "Removed without tools with the cover open about 45 degrees",
+        "kind": "replacement-part",
+        "ev": [
+          "E355",
+          "E356"
+        ]
+      },
+      {
+        "article": "205503",
+        "name": "Elevation lock, black",
+        "note": "Press the plastic tabs on each side to free the lock; a new one snaps in",
+        "kind": "replacement-part",
+        "ev": [
+          "E357",
+          "E358"
+        ]
+      },
+      {
+        "article": "225597P",
+        "name": "Elevation M2 Pro assembly, black",
+        "note": "",
+        "kind": "replacement-part",
+        "ev": [
+          "E359"
+        ]
+      },
+      {
+        "article": "225599F",
+        "name": "Torx T20 wrench",
+        "note": "For the dispensing-tension adjustment. Tork says it supplies this wrench at no charge on request",
+        "kind": "replacement-part",
+        "ev": [
+          "E360",
+          "E361"
+        ]
+      }
+    ]
   },
   {
     "id": "tork-559020a",
@@ -1082,29 +2636,145 @@
     "name": {
       "v": "Tork Centerfeed Towel Dispenser White M2",
       "ev": [
-        "E121"
+        "E362"
       ]
     },
     "color": {
       "v": "White",
       "ev": [
-        "E122"
+        "E363"
       ]
     },
     "system_label": {
-      "v": "M2",
+      "v": "M2 - Centerfeed hand towel system",
       "ev": [
-        "E123"
+        "E364"
+      ]
+    },
+    "system_codes": [
+      "M2"
+    ],
+    "power": {
+      "v": "Manual",
+      "ev": [
+        "E365"
+      ]
+    },
+    "dimensions": {
+      "v": "Height 14.39 in, Width 9.42 in, Depth 8.95 in (as listed by Tork)",
+      "ev": [
+        "E366",
+        "E367",
+        "E368"
+      ]
+    },
+    "material": {
+      "v": "Plastic",
+      "ev": [
+        "E369"
       ]
     },
     "mounting": {
       "v": "Wall mounted",
       "ev": [
-        "E124"
+        "E370"
       ]
     },
-    "manuals": [],
-    "components": []
+    "key": {
+      "v": "Lockable",
+      "ev": [
+        "E371"
+      ]
+    },
+    "key_part_number": {
+      "v": "200260",
+      "ev": [
+        "E350"
+      ]
+    },
+    "indicator": [],
+    "installation": [
+      {
+        "v": "Bottom of the dispenser 47.25 in (120 cm) above the finished floor for standard access",
+        "ev": [
+          "E351"
+        ]
+      },
+      {
+        "v": "An installation sheet and mounting template come in the carton",
+        "ev": [
+          "E352"
+        ]
+      }
+    ],
+    "manuals": [
+      {
+        "title": "Centerfeed M2 559020A and 559028A service and parts manual (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/342/189342/original/559020a-559028a-elevation-m2-centerfeed-pro-dispenser-manual.pdf",
+        "ev": [
+          "E372"
+        ]
+      },
+      {
+        "title": "Mounting instructions video",
+        "type": "Video",
+        "url": "https://www.youtube.com/playlist?list=PL3QjHYL7UkMBqqMWiCjUwu0MMfcu15hzP",
+        "ev": [
+          "E373"
+        ]
+      }
+    ],
+    "components": [
+      {
+        "article": "200260",
+        "name": "Key for Tork dispensers",
+        "note": "",
+        "kind": "replacement-part",
+        "ev": [
+          "E350"
+        ]
+      },
+      {
+        "article": "225592P",
+        "name": "M2 Elevation hood, white",
+        "note": "Removed without tools with the cover open about 45 degrees",
+        "kind": "replacement-part",
+        "ev": [
+          "E374",
+          "E356"
+        ]
+      },
+      {
+        "article": "205502",
+        "name": "Elevation lock, white",
+        "note": "Press the plastic tabs on each side to free the lock; a new one snaps in",
+        "kind": "replacement-part",
+        "ev": [
+          "E375",
+          "E358"
+        ]
+      },
+      {
+        "article": "225596P",
+        "name": "Elevation M2 Pro assembly, white",
+        "note": "",
+        "kind": "replacement-part",
+        "ev": [
+          "E376"
+        ]
+      },
+      {
+        "article": "225599F",
+        "name": "Torx T20 wrench",
+        "note": "For the dispensing-tension adjustment. Tork says it supplies this wrench at no charge on request",
+        "kind": "replacement-part",
+        "ev": [
+          "E360",
+          "E361"
+        ]
+      }
+    ]
   },
   {
     "id": "tork-555028a",
@@ -1114,33 +2784,144 @@
       "555028"
     ],
     "category": "toilet-paper",
-    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-roll-dispensers/555028A",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-toilet-paper-dispensers/555028A",
     "name": {
       "v": "Tork Mini Jumbo Toilet Paper Roll Dispenser Black T2",
       "ev": [
-        "E125"
+        "E377"
       ]
     },
     "color": {
       "v": "Black",
       "ev": [
-        "E126"
+        "E378"
       ]
     },
     "system_label": {
-      "v": "T2 - Mini Jumbo",
+      "v": "T2 - Mini Jumbo toilet paper system",
       "ev": [
-        "E127"
+        "E379"
+      ]
+    },
+    "system_codes": [
+      "T2"
+    ],
+    "power": {
+      "v": "Manual",
+      "ev": [
+        "E380"
       ]
     },
     "dimensions": {
-      "v": "10.79 in high, 13.58 in long, 5.20 in wide",
+      "v": "Height 10.80 in, Width 13.60 in, Depth 5.20 in (as listed by Tork)",
       "ev": [
-        "E128"
+        "E381",
+        "E382",
+        "E383"
       ]
     },
-    "manuals": [],
-    "components": []
+    "material": {
+      "v": "Plastic",
+      "ev": [
+        "E384"
+      ]
+    },
+    "mounting": {
+      "v": "Wall mounted",
+      "ev": [
+        "E385"
+      ]
+    },
+    "key": {
+      "v": "Lockable",
+      "ev": [
+        "E386"
+      ]
+    },
+    "key_part_number": {
+      "v": "200260",
+      "ev": [
+        "E387"
+      ]
+    },
+    "indicator": [
+      {
+        "v": "See-through window shows when it is time to refill",
+        "ev": [
+          "E388"
+        ]
+      },
+      {
+        "v": "A red mark printed on the back of the dispenser becomes visible when the roll can be moved to the stub-roll spindle",
+        "ev": [
+          "E389"
+        ]
+      }
+    ],
+    "installation": [
+      {
+        "v": "Mount the dispenser 27.5 in (70 cm) above the finished floor for standard access",
+        "ev": [
+          "E390"
+        ]
+      },
+      {
+        "v": "An installation sheet and mounting template come in the carton",
+        "ev": [
+          "E391"
+        ]
+      }
+    ],
+    "manuals": [
+      {
+        "title": "T2 Mini Jumbo dispenser 555020A and 555028A service and parts manual (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/820/382820/original/555020a-555028a-elevation-t2-jrt-dispenser-manual.pdf",
+        "ev": [
+          "E392"
+        ]
+      },
+      {
+        "title": "Mounting instructions video",
+        "type": "Video",
+        "url": "https://www.youtube.com/playlist?list=PL3QjHYL7UkMBzIZHg97_Ohs4iq4hJFuqI",
+        "ev": [
+          "E393"
+        ]
+      }
+    ],
+    "components": [
+      {
+        "article": "200260",
+        "name": "Metal key for Tork dispensers",
+        "note": "",
+        "kind": "replacement-part",
+        "ev": [
+          "E387"
+        ]
+      },
+      {
+        "article": "225551",
+        "name": "T2 hood, black",
+        "note": "Tork says the hood can be replaced; its tabbed pivot lines up with the notched hole when the cover is open about 45 degrees",
+        "kind": "replacement-part",
+        "ev": [
+          "E394",
+          "E395",
+          "E396"
+        ]
+      },
+      {
+        "article": "205503",
+        "name": "Elevation lock, black",
+        "note": "Replaced by pressing the plastic tabs on each side to free the lock from the opening",
+        "kind": "replacement-part",
+        "ev": [
+          "E397",
+          "E398"
+        ]
+      }
+    ]
   },
   {
     "id": "tork-555020a",
@@ -1150,52 +2931,143 @@
       "555020"
     ],
     "category": "toilet-paper",
-    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-roll-dispensers/555020A",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-toilet-paper-dispensers/555020A",
     "name": {
       "v": "Tork Mini Jumbo Toilet Paper Roll Dispenser White T2",
       "ev": [
-        "E129"
+        "E399"
       ]
     },
     "color": {
       "v": "White",
       "ev": [
-        "E130"
+        "E400"
       ]
     },
     "system_label": {
-      "v": "T2 - Mini Jumbo",
+      "v": "T2 - Mini Jumbo toilet paper system",
       "ev": [
-        "E131"
+        "E401"
       ]
     },
-    "capacity": {
-      "v": "Holds one mini jumbo roll, with a stub-roll holder so the old roll can be used up",
+    "system_codes": [
+      "T2"
+    ],
+    "power": {
+      "v": "Manual",
       "ev": [
-        "E132"
+        "E402"
       ]
     },
     "dimensions": {
-      "v": "10.80 in high, 13.60 in wide, 5.20 in deep",
+      "v": "Height 10.80 in, Width 13.60 in, Depth 5.20 in (as listed by Tork)",
       "ev": [
-        "E133"
+        "E403",
+        "E404",
+        "E405"
+      ]
+    },
+    "material": {
+      "v": "Plastic",
+      "ev": [
+        "E406"
+      ]
+    },
+    "mounting": {
+      "v": "Wall mounted",
+      "ev": [
+        "E407"
       ]
     },
     "key": {
-      "v": "Has a lock (Tork's page does not state the key type)",
+      "v": "Lockable",
       "ev": [
-        "E134"
+        "E408"
+      ]
+    },
+    "key_part_number": {
+      "v": "200260",
+      "ev": [
+        "E387"
       ]
     },
     "indicator": [
       {
-        "v": "See-through window shows when a refill is needed",
+        "v": "See-through window shows when it is time to refill",
         "ev": [
-          "E135"
+          "E409"
+        ]
+      },
+      {
+        "v": "A red mark printed on the back of the dispenser becomes visible when the roll can be moved to the stub-roll spindle",
+        "ev": [
+          "E389"
         ]
       }
     ],
-    "manuals": [],
-    "components": []
+    "installation": [
+      {
+        "v": "Mount the dispenser 27.5 in (70 cm) above the finished floor for standard access",
+        "ev": [
+          "E390"
+        ]
+      },
+      {
+        "v": "An installation sheet and mounting template come in the carton",
+        "ev": [
+          "E391"
+        ]
+      }
+    ],
+    "manuals": [
+      {
+        "title": "T2 Mini Jumbo dispenser 555020A and 555028A service and parts manual (PDF)",
+        "type": "Manual",
+        "url": "https://tork-images.essity.com/images-c5/820/382820/original/555020a-555028a-elevation-t2-jrt-dispenser-manual.pdf",
+        "ev": [
+          "E410"
+        ]
+      },
+      {
+        "title": "Mounting instructions video",
+        "type": "Video",
+        "url": "https://www.youtube.com/playlist?list=PL3QjHYL7UkMBzIZHg97_Ohs4iq4hJFuqI",
+        "ev": [
+          "E411"
+        ]
+      }
+    ],
+    "components": [
+      {
+        "article": "200260",
+        "name": "Metal key for Tork dispensers",
+        "note": "",
+        "kind": "replacement-part",
+        "ev": [
+          "E387"
+        ]
+      },
+      {
+        "article": "225550",
+        "name": "T2 hood, white",
+        "note": "Tork says the hood can be replaced; its tabbed pivot lines up with the notched hole when the cover is open about 45 degrees",
+        "kind": "replacement-part",
+        "ev": [
+          "E412",
+          "E395",
+          "E396"
+        ]
+      },
+      {
+        "article": "205502",
+        "name": "Elevation lock, white",
+        "note": "Replaced by pressing the plastic tabs on each side to free the lock from the opening",
+        "kind": "replacement-part",
+        "ev": [
+          "E413",
+          "E398"
+        ]
+      }
+    ]
   }
 ]

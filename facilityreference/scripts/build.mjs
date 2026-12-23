@@ -2,14 +2,14 @@
 //                      SITE_ENV=production node scripts/build.mjs   (refused until review is recorded)
 import { mkdirSync, writeFileSync, rmSync, copyFileSync, readFileSync } from 'node:fs';
 import path from 'node:path';
-import { ROOT, loadDb, makeContext, productionBlockers, dataHash } from './lib.mjs';
+import { ROOT, loadDb, makeContext, productionBlockers, dataHash, sourceErrors } from './lib.mjs';
 import { validateData } from '../src/lib/validate.mjs';
 import { RENDERERS, SITE } from '../src/templates.mjs';
 
 const env = process.env.SITE_ENV === 'production' ? 'production' : 'preview';
 const db = loadDb();
 
-const errors = validateData(db);
+const errors = [...validateData(db), ...sourceErrors(db)];
 if (errors.length) {
   console.error(`BUILD BLOCKED: ${errors.length} data error(s)`);
   for (const e of errors) console.error('  - ' + e);

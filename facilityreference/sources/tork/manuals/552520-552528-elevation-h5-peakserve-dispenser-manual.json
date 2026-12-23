@@ -1,0 +1,26 @@
+{
+ "id": "tork:manual:552520-552528-elevation-h5-peakserve-dispenser-manual",
+ "kind": "manual",
+ "brand": "Tork",
+ "url": "https://tork-images.essity.com/images-c5/474/173474/original/552520-552528-elevation-h5-peakserve-dispenser-manual.pdf",
+ "fetched_at": "2026-12-23T01:57:04.328Z",
+ "http_status": 200,
+ "bytes": 4123198,
+ "sha256": "243060d0a92a37bd955b15fca2b00c02198efcef65e194bce69e789ea24750df",
+ "pages": 5,
+ "words_in_text_layer": 38,
+ "linked_from": [
+  {
+   "sku": "552528",
+   "type": "Mounting Instructions",
+   "product_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552528"
+  },
+  {
+   "sku": "552520",
+   "type": "Mounting Instructions",
+   "product_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552520"
+  }
+ ],
+ "title": "552520-552528-elevation-h5-peakserve-dispenser-manual",
+ "text": "\fTork PeakServe® Continuous Hand Towel\n\n\n\n\n         II      .\n                     5\n                                            +\n           @=>           x1                             0 IUUUUUU► x4\n\n         �                                              �         x4\n\n\n\n1                                                   2\n\n\n                                        >15inches\n\n\n\n\nRead Warning on Page5\nLire l'avertissement a\nla page5\nLea la advertencia en\nla pagina5\n\n\n\n3                                           4\n\n\n\n\n2\n\f\f\f\f"
+}

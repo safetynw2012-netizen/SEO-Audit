@@ -36,16 +36,19 @@ Autocomplete shows people type these; it does not show how many.
 
 ## Ranking
 
+Refill counts and case sizes below are Tork's, read directly from its product pages on
+2026-12-23.
+
 | Priority | Page | Why the cart is large | What holds it back today |
 | --- | --- | --- | --- |
-| 1 | Matic roll towel dispenser (5510282, 5510202) and the Matic rolls comparison | Roll towels are bought by the case and reordered monthly; five interchangeable rolls give the buyer a reason to compare, and the head terms above are towel-dispenser terms | Refill list is the least settled in the data (section 4 of outstanding issues) |
-| 2 | Case calculator and restock list | The only page that builds a multi-category order (towels, tissue, soap) in one visit; this is where whole-cart value is made | Needs verified listings so each line can carry a buy link; consider one "add all to cart" link once ASINs exist |
-| 3 | PeakServe (552528 family) and PeakServe Automatic | High-capacity sites, 12-bundle cases, large recurring orders; only two refills, so the answer is unambiguous | 105065 not confirmed for every variant |
-| 4 | OptiServe coreless, Twin T26, Mini Jumbo T2 toilet paper | Tissue is the highest-frequency reorder in a restroom; 36-roll cases; "tork toilet paper dispenser" has measured demand | Thin on procedures; no key or manual data |
-| 5 | S4 soap dispensers and the S4 refills page | Six-bottle cases, slower turnover than paper, but soap rides along with a paper order | Two liquid soaps have no case size on file |
-| 6 | Xpress multifold wall and countertop | Folded towels sell by the case to offices; many compatible towels | Colour unverified; several case sizes left empty because sources conflict |
-| 7 | Dispenser keys | Measured demand (320 a month) and a long autocomplete tail, but a key is a one-item, low-value purchase | No key part number found, so the page cannot yet name a product |
-| 8 | Centerfeed M2, system codes | Supporting pages; small demand | None |
+| 1 | Matic roll towel dispenser (5510282, 5510202), Matic Automatic, and the Matic rolls comparison | Roll towels are bought by the case (6 rolls) and reordered monthly; six interchangeable rolls give the buyer a reason to compare, and the head terms above are towel-dispenser terms | No verified Amazon listings |
+| 2 | Case calculator and restock list | The only page that builds a multi-category order (towels, tissue, soap) in one visit; this is where whole-cart value is made. Every one of the 50 refills now has a case size, so every line can be calculated | Needs verified listings so each line can carry a buy link; consider one "add all to cart" link once ASINs exist |
+| 3 | PeakServe (552528 family) and PeakServe Automatic | High-capacity sites, 12-pack cases (4,920 or 3,240 towels), large recurring orders; only two refills, so the answer is unambiguous. The Automatic adds batteries (four D cells) and the AC adapter 351004 to the order | No verified Amazon listings |
+| 4 | OptiServe coreless, Twin T26, Mini Jumbo T2 toilet paper | Tissue is the highest-frequency reorder in a restroom; cases of 12 to 36 rolls; "tork toilet paper dispenser" has measured demand. T2 and T26 pages now carry key and part numbers | Tork marks the Twin T26 as ending soon, so that page has a limited life unless a successor appears |
+| 5 | S4 soap dispensers and the S4 refills page | Eleven refills, six bottles to a case; slower turnover than paper, but soap rides along with a paper order | No verified Amazon listings |
+| 6 | Xpress multifold wall and countertop | Folded towels sell by the case to offices; eleven compatible towels on the wall model, cases of 12 or 16 packs | Several towels share a name on Tork's site, so listings must be matched by article number and pack count |
+| 7 | Dispenser keys | Measured demand (320 a month) and a long autocomplete tail. The page can now name the part: Tork key 200260, plus lock part numbers | A key is a one-item, low-value purchase; whether Amazon carries 200260 is unchecked |
+| 8 | Centerfeed M2, system codes | Supporting pages; small demand. The M2 page now has the 1-ply tension fix and part numbers | None |
 
 ## What would raise cart value most, in order
 
@@ -57,6 +60,7 @@ Autocomplete shows people type these; it does not show how many.
 3. On each model page, keep the cross-category prompt ("check the other dispensers on the
    wall") above the fold of the restock section; it is what turns a one-case visit into a
    store-room order.
-4. Resolve the key part number. It does not add much cart value by itself, but the key
-   visitor often needs refills as well and currently leaves without an answer.
+4. Check whether Amazon carries Tork key 200260 and the AC adapter 351004. Neither adds
+   much cart value alone, but the visitor who needs one usually needs refills as well,
+   and the page can now name the part.
 5. Record prices only if they can be kept current; otherwise leave them out, as now.

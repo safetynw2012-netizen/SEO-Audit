@@ -1,0 +1,26 @@
+{
+ "id": "tork:manual:571600-571608-foam-skincare-auto-dispenser-manual",
+ "kind": "manual",
+ "brand": "Tork",
+ "url": "https://tork-images.essity.com/images-c5/351/189351/original/571600-571608-foam-skincare-auto-dispenser-manual.pdf",
+ "fetched_at": "2026-12-23T01:57:02.069Z",
+ "http_status": 200,
+ "bytes": 658942,
+ "sha256": "4927f756a5d87030f1cfaeb70188b0ddb14dc0529240047049cfa69e97521030",
+ "pages": 8,
+ "words_in_text_layer": 16,
+ "linked_from": [
+  {
+   "sku": "571608",
+   "type": "Mounting Instructions",
+   "product_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571608"
+  },
+  {
+   "sku": "571600",
+   "type": "Mounting Instructions",
+   "product_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571600"
+  }
+ ],
+ "title": "571600-571608-foam-skincare-auto-dispenser-manual",
+ "text": "www.torkusa.com\n\f\f\f\f\f\f\fManufactured by Essity\nProfessional Hygiene North\nAmerica LLC Philadelphia,\nPA 19104\nwww.torkusa.com\nMade in China\n\f"
+}

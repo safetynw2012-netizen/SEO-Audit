@@ -1,9 +1,9 @@
 // Data check on its own (the build runs the same rules and refuses to continue on any error).
-import { loadDb, productionBlockers } from './lib.mjs';
+import { loadDb, productionBlockers, sourceErrors } from './lib.mjs';
 import { validateData } from '../src/lib/validate.mjs';
 
 const db = loadDb();
-const errors = validateData(db);
+const errors = [...validateData(db), ...sourceErrors(db)];
 if (errors.length) {
   console.error(`${errors.length} data error(s):`);
   for (const e of errors) console.error('  - ' + e);

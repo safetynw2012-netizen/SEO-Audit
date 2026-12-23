@@ -38,7 +38,7 @@
     "short": "Tork Matic Automatic roll towel dispenser",
     "title": "Tork Matic Automatic 5511284 / 5511204: Refills, Batteries",
     "h1": "Tork Matic Automatic Hand Towel Roll Dispenser (5511284, 5511204): Refills and Batteries",
-    "description": "Refills Tork lists for the sensor-operated Matic Automatic 5511284 and 5511204, plus battery details, the AC adapter part number and feed fixes.",
+    "description": "Refills Tork lists for the sensor-operated Matic Automatic 5511284 and 5511204, plus battery type and life, the AC adapter part number and opening steps.",
     "question": "Which rolls fit the sensor-operated Tork Matic, and what does it need to keep running?",
     "crumb": "Tork Matic Automatic roll towel dispenser"
   },
@@ -68,7 +68,7 @@
     "short": "Tork PeakServe Automatic towel dispenser",
     "title": "Tork PeakServe Automatic 552548 / 552540: Refills, Power",
     "h1": "Tork PeakServe Automatic Hand Towel Dispenser (552548, 552540): Refills and Power",
-    "description": "Refills Tork lists for the PeakServe Automatic 552548 and 552540, its battery-life figure, the AC adapter part number and how to open it safely.",
+    "description": "Refills Tork lists for the PeakServe Automatic 552548 and 552540, its battery type and life, what the red light means and the AC adapter part number.",
     "question": "Which towels fit the PeakServe Automatic, and can it run from a wall plug?",
     "crumb": "Tork PeakServe Automatic towel dispenser"
   },
@@ -97,7 +97,7 @@
     "short": "Tork Xpress Countertop towel dispenser",
     "title": "Tork Xpress Countertop 302028 / 302030 / 302020 Refills",
     "h1": "Tork Xpress Countertop Multifold Hand Towel Dispenser (302028, 302030, 302020): Refills",
-    "description": "Towels Tork lists for each Xpress Countertop dispenser 302028, 302030 and 302020. The lists differ between versions, so check your article number.",
+    "description": "Towels Tork lists for the Xpress Countertop dispenser 302028, 302030 and 302020, with pack and case sizes, and the fix for a dislodged spring.",
     "question": "Which folded towels fit the Tork Xpress Countertop dispenser on your counter?",
     "crumb": "Tork Xpress Countertop towel dispenser"
   },
@@ -139,8 +139,8 @@
     "short": "Tork Centerfeed towel dispenser M2",
     "title": "Tork Centerfeed 559028A / 559020A: Rolls That Fit",
     "h1": "Tork Centerfeed Towel Dispenser M2 (559028A, 559020A): Refills and Loading",
-    "description": "Centerfeed rolls Tork lists for dispensers 559028A and 559020A, with roll length, sheets and case size, and the steps to load a new roll.",
-    "question": "Which centerfeed rolls fit the Tork M2 dispenser, and how do you load one?",
+    "description": "Centerfeed rolls Tork lists for dispensers 559028A and 559020A, with case sizes, loading steps, the adjustment for 1-ply towels and part numbers.",
+    "question": "Which centerfeed rolls fit the Tork M2 dispenser, and why will the towel not tear?",
     "crumb": "Tork Centerfeed towel dispenser M2"
   },
   {
@@ -166,8 +166,8 @@
     ],
     "short": "Tork Twin toilet paper dispenser T26",
     "title": "Tork Twin Toilet Paper Dispenser 555628 / 555620: Refill",
-    "h1": "Tork Twin Toilet Paper Dispenser T26 (555628, 555620): Refill, Opening and Care",
-    "description": "The bath tissue roll Tork lists for the Twin dispenser 555628 and 555620, its case size, the older 555628A it replaces, and opening and cleaning steps.",
+    "h1": "Tork Twin Toilet Paper Dispenser T26 (555628, 555620): Refill, Key and Parts",
+    "description": "The bath tissue roll Tork lists for the Twin dispenser 555628 and 555620, its case size, lock and hood part numbers, and the notice that the model is ending.",
     "question": "Which toilet paper roll fits the Tork Twin T26 dispenser?",
     "crumb": "Tork Twin toilet paper dispenser T26"
   },
@@ -179,10 +179,10 @@
       "tork-555020a"
     ],
     "short": "Tork Mini Jumbo toilet paper dispenser T2",
-    "title": "Tork Mini Jumbo Dispenser 555028A / 555020A: Roll That Fits",
-    "h1": "Tork Mini Jumbo Toilet Paper Roll Dispenser T2 (555028A, 555020A): Refill and Opening",
-    "description": "The mini jumbo bath tissue roll Tork lists for dispensers 555028A and 555020A, with roll length, diameter and case size, plus opening and care steps.",
-    "question": "Which jumbo roll fits the Tork Mini Jumbo T2 dispenser, and how big is it?",
+    "title": "Tork Mini Jumbo Dispenser 555028A / 555020A: Rolls That Fit",
+    "h1": "Tork Mini Jumbo Toilet Paper Roll Dispenser T2 (555028A, 555020A): Refills and Key",
+    "description": "The three mini jumbo rolls Tork lists for dispensers 555028A and 555020A, with roll length and case size, the key part number and the mounting height.",
+    "question": "Which jumbo rolls fit the Tork Mini Jumbo T2 dispenser, and which key opens it?",
     "crumb": "Tork Mini Jumbo toilet paper dispenser T2"
   },
   {
@@ -191,6 +191,7 @@
     "refills": [
       "tork-290088",
       "tork-290089",
+      "tork-290092a",
       "tork-290094",
       "tork-290095",
       "tork-290096"
@@ -198,8 +199,8 @@
     "title": "Tork Matic Paper Towel Rolls Compared: 290088 to 290096",
     "h1": "Tork Matic hand towel rolls compared",
     "crumb": "Matic towel rolls",
-    "description": "Five Tork Matic roll towel refills side by side: feet and towels per roll, ply, rolls per case, and the dispensers Tork lists each one for.",
-    "question": "Five Matic rolls look alike on the shelf. Here is how they differ and which dispensers Tork lists each one for."
+    "description": "Six Tork Matic roll towel refills side by side: feet per roll, ply, rolls per case, and the dispensers Tork lists each one for.",
+    "question": "Six Matic rolls look alike on the shelf. Here is how they differ and which dispensers Tork lists each one for."
   },
   {
     "path": "/tork/s4-soap-and-sanitizer-refills/",
@@ -209,6 +210,8 @@
       "tork-401815",
       "tork-401813",
       "tork-401800",
+      "tork-401804",
+      "tork-401801",
       "tork-400020",
       "tork-400031",
       "tork-400032",
@@ -238,11 +241,11 @@
   {
     "path": "/tork/dispenser-keys/",
     "type": "keys",
-    "title": "Tork Dispenser Keys: Opening a Locked Tork Dispenser",
+    "title": "Tork Dispenser Key 200260: Opening a Locked Dispenser",
     "h1": "Tork dispenser keys and opening a locked dispenser",
     "crumb": "Keys and locks",
-    "description": "What Tork says to do when a dispenser key is lost, the two ways its towel dispensers open, and which way the key turns on towel, soap and tissue units.",
-    "question": "The key is missing and the dispenser is empty. What does Tork say to do?"
+    "description": "The Tork key part number from its service manuals (200260), what Tork says to do when a key is lost, and which way the key turns on each dispenser type.",
+    "question": "The key is missing and the dispenser is empty. What does Tork say to do, and which key do you order?"
   },
   {
     "path": "/tork/system-codes/",
