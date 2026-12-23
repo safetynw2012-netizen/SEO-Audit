@@ -1,0 +1,186 @@
+{
+ "id": "tork:product:555620",
+ "kind": "product",
+ "brand": "Tork",
+ "sku": "555620",
+ "url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/other-toilet-paper-and-system-dispensers/555620",
+ "final_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/other-toilet-paper-and-system-dispensers/555620",
+ "fetched_at": "2026-12-23T01:55:36.801Z",
+ "http_status": 200,
+ "bytes": 703821,
+ "sha256": "34ecb8eb63676ef136988eaaeb2a06f466e2faef0d4f04058dc41a9e1caacb69",
+ "title": "Tork Twin Toilet Paper Roll Dispenser White T26",
+ "record": {
+  "productSku": "555620",
+  "productName": "Tork Twin Toilet Paper Roll Dispenser White T26",
+  "productType": "Dispenser",
+  "brand": "Tork",
+  "category": "Toilet paper",
+  "subCategory": "Other Toilet Paper Systems",
+  "variants": [
+   "555620",
+   "555628"
+  ],
+  "successorProductIds": null,
+  "replacingProductIds": [
+   "555620A"
+  ],
+  "isDiscontinued": false,
+  "productStatus": "soon_to_be_discontinued",
+  "localStatus": "ZR",
+  "validFrom": "2012-09-29T22:00:00Z",
+  "description": "Tork High Capacity Bath Tissue Dispenser in Elevation Design is ideal for medium to high traffic washrooms. It holds 60 % more tissue than conventional bath tissue dispensers and therefore ensures that toilet paper is always available. Tork Elevation dispensers have a functional, modern design, that makes a lasting impression on your guests.",
+  "uniqueSellingPoints": [
+   "Automatic roll shift that makes it easy for guests to access the new roll",
+   "Compact and space saving design that fits smaller washrooms"
+  ],
+  "references": [],
+  "systemName": "T26 - High-Capacity plugged core toilet paper system",
+  "systemCode": "T26",
+  "quality": "Universal",
+  "designLine": "Elevation",
+  "dispenserType": "Manual",
+  "dispenserPlacement": [
+   "Wall"
+  ],
+  "dispenserSize": "High Capacity",
+  "compatibleProducts": [
+   "110292A"
+  ],
+  "coN_Pieces": 1,
+  "coN_PackagingMaterial": "Box",
+  "trP_Pieces": 1,
+  "trP_CON": 1,
+  "trP_Pieces_formatted": "1 (1 CON)",
+  "trP_PackagingMaterial": "Carton",
+  "paL_TRP": 266,
+  "productPDPURL": "product/toilet-paper/dispensers/other-toilet-paper-and-system-dispensers/555620",
+  "formattedAttribute": "Manual, White",
+  "color": [
+   "White"
+  ],
+  "systems": [
+   {
+    "code": "T26",
+    "name": "T26 - High-Capacity plugged core toilet paper system"
+   }
+  ],
+  "keyBenefits": [
+   {
+    "short": "High traffic",
+    "long": "Suitable for high traffic areas such as airports and sports arenas"
+   },
+   {
+    "short": "Lockable",
+    "long": "Versatile lock mechanism helps control misuse"
+   },
+   {
+    "short": "ADA compliant",
+    "long": "Adheres to Americans with Disabilities Act (ADA) standards and regulations"
+   },
+   {
+    "short": "Free flow dispensing",
+    "long": "Use as much as needed for the task with free flow dispensing."
+   }
+  ],
+  "specialDemands": [
+   {
+    "code": "ADA compliant",
+    "description": "Meets the accessibility requirements of the U.S. Americans with Disabilities Act (ADA), helping ensure the dispenser can be used by people with a wide range of abilities."
+   }
+  ],
+  "productDataAttributes": [
+   {
+    "name": "System",
+    "value": "T26 - High-Capacity plugged core toilet paper system"
+   },
+   {
+    "name": "Quality",
+    "value": "Universal"
+   },
+   {
+    "name": "Height",
+    "value": "14.20 in"
+   },
+   {
+    "name": "Width",
+    "value": "6.30 in"
+   },
+   {
+    "name": "Depth",
+    "value": "6.46 in"
+   },
+   {
+    "name": "Material",
+    "value": "Plastic"
+   },
+   {
+    "name": "Color",
+    "value": "White"
+   }
+  ],
+  "attributes": [
+   {
+    "code": "roll-net-weight",
+    "name": "Roll/Piece Net Weight",
+    "unit": "lb",
+    "value": "2.5"
+   },
+   {
+    "code": "kind-of-material",
+    "name": "Dispenser Material",
+    "unit": null,
+    "value": "Plastic"
+   },
+   {
+    "code": "product-size",
+    "name": "Size",
+    "unit": null,
+    "value": "High Capacity"
+   },
+   {
+    "code": "dispenser-placement",
+    "name": "Dispenser Placement",
+    "unit": null,
+    "value": "Wall"
+   },
+   {
+    "code": "dispenser-type",
+    "name": "Dispenser Type",
+    "unit": null,
+    "value": "Manual"
+   },
+   {
+    "code": "length-without-packaging",
+    "name": "Product length/depth (without packaging)",
+    "unit": "in",
+    "value": "6.46"
+   },
+   {
+    "code": "width-without-packaging",
+    "name": "Product width (without packaging)",
+    "unit": "in",
+    "value": "6.3"
+   },
+   {
+    "code": "height-without-packaging",
+    "name": "Product height (without packaging)",
+    "unit": "in",
+    "value": "14.2"
+   }
+  ],
+  "productDocuments": [
+   {
+    "type": "Mounting Instructions",
+    "url": "https://tork-images.essity.com/images-c5/222/189222/original/555620-555628-elevation-t26-high-capacity-tissue-dispenser-manual.pdf"
+   }
+  ],
+  "downloads": [
+   {
+    "title": "MOUNTING INSTRUCTIONS VIDEO",
+    "url": "https://youtu.be/71ziaJIfWws"
+   }
+  ]
+ },
+ "page_text": "Back\nHome\n/\nToilet paper\n/\nDispensers\n/\nOther toilet paper & systems dispensers\n/\nTork Twin Toilet Paper Roll Dispenser White T26\nThis product will be discontinued soon. Available while supplies last.\n1 / 8\n1 of 8\n555620\nTork Twin Toilet Paper Roll Dispenser White T26\nColor\n+ More\nDesign Line\nElevation\nDispenser Size\nHigh Capacity\nSub Category\nOther Toilet Paper Systems\nDownload data sheet\nCertified by\nLearn more\nADA compliant\nKey benefits\nDescription\nSpecs\nDelivery\nResources\nReviews\nKey benefits\nHigh traffic\nSuitable for high traffic areas such as airports and sports arenas\nLockable\nVersatile lock mechanism helps control misuse\nADA compliant\nAdheres to Americans with Disabilities Act (ADA) standards and regulations\nFree flow dispensing\nUse as much as needed for the task with free flow dispensing.\nDescription\nTork High Capacity Bath Tissue Dispenser in Elevation Design is ideal for medium to high traffic washrooms. It holds 60 % more tissue than conventional bath tissue dispensers and therefore ensures that toilet paper is always available. Tork Elevation dispensers have a functional, modern design, that makes a lasting impression on your guests.\nAutomatic roll shift that makes it easy for guests to access the new roll\nCompact and space saving design that fits smaller washrooms\nWorks with\n110292A\nTork Advanced High Capacity Bath Tissue Roll\nProduct specifications\nSystem\nT26 - High-Capacity plugged core toilet paper system\nQuality\nUniversal\nHeight\n14.20 in\nWidth\n6.30 in\nDepth\n6.46 in\nMaterial\nPlastic\nColor\nWhite\nDelivery details\nConsumer units (CON)\nTransport Units (TRP)\nPallet (PAL)\nEAN\n10073286624960\n10073286624960\n7322540845532\nPackage material\nBox\nCarton\n-\nUnits\n1\n1 (1 CON)\n266(266 TRP)\nGross weight\n2.50 lb\n3.04 lb\n807.51 lb\nHeight\n14.21 in\n6.89 in\n96.25 in\nLength\n6.30 in\n14.88 in\n46.38 in\nWidth\n6.46 in\n6.61 in\n41.38 in\nNet weight\n2.50 lb\n2.50 lb\n665.01 lb\nVolume\n0.33 ft3\n0.39 ft3\n106.88 ft3\nLayer per Pallet\n-\n-\n14\nTransport Units per Layer\n-\n-\n19\nConsumer units (CON)\nEAN\n10073286624960\nPackage material\nBox\nUnits\n1\nGross weight\n2.50 lb\nHeight\n14.21 in\nLength\n6.30 in\nWidth\n6.46 in\nNet weight\n2.50 lb\nVolume\n0.33 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nTransport Units (TRP)\nEAN\n10073286624960\nPackage material\nCarton\nUnits\n1 (1 CON)\nGross weight\n3.04 lb\nHeight\n6.89 in\nLength\n14.88 in\nWidth\n6.61 in\nNet weight\n2.50 lb\nVolume\n0.39 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nPallet (PAL)\nEAN\n7322540845532\nPackage material\n-\nUnits\n266(266 TRP)\nGross weight\n807.51 lb\nHeight\n96.25 in\nLength\n46.38 in\nWidth\n41.38 in\nNet weight\n665.01 lb\nVolume\n106.88 ft3\nLayer per Pallet\n14\nTransport Units per Layer\n19\nResources\nReviews"
+}

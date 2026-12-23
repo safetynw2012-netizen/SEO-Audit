@@ -1,0 +1,20 @@
+{
+  "name": "facilityreference",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "FacilityReference.com static site: dispenser and refill compatibility reference (local preview build).",
+  "scripts": {
+    "fetch:sources": "node scripts/fetch-sources.mjs",
+    "seed": "node scripts/seed-data.mjs",
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs && node --test --test-reporter=spec tests/*.test.mjs",
+    "test:browser": "node scripts/browser-check.mjs",
+    "preview": "node scripts/serve.mjs",
+    "screenshots": "node scripts/screenshots.mjs",
+    "deliverables": "node scripts/deliverables.mjs",
+    "package": "node scripts/package.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

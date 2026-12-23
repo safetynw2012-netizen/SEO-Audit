@@ -1,0 +1,26 @@
+{
+ "id": "tork:manual:5510202-5510282-dispenser-mounting-template",
+ "kind": "manual",
+ "brand": "Tork",
+ "url": "https://tork-images.essity.com/images-c5/659/362659/original/5510202-5510282-dispenser-mounting-template.pdf",
+ "fetched_at": "2026-12-23T01:57:10.171Z",
+ "http_status": 200,
+ "bytes": 180957,
+ "sha256": "6448f5d4df0b991833b22cfde9daa8d18f616cc761b67dd7fc2675e7e2ed56bf",
+ "pages": 1,
+ "words_in_text_layer": 3,
+ "linked_from": [
+  {
+   "sku": "5510282",
+   "type": "Drilling Template",
+   "product_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5510282"
+  },
+  {
+   "sku": "5510202",
+   "type": "Drilling Template",
+   "product_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5510202"
+  }
+ ],
+ "title": "5510202-5510282-dispenser-mounting-template",
+ "text": "Made in USA\n\f"
+}

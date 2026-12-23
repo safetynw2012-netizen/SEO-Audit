@@ -1,0 +1,179 @@
+{
+ "id": "tork:product:5511204",
+ "kind": "product",
+ "brand": "Tork",
+ "sku": "5511204",
+ "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5511204",
+ "final_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5511204",
+ "fetched_at": "2026-12-23T01:55:08.992Z",
+ "http_status": 200,
+ "bytes": 714646,
+ "sha256": "a569130f2926e718623c0414c628078b9b6833a814af0fdc4223aee68331a7b5",
+ "title": "Tork Matic® Automatic Hand Towel Roll Dispenser - White",
+ "record": {
+  "productSku": "5511204",
+  "productName": "Tork Matic® Automatic Hand Towel Roll Dispenser - White",
+  "productType": "Dispenser",
+  "brand": "Tork",
+  "category": "Paper towels",
+  "subCategory": "Roll towel",
+  "variants": [
+   "5511204",
+   "5511284"
+  ],
+  "successorProductIds": null,
+  "replacingProductIds": null,
+  "isDiscontinued": false,
+  "productStatus": "",
+  "localStatus": "ZA",
+  "validFrom": "2025-06-11T22:00:00Z",
+  "description": "The Tork Matic® Automatic Hand Towel Roll Dispenser in Elevation Design gives your guests the ultimate no-touch hand drying experience. Tork Elevation dispensers have a functional, modern design, that makes a lasting impression on your guests.",
+  "uniqueSellingPoints": [
+   "Dispenses more than 220,000 hand towels per battery set*",
+   "One set of batteries lasts up 6 years**",
+   "Simplify maintenance – with 99.99% jam-free*** dispensing"
+  ],
+  "references": [
+   "* Tested using refill 290095, 25 cm sheet length , Duracell MN1300DBK 1.5V alkaline batteries",
+   "** Using refill 290095, 9.84 inch sheet length, Duracell MN1300DBK 1.5V alkaline batteries, dispensing 18 rolls 900 feet per year",
+   "*** Used with Tork Refill Articles 290088, 290089  290095"
+  ],
+  "systemName": "H1 - Hand Towel Roll System",
+  "systemCode": "H1",
+  "quality": "Universal",
+  "designLine": "Elevation",
+  "dispenserType": "Manual",
+  "dispenserPlacement": [
+   "Wall"
+  ],
+  "dispenserSize": "Medium",
+  "compatibleProducts": [
+   "290089",
+   "290088",
+   "290095",
+   "290096",
+   "290092A",
+   "290094"
+  ],
+  "coN_Pieces": 1,
+  "coN_PackagingMaterial": "Box",
+  "trP_Pieces": 1,
+  "trP_CON": 1,
+  "trP_Pieces_formatted": "1 (1 CON)",
+  "trP_PackagingMaterial": "Carton",
+  "paL_TRP": 36,
+  "productPDPURL": "product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5511204",
+  "formattedAttribute": "Manual, White",
+  "color": [
+   "White"
+  ],
+  "systems": [
+   {
+    "code": "H1",
+    "name": "H1 - Hand Towel Roll System"
+   }
+  ],
+  "keyBenefits": [
+   {
+    "short": "Sensor",
+    "long": "Sensor dispensing gives your guests the ultimate no-touch experience"
+   },
+   {
+    "short": "Refill indicator",
+    "long": "Easy to use and maintain, this dispenser comes with a refill indicator and a viewing window"
+   },
+   {
+    "short": "ADA compliant",
+    "long": "Adheres to Americans with Disabilities Act (ADA) standards and regulations"
+   },
+   {
+    "short": "Tork Vision Cleaning enabled",
+    "long": "Make restroom maintenance easy and efficient with real-time data from Tork Vision Cleaning."
+   }
+  ],
+  "specialDemands": [],
+  "productDataAttributes": [
+   {
+    "name": "System",
+    "value": "H1 - Hand Towel Roll System"
+   },
+   {
+    "name": "Quality",
+    "value": "Universal"
+   },
+   {
+    "name": "Height",
+    "value": "16.14 in"
+   },
+   {
+    "name": "Width",
+    "value": "9.84 in"
+   },
+   {
+    "name": "Depth",
+    "value": "15.35 in"
+   },
+   {
+    "name": "Material",
+    "value": "Plastic"
+   },
+   {
+    "name": "Color",
+    "value": "White"
+   }
+  ],
+  "attributes": [
+   {
+    "code": "roll-net-weight",
+    "name": "Roll/Piece Net Weight",
+    "unit": "lb",
+    "value": "8.04687"
+   },
+   {
+    "code": "kind-of-material",
+    "name": "Dispenser Material",
+    "unit": null,
+    "value": "Plastic"
+   },
+   {
+    "code": "product-size",
+    "name": "Size",
+    "unit": null,
+    "value": "Medium"
+   },
+   {
+    "code": "dispenser-placement",
+    "name": "Dispenser Placement",
+    "unit": null,
+    "value": "Wall"
+   },
+   {
+    "code": "dispenser-type",
+    "name": "Dispenser Type",
+    "unit": null,
+    "value": "Manual"
+   },
+   {
+    "code": "length-without-packaging",
+    "name": "Product length/depth (without packaging)",
+    "unit": "in",
+    "value": "15.35"
+   },
+   {
+    "code": "width-without-packaging",
+    "name": "Product width (without packaging)",
+    "unit": "in",
+    "value": "9.84"
+   },
+   {
+    "code": "height-without-packaging",
+    "name": "Product height (without packaging)",
+    "unit": "in",
+    "value": "16.14"
+   }
+  ],
+  "productDocuments": [],
+  "downloads": []
+ },
+ "page_text": "Back\nHome\n/\nPaper hand towels\n/\nDispensers\n/\nHand Towel roll dispensers\n/\nTork Matic® Automatic Hand Towel Roll Dispenser - White\n1 / 3\n1 of 3\n5511204\nTork Matic\n®\nAutomatic Hand Towel Roll Dispenser - White\nColor\n+ More\nDesign Line\nElevation\nDispenser Type\nManual\nSub Category\nRoll towel\nDownload data sheet\nKey benefits\nDescription\nSpecs\nDelivery\nResources\nReviews\nKey benefits\nSensor\nSensor dispensing gives your guests the ultimate no-touch experience\nRefill indicator\nEasy to use and maintain, this dispenser comes with a refill indicator and a viewing window\nADA compliant\nAdheres to Americans with Disabilities Act (ADA) standards and regulations\nTork Vision Cleaning enabled\nMake restroom maintenance easy and efficient with real-time data from Tork Vision Cleaning.\nDescription\nThe Tork Matic® Automatic Hand Towel Roll Dispenser in Elevation Design gives your guests the ultimate no-touch hand drying experience. Tork Elevation dispensers have a functional, modern design, that makes a lasting impression on your guests.\nDisclaimers\nDispenses more than 220,000 hand towels per battery set*\nOne set of batteries lasts up 6 years**\nSimplify maintenance – with 99.99% jam-free*** dispensing\nWorks with\n290088\nTork Universal Matic® Hand Towel Roll, 1-Py\n290089\nTork Universal Matic® Hand Towel Roll, 1-Ply\n290092A\nTork Advanced Matic® Hand Towel Roll, 2-Ply\n290094\nTork Premium Extra Soft Matic® Hand Towel Roll\n290095\nTork Advanced Soft Matic® Hand Towel Roll, 1-Ply\n290096\nTork Premium Soft Matic® Hand Towel Roll, 2-Ply\nProduct specifications\nSystem\nH1 - Hand Towel Roll System\nQuality\nUniversal\nHeight\n16.14 in\nWidth\n9.84 in\nDepth\n15.35 in\nMaterial\nPlastic\nColor\nWhite\nDelivery details\nConsumer units (CON)\nTransport Units (TRP)\nPallet (PAL)\nEAN\n10073286668858\n10073286668858\n7322542432921\nPackage material\nBox\nCarton\n-\nUnits\n1\n1 (1 CON)\n36(36 TRP)\nGross weight\n9.35 lb\n9.35 lb\n336.75 lb\nHeight\n16.14 in\n16.14 in\n48.42 in\nLength\n9.84 in\n15.35 in\n46.55 in\nWidth\n15.35 in\n9.84 in\n39.86 in\nNet weight\n8.05 lb\n8.05 lb\n289.69 lb\nVolume\n1.41 ft3\n1.41 ft3\n51.99 ft3\nLayer per Pallet\n-\n-\n3\nTransport Units per Layer\n-\n-\n12\nConsumer units (CON)\nEAN\n10073286668858\nPackage material\nBox\nUnits\n1\nGross weight\n9.35 lb\nHeight\n16.14 in\nLength\n9.84 in\nWidth\n15.35 in\nNet weight\n8.05 lb\nVolume\n1.41 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nTransport Units (TRP)\nEAN\n10073286668858\nPackage material\nCarton\nUnits\n1 (1 CON)\nGross weight\n9.35 lb\nHeight\n16.14 in\nLength\n15.35 in\nWidth\n9.84 in\nNet weight\n8.05 lb\nVolume\n1.41 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nPallet (PAL)\nEAN\n7322542432921\nPackage material\n-\nUnits\n36(36 TRP)\nGross weight\n336.75 lb\nHeight\n48.42 in\nLength\n46.55 in\nWidth\n39.86 in\nNet weight\n289.69 lb\nVolume\n51.99 ft3\nLayer per Pallet\n3\nTransport Units per Layer\n12\nResources\nReviews\nDisclaimers"
+}

@@ -1,0 +1,242 @@
+{
+  "brand": "San Jamar (now a CFS Brands brand)",
+  "manufacturer_domains": [
+    "sanjamar.com (search results title its home page 'CFS Brands Homepage'; indexed URLs are site-search pages such as https://www.sanjamar.com/?s=t950tbk and https://sanjamar.com/products)",
+    "cfsbrands.com (per-SKU product pages at https://www.cfsbrands.com/product/<SKU>)",
+    "thewalkin.cfsbrands.com (public asset library that hosts PDF data sheets)"
+  ],
+  "documentation": {
+    "a_refill_compatibility": {
+      "status": "partial",
+      "url": "https://www.cfsbrands.com/product/T1400TBK",
+      "example": "No refill SKU list found. Product pages state fit by dimension only. T1400TBK page: 'Stores a standard 8\" roll towel or up to 4\" diameter core roll towel', dispenses 8, 12 or 16 inch lengths. R2000TBK page title: 'Classic Single 9\" Jumbo Bath Tissue Dispenser, Black Pearl, 3.25\" core', described as universal, holding any brand or quality of 9\" jumbo bath tissue (https://www.cfsbrands.com/product/R2000TBK). SF970SS page: 'Universal Compatibility - Dispenses bulk foaming hand soaps and sanitizers from any brand', about .5 mL per pump (https://www.cfsbrands.com/product/SF970SS). T950TBK title says 'All Core Sizes' (https://www.cfsbrands.com/product/T950TBK). No named third-party paper products found on manufacturer pages."
+    },
+    "b_key_part_numbers": {
+      "status": "partial",
+      "url": "https://www.cfsbrands.com/product/T1790TBK",
+      "example": "Manufacturer catalog lists N16 as 'WAFFLE KEY FOR OCEANS DISPENSERS' and shows N16 under 'Recommended Items' on the T1790TBK and T1400TBK product pages. No manufacturer fitment chart found. Model lists come from distributors: Zoro lists N16 for R2000, R4000, R4500, R6500, R3000, R3600, T1790 (https://www.zoro.com/san-jamar-key-for-tissue-dispenser-r2000r4000r4500-r6500r3000r3600t1790-san-n16/i/G4071731/); metal key N13EZ for T800, T1905, T1900, T1950, T1800, R1500 (https://www.ontimesupplies.com/sjmn13ez-key-for-metal-toilet-tissue-dispensers-t800-t1905-t1900-t1950-t1800-r1500.html)."
+    },
+    "c_battery_type_quantity": {
+      "status": "yes",
+      "url": "https://www.cfsbrands.com/product/T1400TBK",
+      "example": "T1400TBK and T1400REBK product pages: 'Touchless self-adjusting sensing field utilizes 4 D cell batteries'. Tear-N-Dry Essence instruction sheet (manufacturer document, seen only on third-party hosts): 4 D-cell alkaline batteries or optional 101320 A/C adapter; no rechargeable or NiCad cells (https://images.thdstatic.com/catalog/pdfImages/3c/3c85bf9f-0557-4933-a9f8-c21ad3400c00.pdf). T7400TBK Simplicity Essence page: mechanical, no batteries (https://www.cfsbrands.com/product/T7400TBK)."
+    },
+    "d_indicator_light_meanings": {
+      "status": "partial",
+      "url": "https://www.webstaurantstore.com/documents/pdf/smart_system_installation_instructions.pdf",
+      "example": "Not found on manufacturer domains. San Jamar instruction sheets hosted by distributors state: Smart System with IQ Sensor mode LED is green for Towel Out mode and yellow for Sensor mode, and rapid red/green flashing indicates re-calibration; Tear-N-Dry Essence sheet says a flashing red indicator light means batteries need replacing (https://images.thdstatic.com/catalog/pdfImages/3c/3c85bf9f-0557-4933-a9f8-c21ad3400c00.pdf). Search snippet noted part of the Smart System LED text was hard to read."
+    },
+    "e_troubleshooting": {
+      "status": "partial",
+      "url": "https://images.thdstatic.com/catalog/pdfImages/3c/3c85bf9f-0557-4933-a9f8-c21ad3400c00.pdf",
+      "example": "Not found on manufacturer domains. Tear-N-Dry Essence instruction sheet (third-party host) gives a short sequence: open and close the cover; remove and reinsert batteries; replace with new batteries; then call San Jamar Customer Care 1-800-248-9826. No error-code table found."
+    },
+    "f_opening_loading": {
+      "status": "partial",
+      "url": "https://www.webstaurantstore.com/documents/pdf/101838_elementinstruction.pdf",
+      "example": "Not found on manufacturer domains via search. San Jamar Element lever roll instruction sheet (distributor host): open cover, insert roll, pull paper down so it hangs off the back of the roll, pinch between rollers, activate lever to feed, close cover. Tear-N-Dry Essence sheet: after loading paper and power, close the cover and one towel dispenses."
+    },
+    "g_installation_mounting": {
+      "status": "partial",
+      "url": "https://thewalkin.cfsbrands.com/m/94e5cd88d9350139/original/R4000-Twin-9in-JBT-Tissue-Dispensr-TDS-F.pdf",
+      "example": "Manufacturer technical data sheets give overall dimensions and 'Wall mounted' (R4000 Twin 9\" JBT: 11.83\" H x 19.29\" W x 5.51\" D). No mounting heights or templates found. The Smart System installation sheet says mounting instructions are on a separate mounting instruction sheet, which was not found (https://www.webstaurantstore.com/documents/pdf/smart_system_installation_instructions.pdf)."
+    },
+    "h_manual_pdfs": {
+      "status": "partial",
+      "url": "https://thewalkin.cfsbrands.com/m/982ee4eb14f48128/original/Oceans-Family-SS-Z060921E_RevA-HR-pdf.pdf",
+      "example": "Public, indexed PDFs on the manufacturer asset host are data sheets and family sell sheets (Oceans family sheet; R4000 technical data sheet). Instruction sheets and manuals were found only on distributor and manual-aggregator hosts (webstaurantstore.com/documents, images.thdstatic.com, cdn.restaurantsupply.com/pdf/1/0/2/102289RevC_Smart_Essence.pdf, manualshive.com, manuals.online, manuals.plus)."
+    },
+    "i_parts_lists": {
+      "status": "not found",
+      "url": "https://www.wasserstrom.com/restaurant-supplies-equipment/san-jamar-replacement-parts",
+      "example": "No manufacturer parts list found. Only individual accessories surfaced: keys N16 and N13EZ, and A/C adapter 101320 named in the Tear-N-Dry Essence sheet. Distributor Wasserstrom has a San Jamar replacement parts page (gaskets, towel dispenser keys, napkin dispenser face plates). Parts Town lists whole dispensers as part numbers (https://www.partstown.com/san-jamar/sjt8000tbk)."
+    },
+    "j_discontinued_successors": {
+      "status": "not found",
+      "url": "https://www.lalema.com/product/t1400-smart-system-electronic-roll-towel-dispenser-20230/specs",
+      "example": "Nothing found on manufacturer domains. Distributor statements only: Lalema marks a T1400 Smart System listing as replaced by T1390TBK; RestaurantSupply marks T1300TBL as discontinued with no successor named (https://restaurantsupply.com/san-jamar-t1300tbl-tear-n-dry-classic-touchless-towel-dispenser-arctic-blue); WebstaurantStore says T1470SS is no longer available. T1400TBK is still listed in stock on cfsbrands.com, so the distributor statements are not manufacturer confirmation."
+    }
+  },
+  "documentation_notes": "All facts are from search-result snippets; page fetch failed for every host tried (www.sanjamar.com and www.webstaurantstore.com are outside this session's allowed network domains), so no page was opened and nothing here was checked against the full document. San Jamar is now sold through CFS Brands: cfsbrands.com/product/<SKU> pages are indexed and carry feature bullets (roll size, battery count, price, Recommended Items). The asset host thewalkin.cfsbrands.com serves public PDFs but only two were surfaced by search. No search result showed an instruction sheet, key fitment chart, parts list or discontinuation notice on a manufacturer domain. Specs conflict between sources: T1470 roll diameter is 8\" on the spec sheet and 8.5\" on retailer listings. The Oceans family sheet lists, for the roll towel models (T1490, T1390, T8490, T7090), one 8\" (203 mm) roll plus a stub roll with 1 1/2\" (38 mm) core, and for the Oceans soap dispenser S890TBK/S890TBL an 800 ml capacity that 'can dispense some 1000 ml bags'; the snippet layout was jumbled so model-to-spec matching is unconfirmed. R4000TBK/R4000TBL data sheet: two 9\" JBT rolls, 3.25\" core, lock closure.",
+  "models": [
+    {
+      "model": "T1400TBK (also T1400TBL, T1400REBK ecoLogic)",
+      "name": "Classic Smart System with IQ Sensor Electronic Touchless Towel Dispenser",
+      "type": "electronic touchless roll paper towel dispenser",
+      "refills": [
+        {"sku": null, "name": "No refill SKU. Manufacturer states: standard 8\" roll towel or up to 4\" diameter core roll towel; 8, 12 or 16 inch sheet length; 4 D cell batteries", "source_url": "https://www.cfsbrands.com/product/T1400TBK"}
+      ],
+      "source_url": "https://www.cfsbrands.com/product/T1400TBK"
+    },
+    {
+      "model": "T1470SS / T1470BKSS / T1470WHCL",
+      "name": "Summit Smart System with IQ Sensor Hands Free Roll Towel Dispenser",
+      "type": "electronic touchless roll paper towel dispenser",
+      "refills": [
+        {"sku": null, "name": "No refill SKU. Spec sheet: 8\" (200 mm) wide roll and 4\" (100 mm) diameter stub roll, 1 1/2\" (38 mm) dimension likely the core; retailer listings say 8\" W x 8.5\" diameter roll; 4 D-cell batteries or AC adapter", "source_url": "https://www.webstaurantstore.com/documents/specsheets/t1470-summit-smart-system-iq-sensor-tds.pdf"}
+      ],
+      "source_url": "https://www.webstaurantstore.com/san-jamar-t1470ss-smart-system-with-iq-sensor-summit-hands-free-roll-towel-dispenser-stainless-steel-look/712T1470SS.html"
+    },
+    {
+      "model": "T8000TBK (also T8000TBL, T8000REBK, T8090TBK Oceans)",
+      "name": "Tear-N-Dry Essence Electronic Roll Towel Dispenser",
+      "type": "electronic touchless roll paper towel dispenser",
+      "refills": [
+        {"sku": null, "name": "No refill SKU. One 8\" wide roll (San Jamar brochure); dispenses 10\" portions; Amazon listing wording adds 1.5\" core; 4 D-cell alkaline batteries or optional 101320 A/C adapter", "source_url": "https://cdn.shopify.com/s/files/1/2304/9095/files/411337.pdf"}
+      ],
+      "source_url": "https://www.sanjamar.com/?s=t8000tbk"
+    },
+    {
+      "model": "T1300TBK (also T1300TBL)",
+      "name": "Tear-N-Dry Classic Touchless Roll Towel Dispenser",
+      "type": "electronic touchless roll paper towel dispenser",
+      "refills": [],
+      "source_url": "https://www.webstaurantstore.com/san-jamar-t1300tbk-tear-n-dry-classic-hands-free-roll-towel-dispenser-black-pearl/712T1300TBK.html"
+    },
+    {
+      "model": "T1390TBK (also T1390TBL)",
+      "name": "Oceans Tear-N-Dry Touchless Electronic Roll Towel Dispenser",
+      "type": "electronic touchless roll paper towel dispenser",
+      "refills": [
+        {"sku": null, "name": "No refill SKU. Oceans family sheet: 8\" (203 mm) roll plus stub roll, 1 1/2\" (38 mm) core (model-to-spec matching unconfirmed from snippet)", "source_url": "https://thewalkin.cfsbrands.com/m/982ee4eb14f48128/original/Oceans-Family-SS-Z060921E_RevA-HR-pdf.pdf"}
+      ],
+      "source_url": "https://thewalkin.cfsbrands.com/m/982ee4eb14f48128/original/Oceans-Family-SS-Z060921E_RevA-HR-pdf.pdf"
+    },
+    {
+      "model": "T7400TBK (also T7470BKSS Summit)",
+      "name": "Classic Simplicity Essence Mechanical Hands Free Roll Towel Dispenser",
+      "type": "mechanical hands-free roll paper towel dispenser (no batteries)",
+      "refills": [
+        {"sku": null, "name": "No refill SKU. Cuts 10\" (254 mm) portions, no batteries; roll width and core not shown in snippet", "source_url": "https://www.cfsbrands.com/product/T7400TBK"}
+      ],
+      "source_url": "https://www.cfsbrands.com/product/T7400TBK"
+    },
+    {
+      "model": "T950TBK (also T950TBL, T950REBK, T990TBK Oceans)",
+      "name": "Classic Element Lever Roll Towel Dispenser, All Core Sizes",
+      "type": "lever roll paper towel dispenser",
+      "refills": [
+        {"sku": null, "name": "No refill SKU. 'All Core Sizes'; Oceans version page says it stores a standard 800' 8\" roll towel", "source_url": "https://www.cfsbrands.com/product/T990TBK"}
+      ],
+      "source_url": "https://www.cfsbrands.com/product/T950TBK"
+    },
+    {
+      "model": "T1790TBK (related: T1759TBK)",
+      "name": "Oceans Ultrafold towel dispenser (T1759TBK page title: Oceans Ultrafold 400 Multifold/240 C-Fold Towel Dispenser)",
+      "type": "folded paper towel dispenser (multifold / C-fold)",
+      "refills": [
+        {"sku": null, "name": "No refill SKU. 400 multifold or 240 C-fold towels (T1759TBK title); N16 key shown as Recommended Item on T1790TBK page", "source_url": "https://www.cfsbrands.com/product/T1759TBK"}
+      ],
+      "source_url": "https://www.cfsbrands.com/product/T1790TBK"
+    },
+    {
+      "model": "R2000TBK (twin version: R4000TBK)",
+      "name": "Classic Single 9\" Jumbo Bath Tissue Dispenser, 3.25\" core",
+      "type": "jumbo roll toilet paper dispenser",
+      "refills": [
+        {"sku": null, "name": "No refill SKU. Any brand of 9\" jumbo bath tissue, 3.25\" core", "source_url": "https://www.cfsbrands.com/product/R2000TBK"}
+      ],
+      "source_url": "https://www.cfsbrands.com/product/R2000TBK"
+    },
+    {
+      "model": "SF900TBK (also SF900REBK, SF970SS Summit, SF1300TBK 1300 mL)",
+      "name": "Rely Manual Soap & Sanitizer Dispenser, Foam, 900 mL",
+      "type": "manual bulk-fill foam soap dispenser",
+      "refills": [
+        {"sku": null, "name": "No refill SKU. Bulk foam hand soaps and foam sanitizers (excluding pumice) from any brand; about .5 mL per pump", "source_url": "https://www.cfsbrands.com/product/SF900REBK"}
+      ],
+      "source_url": "https://www.cfsbrands.com/product/SF900REBK"
+    }
+  ],
+  "amazon": {
+    "dispensers": "Listed. Search shows Amazon product pages for T1400TBK, T1470 (SS and WHCL), T1490 Oceans, T8000TBK, T8090TBK, T1300TBK, R2000TBK, SF900TBK and SHF900TBK. Seller type (first-party vs third-party) is not visible in search results. The T1400TBK page B003V8ALOS was reported as 'currently unavailable'. Several models have duplicate listings with conflicting dimensions and weights.",
+    "refills": "No San Jamar-branded refills seen, which fits the universal design: the brand sells dispensers, not paper or soap. A search for a T8000 refill roll returned dispensers only. One listing shows SF900 soap dispensers as a 'Pack of 6' (dispensers, not refills).",
+    "keys": "Listed, mostly third-party multipacks. Search shows a San Jamar 2-pack labeled SAN N16 for R2000, R4000, R4500, R6500, R3000, R3600, T1790; SafeCo Brands N16 packs of 2 and 5; a 6-pack 'also know as N-16 Key'; a KLIVYA 4-pack covering N16 and N13EZ; and universal 10-packs.",
+    "examples": [
+      {"title": "San Jamar T1400TBK Smart System with iQ Sensor Towel Dispenser, 11 3/4 x 9 x 15 1/2, Black Pearl", "url": "https://www.amazon.com/San-Jamar-T1400TBK-System-Dispenser/dp/B003V8ALOS"},
+      {"title": "San Jamar Summit Smart Systen with IQ Sensor Paper Towel Dispenser for Standard or 4 Inch Core Rolls with Touchless Dispensing ... White", "url": "https://www.amazon.com/San-Jamar-T1470WHCL-System-Sensor/dp/B01I36TJCW"},
+      {"title": "San Jamar Essence Tear-N-Dry Paper Towel Dispenser, Storage Solution for Bathroom and Kitchen, 14.44\" x 11.75\" x 9.13\", 1 Count, Pearl Black", "url": "https://www.amazon.com/San-Jamar-T8000TBK-Tear-N-Dry-Automatic/dp/B002VA1MBS"},
+      {"title": "San Jamar T1300TBK Tear-N-Dry-Electronic Touchles", "url": "https://www.amazon.com/San-Jamar-Ecologic-Recycled-Dispenser/dp/B0CHWM4TL9"},
+      {"title": "San Jamar R2000TBK, Single 9 Jbt - Classic - Black", "url": "https://www.amazon.com/San-Jamar-R2000TBK-Single-Roll-Dispenser/dp/B001BQRR8U"},
+      {"title": "San Jamar SF900TBK Rely Soap Dispenser", "url": "https://www.amazon.com/San-Jamar-SF900TBK-Rely-Dispenser/dp/B09PKWR2KH"},
+      {"title": "Dispenser Waffle Key Replacement for Paper Towel and Toilet Tissue Dispensers - Also Know as N-16 Key (6 Pack)", "url": "https://www.amazon.com/clp/B0D385QNZ5"},
+      {"title": "KLIVYA Replacement Dispenser Key Kit, Part Number: N16 and N13EZ, Fits San Ja-mar Paper Towel and Soap Dispensers. Silver/White, Pack of 4", "url": "https://www.amazon.com/KLIVYA-Replacement-Dispenser-Number-Dispensers-Silver/dp/B0FJF1F31W"},
+      {"title": "San Jamar N16 Key (Amazon search page)", "url": "https://www.amazon.com/san-jamar-n16-key/s?k=san+jamar+n16+key"}
+    ],
+    "caveats": "Amazon results were seen through web search only; no Amazon page was opened. No ASIN, price, stock status or seller is verified. Availability wording ('currently unavailable') comes from a search summary and may be out of date. Listings for the same model number disagree on dimensions, weight and colour name."
+  },
+  "competition": [
+    {
+      "query": "how to open san jamar paper towel dispenser",
+      "results": [
+        {"domain": "webstaurantstore.com", "type": "distributor", "note": "Hosted San Jamar Element instruction PDF (101838_elementinstruction.pdf), a refill video page and a T7400TBK product page"},
+        {"domain": "images.thdstatic.com (Home Depot)", "type": "distributor", "note": "Hosted San Jamar Tear-N-Dry Essence instruction PDF"},
+        {"domain": "shopatdean.com", "type": "distributor", "note": "Blog 'How To Refill Various Soap & Paper Towel Dispensers', includes San Jamar Element steps; multi-brand, not a model lookup"},
+        {"domain": "ifixit.com", "type": "independent reference site", "note": "Generic 'How To Fix A Paper Towel Dispenser' guide, not San Jamar model-specific"},
+        {"domain": "manualshive.com", "type": "independent reference site", "note": "Manual aggregator copy of the Tear-N-Dry manual"},
+        {"domain": "manuals.plus", "type": "independent reference site", "note": "Manual aggregator PDF keyed to an Amazon ASIN"},
+        {"domain": "notice-facile.com", "type": "independent reference site", "note": "Manual aggregator page for San Jamar P4100"},
+        {"domain": "torkglobal.com", "type": "manufacturer", "note": "Competitor brand (Tork) blog on opening its own dispensers"},
+        {"domain": "uline.com", "type": "distributor", "note": "Instruction PDF for a Uline-branded dispenser"},
+        {"domain": "wayfair.ca / walmart.com / staples.com", "type": "marketplace", "note": "Product listings"}
+      ],
+      "reference_site_present": "no"
+    },
+    {
+      "query": "san jamar paper towel dispenser key",
+      "results": [
+        {"domain": "webstaurantstore.com", "type": "distributor", "note": "N16 plastic replacement dispenser key product page (three URLs) and a parts category page"},
+        {"domain": "ebay.com", "type": "marketplace", "note": "Key listing"},
+        {"domain": "mms.mckesson.com", "type": "distributor", "note": "Product page"},
+        {"domain": "quill.com", "type": "distributor", "note": "SJMN16 key and a Jofel universal dispenser key"},
+        {"domain": "zoro.com", "type": "distributor", "note": "N16 key listings whose titles name the models it fits (R2000, R4000, R4500, R6500, R3000, R3600, T1790)"},
+        {"domain": "ontimesupplies.com / sustainablesupply.com / officecrave.com", "type": "distributor", "note": "N13EZ metal key listings whose titles name fitting models"},
+        {"domain": "partssource.com", "type": "distributor", "note": "SJN13EZ OEM part page"},
+        {"domain": "chefstoys.com", "type": "distributor", "note": "FMP 150-5033 aftermarket zig zag key"}
+      ],
+      "reference_site_present": "no"
+    },
+    {
+      "query": "san jamar tear-n-dry not working",
+      "results": [
+        {"domain": "images.thdstatic.com (Home Depot)", "type": "distributor", "note": "Hosted San Jamar Tear-N-Dry Essence instruction PDF with the short troubleshooting sequence"},
+        {"domain": "manualshive.com", "type": "independent reference site", "note": "Manual aggregator copy of the Tear-N-Dry manual; model-specific troubleshooting text but only a re-host"},
+        {"domain": "manuals.online", "type": "independent reference site", "note": "Manual aggregator page for Tear-N-Dry Essence"},
+        {"domain": "tractorsupply.com", "type": "distributor", "note": "T8000TBK product listing"},
+        {"domain": "wasserstrom.com", "type": "distributor", "note": "T1300TBK and T1390TBK product listings"},
+        {"domain": "webstaurantstore.com", "type": "distributor", "note": "Troubleshooting PDF for an unrelated product (evnt3)"},
+        {"domain": "manualslib.com", "type": "independent reference site", "note": "Uline dispenser manuals, not San Jamar"},
+        {"domain": "hydrosystemsco.com / solutions.moen.com / isolab.ess.washington.edu / ifixit.com", "type": "manufacturer", "note": "Unrelated products (other brands' soap and chemical dispensers, a dishwasher guide)"}
+      ],
+      "reference_site_present": "unclear"
+    },
+    {
+      "query": "san jamar t1470",
+      "results": [
+        {"domain": "webstaurantstore.com", "type": "distributor", "note": "T1470WHCL and T1470SS product pages; one says T1470SS is no longer available"},
+        {"domain": "zoro.com", "type": "distributor", "note": "T1470SS and T1470BKSS listings"},
+        {"domain": "partstown.com", "type": "distributor", "note": "SJT1470SS and SJT1470BKSS pages"},
+        {"domain": "katom.com", "type": "distributor", "note": "T1470SS and T1470WHCL product pages"},
+        {"domain": "restaurantsupply.com", "type": "distributor", "note": "T1470SS and T1470WHCL product pages"},
+        {"domain": "newegg.com", "type": "marketplace", "note": "Product listing"},
+        {"domain": "gofoodservice.com / kitchenrestock.com / prokitchenonline.com / beachaudio.com / bluedogink.com / stevensons.com / gilbertsrestaurantequipment.com / ab1supply.com", "type": "distributor", "note": "Product listings"},
+        {"domain": "wasserstrom.com", "type": "distributor", "note": "T1400TBL listing"},
+        {"domain": "punchout.hdsupplysolutions.com", "type": "distributor", "note": "Hosted San Jamar brochure PDF"}
+      ],
+      "reference_site_present": "no"
+    }
+  ],
+  "risks": [
+    "No refill SKUs exist to list: San Jamar dispensers are universal, so the manufacturer states only roll width, diameter, core size or 'any brand'. A refill table would be dimension specs, not part numbers.",
+    "No manufacturer page (sanjamar.com or cfsbrands.com) appeared in the results for any of the four competition queries.",
+    "Instruction sheets, LED meanings and troubleshooting were found only on distributor and manual-aggregator hosts, not on manufacturer domains, so citing 'the manufacturer's own documentation' means linking to third-party copies unless the originals can be located on thewalkin.cfsbrands.com.",
+    "Nothing in this file was read from the source page: page fetch was blocked for all hosts, so every statement is from a search snippet and needs checking against the full document before use.",
+    "Brand has been folded into CFS Brands; sanjamar.com results are titled 'CFS Brands Homepage' and indexed URLs are site-search pages, so manufacturer URLs may be unstable.",
+    "Sources conflict on basic specs (T1470 roll diameter 8\" vs 8.5\"; Amazon listings for one model number disagree on size and weight).",
+    "Key fitment (N16 vs N13EZ by model) comes from distributor listing titles, not a manufacturer chart.",
+    "Discontinuation and successor information comes only from distributors and conflicts with the manufacturer still listing T1400TBK in stock.",
+    "Each model has many colour and line suffixes (TBK, TBL, SS, BKSS, WHCL, REBK; Classic, Oceans, Summit, ecoLogic), which multiplies pages for the same mechanism.",
+    "Manual aggregators (manualshive, manuals.online, manuals.plus) already rank for the troubleshooting query; no independent model-by-model San Jamar lookup site was seen."
+  ],
+  "searches_used": 25
+}

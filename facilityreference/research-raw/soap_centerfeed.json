@@ -1,0 +1,729 @@
+{
+  "_meta": {
+    "family": "Tork soap/sanitizer dispensers (S4, counter mount) and centerfeed dispensers (M2), US market",
+    "method": "30 WebSearch queries restricted to torkglobal.com; only statements the search result attributed to /us/en/ pages are recorded. Pages could not be opened directly, so every value is the search tool's rendering of the page, not a verbatim read.",
+    "searches_used": 30
+  },
+  "dispensers": [
+    {
+      "article": "581508",
+      "name": "Tork Soap and Sanitizer Dispenser Black S4",
+      "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/581508",
+      "color": "Black",
+      "system_code_on_page": "S4 (page: manual dispenser, 'compatible with all Tork S4 foam and liquid soaps and sanitizers')",
+      "works_with": [
+        {"article": "401811", "name": "Tork Extra Mild Hand Washing Foam Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401811"},
+        {"article": "401815", "name": "Tork Antimicrobial Hand Washing Foam Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401815"},
+        {"article": "401813", "name": "Tork Hand Sanitizing Alcohol-Free Foam S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/581508"},
+        {"article": "400020", "name": "Tork Odor-Control Hand Washing Liquid Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400020"},
+        {"article": "400031", "name": "Tork Extra Mild Hand Washing Liquid Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400031"},
+        {"article": "400032", "name": "Tork Luxury Hand Washing Liquid Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400032"},
+        {"article": "400217", "name": "Tork Hand Sanitizing Alcohol Foam", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-sanitizer-refills/400217"}
+      ],
+      "replaces": [
+        {"article": "570028A", "source_url": "https://www.torkglobal.com/us/en/products/soaps-sanitizers/dispensers"},
+        {"article": "571508", "source_url": "https://www.torkglobal.com/us/en/products/soaps-sanitizers/dispensers"}
+      ],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": {"text": "No refill volume stated on the dispenser page. Page claims: serves up to 1,650 visitors; refilling takes under 10 seconds; tested to last over 1 million pushes; variable dose size; transparent window to check refill type and level.", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/581508"},
+      "dimensions": {"text": "Height 3.90 in, Width 4.40 in, Depth 11.40 in (as listed in the page's product specifications; height and depth look transposed for a wall dispenser). Material plastic.", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/581508"},
+      "mounting": null,
+      "lock_or_key": {"text": "Listed as lockable, with a versatile lock mechanism that helps control misuse. Key type not stated on the product page.", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/581508"},
+      "indicator": null,
+      "documents": [],
+      "notes": "The 'replaces 570028A and 571508' statement was attributed by the search tool to a US listing page (most likely the Soaps & Sanitizers Dispensers category page), not the product page itself; the 571508 page independently says it was replaced by 581508. The 581508 page's own 'Works with' list did not render in full: 401813 and 400020 were attributed to it directly, the other entries come from the refill pages' lists. 401800 is NOT recorded here (see conflicts)."
+    },
+    {
+      "article": "581500",
+      "name": "Tork Soap and Sanitizer Dispenser White S4",
+      "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/581500",
+      "color": "White",
+      "system_code_on_page": "S4 - Soap and Sanitizer System",
+      "works_with": [
+        {"article": "401811", "name": "Tork Extra Mild Hand Washing Foam Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401811"},
+        {"article": "401815", "name": "Tork Antimicrobial Hand Washing Foam Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401815"},
+        {"article": "400020", "name": "Tork Odor-Control Hand Washing Liquid Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400020"},
+        {"article": "400031", "name": "Tork Extra Mild Hand Washing Liquid Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400031"},
+        {"article": "400032", "name": "Tork Luxury Hand Washing Liquid Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400032"},
+        {"article": "400217", "name": "Tork Hand Sanitizing Alcohol Foam", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-sanitizer-refills/400217"},
+        {"article": "400033", "name": "Tork Hair & Body Wash", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/shower-cream-refills/400033"}
+      ],
+      "replaces": [
+        {"article": "570020A", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/581500"},
+        {"article": "571501", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/581500"}
+      ],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": null,
+      "dimensions": {"text": "Height 3.90 in, Width 4.40 in, Depth 11.40 in. Material plastic. Quality: Premium. Design line: Elevation. Manual dispenser.", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/581500"},
+      "mounting": null,
+      "lock_or_key": null,
+      "indicator": null,
+      "documents": [],
+      "notes": "Page text: 'compatible with all Tork S4 foam and liquid soaps and sanitizers'. The page's own 'Works with' list did not render; every works_with entry here comes from the refill page's dispenser list."
+    },
+    {
+      "article": "571508",
+      "name": "Tork Skincare Dispenser Black S4",
+      "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/hand-sanitizer-dispensers/571508",
+      "color": "Black (from product name)",
+      "system_code_on_page": "S4 (from product name)",
+      "works_with": [],
+      "replaces": [],
+      "replaced_by": {"article": "581508", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/hand-sanitizer-dispensers/571508"},
+      "discontinued": true,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": null,
+      "dimensions": null,
+      "mounting": null,
+      "lock_or_key": null,
+      "indicator": null,
+      "documents": [],
+      "notes": "Page states the product has been discontinued and replaced by product 581508. The lead that this page lists 400020, 400031, 400032, 400217 could NOT be confirmed from the US page (see not_found)."
+    },
+    {
+      "article": "571608",
+      "name": "Tork Automatic Soap and Sanitizer Dispenser Black S4",
+      "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571608",
+      "color": "Black",
+      "system_code_on_page": "S4 - Soap and Sanitizer System",
+      "works_with": [
+        {"article": "400020", "name": "Tork Odor-Control Hand Washing Liquid Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571608"},
+        {"article": "401800", "name": "Tork Clarity Hand Soap Foam S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571608"},
+        {"article": "401811", "name": "Tork Extra Mild Hand Washing Foam Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401811"},
+        {"article": "401815", "name": "Tork Antimicrobial Hand Washing Foam Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401815"},
+        {"article": "400031", "name": "Tork Extra Mild Hand Washing Liquid Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400031"},
+        {"article": "400032", "name": "Tork Luxury Hand Washing Liquid Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400032"},
+        {"article": "400217", "name": "Tork Hand Sanitizing Alcohol Foam", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-sanitizer-refills/400217"}
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": {"text": "Not stated on the product page. The US blog says Intuition sensor soap dispensers take 4 C batteries (see guides); the blog does not name article 571608.", "source_url": "https://www.torkglobal.com/us/en/about/blog/how-to-open-and-refill-a-soap-dispenser"},
+      "power_accessory": null,
+      "capacity": {"text": "No volume stated. Page: compatible with Tork skincare products in sealed bottles; refilling takes under 10 seconds.", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571608"},
+      "dimensions": {"text": "Height 10.90 in, Width 4.41 in, Depth 5.04 in. Material plastic. Quality: Universal. Dispenser type: Sensor. Design line: Elevation.", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571608"},
+      "mounting": null,
+      "lock_or_key": null,
+      "indicator": {"text": "LED refill indicator that shows when maintenance is needed. Colours/meanings not given on the product page.", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571608"},
+      "documents": [],
+      "notes": "An older US URL for the same article is titled 'Tork Intuition(TM) Sensor Skincare Dispenser Black S4': https://www.torkglobal.com/us/en/product/restroom/toilet-seat-cleaners/liquid-dispensers/571608 . The refill pages call it 'Automatic Soap and Sanitizer Dispenser Black S4'."
+    },
+    {
+      "article": "571600",
+      "name": "Tork Automatic Soap and Sanitizer Dispenser White S4",
+      "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571600",
+      "color": "White",
+      "system_code_on_page": "S4",
+      "works_with": [
+        {"article": "401811", "name": "Tork Extra Mild Hand Washing Foam Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401811"},
+        {"article": "401815", "name": "Tork Antimicrobial Hand Washing Foam Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401815"},
+        {"article": "400020", "name": "Tork Odor-Control Hand Washing Liquid Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400020"},
+        {"article": "400031", "name": "Tork Extra Mild Hand Washing Liquid Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400031"},
+        {"article": "400032", "name": "Tork Luxury Hand Washing Liquid Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400032"},
+        {"article": "400217", "name": "Tork Hand Sanitizing Alcohol Foam", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-sanitizer-refills/400217"}
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": null,
+      "dimensions": {"text": "Height 10.90 in, Width 4.41 in, Depth 5.04 in. Material plastic. Quality: Universal. (Consumer-unit packaging: 5.51 in high, 6.10 in long, 11.81 in wide.)", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571600"},
+      "mounting": null,
+      "lock_or_key": null,
+      "indicator": null,
+      "documents": [],
+      "notes": "The page's own 'Works with' list did not render; works_with entries come from the refill pages."
+    },
+    {
+      "article": "466100",
+      "name": "Tork Automatic Soap and Sanitizer Dispenser Stainless Steel S4",
+      "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/hand-sanitizer-dispensers/466100",
+      "color": "Stainless",
+      "system_code_on_page": "S4 - Soap and Sanitizer System",
+      "works_with": [
+        {"article": "400020", "name": "Tork Odor-Control Hand Washing Liquid Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/hand-sanitizer-dispensers/466100"},
+        {"article": "400031", "name": "Tork Extra Mild Hand Washing Liquid Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/hand-sanitizer-dispensers/466100"},
+        {"article": "400032", "name": "Tork Luxury Hand Washing Liquid Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/hand-sanitizer-dispensers/466100"},
+        {"article": "400217", "name": "Tork Hand Sanitizing Alcohol Foam", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/hand-sanitizer-dispensers/466100"},
+        {"article": "401811", "name": "Tork Extra Mild Hand Washing Foam Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401811"}
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": {"text": "No volume stated. Page: takes Tork soaps and sanitizers in sealed bottles; refilling under 10 seconds.", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/hand-sanitizer-dispensers/466100"},
+      "dimensions": {"text": "Height 10.90 in, Width 4.57 in, Depth 5.12 in. Material metal/plastic. Quality: Universal. Design line: Image Line (brushed stainless steel with anti-fingerprint coating). Sensor / touch-free. 'Easy to Use' certified.", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/hand-sanitizer-dispensers/466100"},
+      "mounting": null,
+      "lock_or_key": null,
+      "indicator": null,
+      "documents": [],
+      "notes": "Second US URL for the same article: https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/466100 . Search tool noted some Tork pages show 466100 under older names ('Tork Intuition Sensor Skincare Dispenser')."
+    },
+    {
+      "article": "466000",
+      "name": "Tork Skincare Dispenser Stainless Steel S4",
+      "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/466000",
+      "color": "Stainless Steel (from product name)",
+      "system_code_on_page": "S4 (from product name)",
+      "works_with": [
+        {"article": "401811", "name": "Tork Extra Mild Hand Washing Foam Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401811"},
+        {"article": "400020", "name": "Tork Odor-Control Hand Washing Liquid Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400020"},
+        {"article": "400031", "name": "Tork Extra Mild Hand Washing Liquid Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400031"},
+        {"article": "400032", "name": "Tork Luxury Hand Washing Liquid Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400032"},
+        {"article": "400217", "name": "Tork Hand Sanitizing Alcohol Foam", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-sanitizer-refills/400217"}
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": null,
+      "dimensions": null,
+      "mounting": null,
+      "lock_or_key": null,
+      "indicator": null,
+      "documents": [],
+      "notes": "Not in the original lead list; surfaced because five US refill pages name it. Its own product page was not queried, so no specs. Alternate US URL: https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/hand-sanitizer-dispensers/466000"
+    },
+    {
+      "article": "651610",
+      "name": "Tork Automatic Soap and Sanitizer Dispenser IoT",
+      "url": "https://www.torkglobal.com/US/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/651610",
+      "color": null,
+      "system_code_on_page": null,
+      "works_with": [
+        {"article": "401811", "name": "Tork Extra Mild Hand Washing Foam Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401811"},
+        {"article": "400020", "name": "Tork Odor-Control Hand Washing Liquid Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400020"},
+        {"article": "400031", "name": "Tork Extra Mild Hand Washing Liquid Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400031"},
+        {"article": "400032", "name": "Tork Luxury Hand Washing Liquid Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400032"},
+        {"article": "400217", "name": "Tork Hand Sanitizing Alcohol Foam", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-sanitizer-refills/400217"}
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": null,
+      "dimensions": null,
+      "mounting": null,
+      "lock_or_key": null,
+      "indicator": null,
+      "documents": [],
+      "notes": "Not in the lead list; named on five US refill pages. Colour not stated in results. Own page not queried."
+    },
+    {
+      "article": "651618",
+      "name": "Tork Automatic Soap and Sanitizer Dispenser IoT",
+      "url": null,
+      "color": null,
+      "system_code_on_page": null,
+      "works_with": [
+        {"article": "401811", "name": "Tork Extra Mild Hand Washing Foam Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401811"},
+        {"article": "400020", "name": "Tork Odor-Control Hand Washing Liquid Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400020"},
+        {"article": "400031", "name": "Tork Extra Mild Hand Washing Liquid Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400031"},
+        {"article": "400032", "name": "Tork Luxury Hand Washing Liquid Soap", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400032"},
+        {"article": "400217", "name": "Tork Hand Sanitizing Alcohol Foam", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-sanitizer-refills/400217"}
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": null,
+      "dimensions": null,
+      "mounting": null,
+      "lock_or_key": null,
+      "indicator": null,
+      "documents": [],
+      "notes": "Not in the lead list; named on five US refill pages. No US product URL surfaced for 651618 (only a gb page, ignored)."
+    },
+    {
+      "article": "571718",
+      "name": "Tork Counter Mount Foam Soap Dispenser, Chrome Plated",
+      "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571718",
+      "color": "Chrome plated (page's spec table lists colour as Black)",
+      "system_code_on_page": null,
+      "works_with": [
+        {"article": "400039", "name": "Tork Extra Mild Hand Washing Foam Soap (2 L refill bottle)", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571718"}
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": {"text": "Can be powered by 4 D Cell batteries (not included).", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571718"},
+      "power_accessory": {"text": "Alternatively an AC Adapter/Plug (sold separately). Adapter article number not given in results.", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571718"},
+      "capacity": {"text": "High capacity 2 L refill bottles serve up to 2,650 visitors (assumes 0.5 mL dose size and an average of 1.5 doses per visitor). Refilling takes less than 10 seconds. Refill bottle has a tamper-resistant pump.", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571718"},
+      "dimensions": {"text": "Height 5.83 in, Width 14.68 in, Depth 15.28 in.", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571718"},
+      "mounting": {"text": "Counter mount, sensor-driven faucet with a 6 ft hose for flexible placement of the unit.", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571718"},
+      "lock_or_key": null,
+      "indicator": {"text": "LED light in the faucet indicates when maintenance is needed.", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571718"},
+      "documents": [],
+      "notes": "A second US URL for the same article is titled 'Tork Counter Mount Foam Soap Dispenser Black S26': https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/hand-soap-dispensers/571718 -- so the system code may be S26, but that came from a result title only (see conflicts). Sibling article 571719 'Tork Counter Mount Foam Soap Dispenser, Brushed Nickel' exists at https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571719 (not queried). Marketing page: https://www.torkglobal.com/us/en/products-and-services/shop-by-category/soaps-and-sanitizer/skincare-offer/counter-mount"
+    },
+    {
+      "article": "559028A",
+      "name": "Tork Industrial Centerfeed Towel Dispenser Black M2",
+      "url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-cleaning-dispensers/centerfeed-dispensers/559028A",
+      "color": "Black",
+      "system_code_on_page": "M2 (from product name)",
+      "works_with": [
+        {"article": "121211", "name": "Tork Advanced Soft Centerfeed Hand Towel", "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-cleaning-dispensers/centerfeed-dispensers/559028A"},
+        {"article": "121202", "name": "Tork Centerfeed Paper Towel White M2", "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/121202"}
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": null,
+      "dimensions": {"text": "Height 14.39 in, Width 9.42 in, Length 8.95 in. Material plastic.", "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-cleaning-dispensers/centerfeed-dispensers/559028A"},
+      "mounting": null,
+      "lock_or_key": {"text": "Listed as lockable, with a lock mechanism meant to limit misuse. Key or key type not mentioned.", "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-cleaning-dispensers/centerfeed-dispensers/559028A"},
+      "indicator": null,
+      "documents": [],
+      "notes": "Single-sheet centerfeed dispensing; positioned for medium-traffic areas such as office buildings. 121211 is confirmed both ways (dispenser page and refill page). On the 100230 page, 559028A appeared only under 'You might also be interested in', so 100230 is NOT recorded as compatible."
+    },
+    {
+      "article": "559020A",
+      "name": "Tork Centerfeed Towel Dispenser White M2",
+      "url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-cleaning-dispensers/centerfeed-dispensers/559020A",
+      "color": "White",
+      "system_code_on_page": "M2 (from product name)",
+      "works_with": [
+        {"article": "100230", "name": "Tork Centerfeed Paper Wiper White M2", "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-cleaning-dispensers/centerfeed-dispensers/559020A"},
+        {"article": "121211", "name": "Tork Advanced Soft Centerfeed Hand Towel", "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/121211"},
+        {"article": "121202", "name": "Tork Centerfeed Paper Towel White M2", "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/121202"}
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": null,
+      "dimensions": {"text": "Search tool reported the 559020A page lists the same dimensions as 559028A (Height 14.39 in, Width 9.42 in, Length 8.95 in); figures were not quoted separately for 559020A.", "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-cleaning-dispensers/centerfeed-dispensers/559020A"},
+      "mounting": {"text": "Wall-mounted; Elevation design line; single sheet dispensing.", "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-cleaning-dispensers/centerfeed-dispensers/559020A"},
+      "lock_or_key": null,
+      "indicator": null,
+      "documents": [],
+      "notes": "The US 559020A page lists compatible products by name (wipers/towels with roll length and ply) but the item codes did not all come through; only 100230 was tied to that page. 121201 and 120133 were tied to 559020A only on ca/en pages and are not recorded."
+    },
+    {
+      "article": "659028",
+      "name": "Tork Centerfeed Dispenser Red and Smoke M2",
+      "url": "https://www.torkglobal.com/us/en/product/659028",
+      "color": "Red/Smoke",
+      "system_code_on_page": "M2 - centerfeed hand towel system",
+      "works_with": [
+        {"article": "130251A", "name": "Tork Paper Wiper, Centerfeed", "source_url": "https://www.torkglobal.com/us/en/product/659028"},
+        {"article": "120932", "name": "Tork Advanced Soft Centerfeed Hand Towel, 2-Ply", "source_url": "https://www.torkglobal.com/us/en/product/659028"},
+        {"article": "121204", "name": "Tork Advanced Soft Centerfeed Hand Towel, 2-Ply, White", "source_url": "https://www.torkglobal.com/us/en/product/659028"},
+        {"article": "121211", "name": "Tork Advanced Soft Centerfeed Hand Towel", "source_url": "https://www.torkglobal.com/us/en/product/659028"},
+        {"article": "121202", "name": "Tork Centerfeed Paper Towel White M2", "source_url": "https://www.torkglobal.com/us/en/product/659028"},
+        {"article": "121201", "name": "Tork Basic Centerfeed Paper Wiper White M2", "source_url": "https://www.torkglobal.com/us/en/product/659028"},
+        {"article": "100230", "name": "Tork Centerfeed Paper Wiper White M2", "source_url": "https://www.torkglobal.com/us/en/product/659028"},
+        {"article": "120133", "name": "Tork Advanced Centerfeed Hand Towel, 1-Ply", "source_url": "https://www.torkglobal.com/us/en/product/659028"}
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": {"text": "Described as a high-capacity solution for professional environments; no roll or sheet capacity figure given.", "source_url": "https://www.torkglobal.com/us/en/product/659028"},
+      "dimensions": {"text": "Height 14.02 in, Width 9.76 in, Length 9.13 in. Material plastic.", "source_url": "https://www.torkglobal.com/us/en/product/659028"},
+      "mounting": null,
+      "lock_or_key": null,
+      "indicator": null,
+      "documents": [],
+      "notes": "Works-with list was reported by the search tool as 'on the 659028 page' in a result set whose 659028 link was the US page; 130251A was stated explicitly under 'Works with', the other seven were given as a summarised list -- treat those seven as medium confidence. 121211's US refill page independently lists 659028. 132451A and 13244101 were NOT confirmed against the US page. Longer US URL also exists: https://www.torkglobal.com/US/en/product/wiping-cleaning/wiping-cleaning-dispensers/centerfeed-dispensers/659028"
+    },
+    {
+      "article": "659020",
+      "name": "Tork Centerfeed Industrial Paper Towel Dispenser White M2",
+      "url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-cleaning-dispensers/centerfeed-dispensers/659020",
+      "color": "White (from product name)",
+      "system_code_on_page": "M2 (from product name)",
+      "works_with": [
+        {"article": "100230", "name": "Tork Centerfeed Paper Wiper White M2", "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-cleaning-dispensers/centerfeed-dispensers/659020"},
+        {"article": "121211", "name": "Tork Advanced Soft Centerfeed Hand Towel", "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/121211"}
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": null,
+      "dimensions": null,
+      "mounting": null,
+      "lock_or_key": null,
+      "indicator": null,
+      "documents": [],
+      "notes": "Not in the lead list; surfaced as a fourth US M2 dispenser ('Performance' line). Own page not queried for specs. 120932 and 121204 were linked to 659020 only on a ca/en page and are not recorded."
+    }
+  ],
+  "refills": [
+    {
+      "article": "401811",
+      "name": "Tork Extra Mild Hand Washing Foam Soap",
+      "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401811",
+      "system_code_on_page": "S4",
+      "units_per_case": 6,
+      "unit_label": "bottles",
+      "per_unit": {"text": "Volume 1005.48 ml per bottle (US catalog listing). No dose count stated.", "source_url": "https://www.torkglobal.com/us/en/products/soaps-sanitizers"},
+      "ply": null,
+      "works_with_dispensers": [
+        {"article": "466000", "name": "Tork Skincare Dispenser Stainless Steel S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401811"},
+        {"article": "466100", "name": "Tork Automatic Soap and Sanitizer Dispenser Stainless Steel S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401811"},
+        {"article": "571600", "name": "Tork Automatic Soap and Sanitizer Dispenser White S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401811"},
+        {"article": "571608", "name": "Tork Automatic Soap and Sanitizer Dispenser Black S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401811"},
+        {"article": "581500", "name": "Tork Soap and Sanitizer Dispenser White S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401811"},
+        {"article": "581508", "name": "Tork Soap and Sanitizer Dispenser Black S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401811"},
+        {"article": "651610", "name": "Tork Automatic Soap and Sanitizer Dispenser IoT", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401811"},
+        {"article": "651618", "name": "Tork Automatic Soap and Sanitizer Dispenser IoT", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401811"}
+      ],
+      "notes": "Volume and case count were attributed to the US catalog/listing page rather than the product page's spec table. Older US URL: https://www.torkglobal.com/us/en/product/refill/hand-soaps/foaming-soap/401811 . The US catalog also shows an Extra Mild foam soap in a 2000 ml / 2 units-per-case version (article not named in that result; 400039 is the 2 L bottle named on the 571718 page)."
+    },
+    {
+      "article": "401815",
+      "name": "Tork Antimicrobial Hand Washing Foam Soap",
+      "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401815",
+      "system_code_on_page": "S4",
+      "units_per_case": 6,
+      "unit_label": "bottles",
+      "per_unit": {"text": "Volume 1005.48 ml per bottle. No dose count stated. Collapsible bottle reduces waste volume by 70%.", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401815"},
+      "ply": null,
+      "works_with_dispensers": [
+        {"article": "581500", "name": "Tork Soap and Sanitizer Dispenser White S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401815"},
+        {"article": "581508", "name": "Tork Soap and Sanitizer Dispenser Black S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401815"},
+        {"article": "571608", "name": "Tork Automatic Soap and Sanitizer Dispenser Black S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401815"},
+        {"article": "571600", "name": "Tork Automatic Soap and Sanitizer Dispenser White S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/401815"}
+      ],
+      "notes": "Search tool said the page 'also lists ... several IoT and stainless steel models' without article numbers, so 466000, 466100, 651610, 651618 are NOT recorded for this refill. Older US URL: https://www.torkglobal.com/us/en/product/refill/hand-soaps/foaming-soap/401815"
+    },
+    {
+      "article": "401813",
+      "name": "Tork Hand Sanitizing Alcohol-Free Foam S4",
+      "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-sanitizer-refills/401813",
+      "system_code_on_page": "S4",
+      "units_per_case": 6,
+      "unit_label": "bottles",
+      "per_unit": {"text": "Volume 34 oz per bottle (another US listing shows 1005.48 ml). No dose count stated.", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-sanitizer-refills/401813"},
+      "ply": null,
+      "works_with_dispensers": [
+        {"article": "581508", "name": "Tork Soap and Sanitizer Dispenser Black S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/581508"}
+      ],
+      "notes": "Page says it replaces 401213 and is 'compatible with Tork S4 Skincare Dispensers' (generic wording). The refill page's own dispenser article list did not render; the single link recorded is from the 581508 dispenser page's 'Works with' list."
+    },
+    {
+      "article": "401800",
+      "name": "Tork Clarity Hand Soap Foam S4",
+      "url": "https://www.torkglobal.com/us/en/product/401800",
+      "system_code_on_page": "S4",
+      "units_per_case": 6,
+      "unit_label": "bottles",
+      "per_unit": {"text": "Volume 34 oz per bottle (US listing). No dose count stated. Factory-sealed bottle with a new pump for every refill; bottle collapses as contents are used.", "source_url": "https://www.torkglobal.com/us/en/product/401800"},
+      "ply": null,
+      "works_with_dispensers": [
+        {"article": "571608", "name": "Tork Automatic Soap and Sanitizer Dispenser Black S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571608"}
+      ],
+      "notes": "US page wording: 'compatible with manual and automatic Tork Skincare dispensers' (no article numbers attributed to the US refill page). The named list 466000/466100/571600/571608/581500/581508 was attributed to the ca/en page and is NOT recorded. Longer US URL: https://www.torkglobal.com/US/en/product/soaps-sanitizers/refills/hand-soap-refills/401800 . The Canadian title is 'Tork Clarity Hand Washing Foam Soap S4'."
+    },
+    {
+      "article": "400020",
+      "name": "Tork Odor-Control Hand Washing Liquid Soap",
+      "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400020",
+      "system_code_on_page": "S4",
+      "units_per_case": 6,
+      "unit_label": "bottles",
+      "per_unit": {"text": "Volume 1005.48 ml per bottle (US Soaps & Sanitizers listing). No dose count stated. Sealed bottle collapses as it empties.", "source_url": "https://www.torkglobal.com/us/en/products/soaps-sanitizers"},
+      "ply": null,
+      "works_with_dispensers": [
+        {"article": "466000", "name": "Tork Skincare Dispenser Stainless Steel S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400020"},
+        {"article": "466100", "name": "Tork Automatic Soap and Sanitizer Dispenser Stainless Steel S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400020"},
+        {"article": "571600", "name": "Tork Automatic Soap and Sanitizer Dispenser White S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400020"},
+        {"article": "571608", "name": "Tork Automatic Soap and Sanitizer Dispenser Black S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400020"},
+        {"article": "651610", "name": "Tork Automatic Soap and Sanitizer Dispenser IoT", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400020"},
+        {"article": "651618", "name": "Tork Automatic Soap and Sanitizer Dispenser IoT", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400020"},
+        {"article": "581500", "name": "Tork Soap and Sanitizer Dispenser White S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400020"},
+        {"article": "581508", "name": "Tork Soap and Sanitizer Dispenser Black S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400020"}
+      ],
+      "notes": "US page exists (the lead had only the ca/en page). Page wording: 'compatible with manual and automatic Tork Soap and Sanitizer dispensers'. The 571608 and 581508 dispenser pages also list 400020 under 'Works with'. Volume/case count came from the US listing page, not the product page spec table."
+    },
+    {
+      "article": "400031",
+      "name": "Tork Extra Mild Hand Washing Liquid Soap",
+      "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400031",
+      "system_code_on_page": "S4",
+      "units_per_case": null,
+      "unit_label": "bottles",
+      "per_unit": null,
+      "ply": null,
+      "works_with_dispensers": [
+        {"article": "466000", "name": "Tork Skincare Dispenser Stainless Steel S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400031"},
+        {"article": "466100", "name": "Tork Automatic Soap and Sanitizer Dispenser Stainless Steel S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400031"},
+        {"article": "571600", "name": "Tork Automatic Soap and Sanitizer Dispenser White S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400031"},
+        {"article": "571608", "name": "Tork Automatic Soap and Sanitizer Dispenser Black S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400031"},
+        {"article": "581500", "name": "Tork Soap and Sanitizer Dispenser White S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400031"},
+        {"article": "581508", "name": "Tork Soap and Sanitizer Dispenser Black S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400031"},
+        {"article": "651610", "name": "Tork Automatic Soap and Sanitizer Dispenser IoT", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400031"},
+        {"article": "651618", "name": "Tork Automatic Soap and Sanitizer Dispenser IoT", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400031"}
+      ],
+      "notes": "Page wording: 'compatible with Tork S4 Soap and Sanitizer Dispensers'. Volume and units per case were only visible on ca/en pages (33.82 oz / 6, with a contradictory 1.15 oz) and are not recorded."
+    },
+    {
+      "article": "400032",
+      "name": "Tork Luxury Hand Washing Liquid Soap",
+      "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400032",
+      "system_code_on_page": "S4",
+      "units_per_case": null,
+      "unit_label": "bottles",
+      "per_unit": null,
+      "ply": null,
+      "works_with_dispensers": [
+        {"article": "466000", "name": "Tork Skincare Dispenser Stainless Steel S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400032"},
+        {"article": "466100", "name": "Tork Automatic Soap and Sanitizer Dispenser Stainless Steel S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400032"},
+        {"article": "571600", "name": "Tork Automatic Soap and Sanitizer Dispenser White S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400032"},
+        {"article": "571608", "name": "Tork Automatic Soap and Sanitizer Dispenser Black S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400032"},
+        {"article": "581500", "name": "Tork Soap and Sanitizer Dispenser White S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400032"},
+        {"article": "581508", "name": "Tork Soap and Sanitizer Dispenser Black S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400032"},
+        {"article": "651610", "name": "Tork Automatic Soap and Sanitizer Dispenser IoT", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400032"},
+        {"article": "651618", "name": "Tork Automatic Soap and Sanitizer Dispenser IoT", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-soap-refills/400032"}
+      ],
+      "notes": "Volume and units per case not returned for the US page (the only figures were from ca/en: 1.15 oz / 6 per case, which looks like a data error) -- not recorded."
+    },
+    {
+      "article": "400217",
+      "name": "Tork Hand Sanitizing Alcohol Foam",
+      "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-sanitizer-refills/400217",
+      "system_code_on_page": "S4",
+      "units_per_case": 6,
+      "unit_label": "bottles",
+      "per_unit": {"text": "Volume 1005.48 ml per bottle on the US listing pages (about 34 oz). See conflicts: US dispenser pages show 34 oz in one place and 1.15 oz in another for this refill.", "source_url": "https://www.torkglobal.com/us/en/products/soaps-sanitizers/refills/hand-sanitizer-refills"},
+      "ply": null,
+      "works_with_dispensers": [
+        {"article": "466000", "name": "Tork Skincare Dispenser Stainless Steel S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-sanitizer-refills/400217"},
+        {"article": "466100", "name": "Tork Automatic Soap and Sanitizer Dispenser Stainless Steel S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-sanitizer-refills/400217"},
+        {"article": "571600", "name": "Tork Automatic Soap and Sanitizer Dispenser White S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-sanitizer-refills/400217"},
+        {"article": "571608", "name": "Tork Automatic Soap and Sanitizer Dispenser Black S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-sanitizer-refills/400217"},
+        {"article": "581500", "name": "Tork Soap and Sanitizer Dispenser White S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-sanitizer-refills/400217"},
+        {"article": "581508", "name": "Tork Soap and Sanitizer Dispenser Black S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-sanitizer-refills/400217"},
+        {"article": "651610", "name": "Tork Automatic Soap and Sanitizer Dispenser IoT", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-sanitizer-refills/400217"},
+        {"article": "651618", "name": "Tork Automatic Soap and Sanitizer Dispenser IoT", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-sanitizer-refills/400217"}
+      ],
+      "notes": "Page wording: 'compatible with Tork S4 Skincare dispensers'. The US listing shows 'replaces 400217' against this same article (self-referential; a ca/en page uses article 4002170 for the product, which may be the successor number in Canada -- not recorded as US fact)."
+    },
+    {
+      "article": "400033",
+      "name": "Tork Hair & Body Wash",
+      "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/shower-cream-refills/400033",
+      "system_code_on_page": "S4",
+      "units_per_case": null,
+      "unit_label": "bottles",
+      "per_unit": null,
+      "ply": null,
+      "works_with_dispensers": [
+        {"article": "581500", "name": "Tork Soap and Sanitizer Dispenser White S4", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/shower-cream-refills/400033"}
+      ],
+      "notes": "Not in the lead list; surfaced incidentally. 3-in-1 shampoo, conditioner and shower product; page says suitable for S4 dispensers. Full dispenser list not retrieved."
+    },
+    {
+      "article": "400039",
+      "name": "Tork Extra Mild Hand Washing Foam Soap (2 L, counter mount)",
+      "url": null,
+      "system_code_on_page": null,
+      "units_per_case": null,
+      "unit_label": "bottles",
+      "per_unit": {"text": "2 L refill bottle with tamper-resistant pump, designed for easy gripping (as described on the 571718 dispenser page).", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571718"},
+      "ply": null,
+      "works_with_dispensers": [
+        {"article": "571718", "name": "Tork Counter Mount Foam Soap Dispenser, Chrome Plated", "source_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571718"}
+      ],
+      "notes": "No US product URL for 400039 surfaced (only ca/en). Units per case not confirmed for this article on a US page."
+    },
+    {
+      "article": "120932",
+      "name": "Tork Advanced Soft Centerfeed Hand Towel, 2-Ply",
+      "url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/120932",
+      "system_code_on_page": "M2 - centerfeed hand towel system",
+      "units_per_case": 6,
+      "unit_label": "rolls",
+      "per_unit": {"text": "492.50 ft per roll; 500 sheets per roll; sheet length 11.82 in; roll width 7.60 in; roll diameter 7.80 in.", "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/120932"},
+      "ply": 2,
+      "works_with_dispensers": [
+        {"article": "659028", "name": "Tork Centerfeed Dispenser Red and Smoke M2", "source_url": "https://www.torkglobal.com/us/en/product/659028"}
+      ],
+      "notes": "The refill page's own dispenser list did not render. The 659028 link is from the summarised US 659028 'Works with' list (medium confidence). The 659020 link was seen only on ca/en and is not recorded. No US evidence links 120932 to 559020A / 559028A."
+    },
+    {
+      "article": "121204",
+      "name": "Tork Advanced Soft Centerfeed Hand Towel, 2-Ply, White",
+      "url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/121204",
+      "system_code_on_page": "M2 - centerfeed hand towel system",
+      "units_per_case": 6,
+      "unit_label": "rolls",
+      "per_unit": {"text": "590 ft per roll; 600 sheets per roll; sheet length 11.80 in; roll width 7.60 in; roll diameter 7.70 in.", "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/121204"},
+      "ply": 2,
+      "works_with_dispensers": [
+        {"article": "659028", "name": "Tork Centerfeed Dispenser Red and Smoke M2", "source_url": "https://www.torkglobal.com/us/en/product/659028"}
+      ],
+      "notes": "The refill page's own dispenser list did not render. 659028 link is from the summarised US 659028 list (medium confidence). 659020 link seen only on ca/en -- not recorded. No US evidence links 121204 to 559020A / 559028A."
+    },
+    {
+      "article": "121211",
+      "name": "Tork Advanced Soft Centerfeed Hand Towel",
+      "url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/121211",
+      "system_code_on_page": "M2 centerfeed system",
+      "units_per_case": 6,
+      "unit_label": "rolls",
+      "per_unit": {"text": "590 ft per roll; 600 sheets per roll; sheet length 11.80 in; white.", "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/121211"},
+      "ply": 2,
+      "works_with_dispensers": [
+        {"article": "559020A", "name": "Tork Centerfeed Towel Dispenser White M2", "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/121211"},
+        {"article": "559028A", "name": "Tork Industrial Centerfeed Towel Dispenser Black M2", "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/121211"},
+        {"article": "659028", "name": "Tork Centerfeed Dispenser Red and Smoke M2", "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/121211"},
+        {"article": "659020", "name": "Tork Centerfeed Industrial Paper Towel Dispenser White M2", "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/121211"}
+      ],
+      "notes": "Best-evidenced centerfeed refill: the 559028A dispenser page also names 121211 among its compatible products."
+    },
+    {
+      "article": "100230",
+      "name": "Tork Centerfeed Paper Wiper White M2",
+      "url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/100230",
+      "system_code_on_page": "M2 (from product name)",
+      "units_per_case": 6,
+      "unit_label": "rolls",
+      "per_unit": {"text": "299.92 ft per roll; 305 sheets per roll; sheet length 11.80 in.", "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/100230"},
+      "ply": 1,
+      "works_with_dispensers": [
+        {"article": "559020A", "name": "Tork Centerfeed Towel Dispenser White M2", "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-cleaning-dispensers/centerfeed-dispensers/559020A"},
+        {"article": "659020", "name": "Tork Centerfeed Industrial Paper Towel Dispenser White M2", "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-cleaning-dispensers/centerfeed-dispensers/659020"},
+        {"article": "659028", "name": "Tork Centerfeed Dispenser Red and Smoke M2", "source_url": "https://www.torkglobal.com/us/en/product/659028"}
+      ],
+      "notes": "All three links come from the dispenser pages' compatible-product lists. On the 100230 page itself, 559028A appeared only under 'You might also be interested in' -- not recorded as compatible. 659028 link is from the summarised list (medium confidence)."
+    },
+    {
+      "article": "130251A",
+      "name": "Tork Paper Wiper, Centerfeed",
+      "url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/130251A",
+      "system_code_on_page": "M2 - centerfeed hand towel system (page also shows a 'Universal' entry)",
+      "units_per_case": 4,
+      "unit_label": "rolls",
+      "per_unit": {"text": "419.79 ft per roll; 325 sheets per roll; sheet length 15.50 in; roll width 9 in.", "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/130251A"},
+      "ply": 2,
+      "works_with_dispensers": [
+        {"article": "659028", "name": "Tork Centerfeed Dispenser Red and Smoke M2", "source_url": "https://www.torkglobal.com/us/en/product/659028"}
+      ],
+      "notes": "Page text says the wiper can be used in the 'Tork Performance Centrefeed dispenser'. The 659028 link is from the US 659028 page's 'Works with' section (explicit). No US evidence links 130251A to 559020A / 559028A."
+    },
+    {
+      "article": "132451A",
+      "name": "Tork Industrial Paper Wiper, Centerfeed",
+      "url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/industrial-wiping-papers/132451A",
+      "system_code_on_page": "M2 - centerfeed hand towel system",
+      "units_per_case": 4,
+      "unit_label": "rolls",
+      "per_unit": {"text": "249.38 ft per roll; 190 sheets per roll; sheet length 15.75 in; roll width 10 in; colour blue; no print; no embossing.", "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/industrial-wiping-papers/132451A"},
+      "ply": 4,
+      "works_with_dispensers": [],
+      "notes": "Page describes use in the 'Tork Performance Centrefeed dispenser' but its 'Works with' article list did not render. A dispenser link to 659028 was seen only on a ca/en page (and with a mismatching name) -- not recorded. A US category listing showed 'Rolls per case: 2' next to this name, which the search tool attributed to sibling article 13244101 (492.19 ft)."
+    },
+    {
+      "article": "121202",
+      "name": "Tork Centerfeed Paper Towel White M2",
+      "url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/121202",
+      "system_code_on_page": "M2 (from product name)",
+      "units_per_case": null,
+      "unit_label": "rolls",
+      "per_unit": null,
+      "ply": null,
+      "works_with_dispensers": [
+        {"article": "559028A", "name": "Tork Industrial Centerfeed Towel Dispenser Black M2", "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/121202"},
+        {"article": "559020A", "name": "Tork Centerfeed Towel Dispenser White M2", "source_url": "https://www.torkglobal.com/us/en/product/wiping-cleaning/wiping-papers/centerfeed-papers/121202"},
+        {"article": "659028", "name": "Tork Centerfeed Dispenser Red and Smoke M2", "source_url": "https://www.torkglobal.com/us/en/product/659028"}
+      ],
+      "notes": "Not in the lead list; surfaced because its US page's 'Works with' section names both 559028A and 559020A. Roll specs not queried."
+    }
+  ],
+  "guides": [
+    {
+      "url": "https://www.torkglobal.com/us/en/about/blog/how-to-open-and-refill-a-soap-dispenser",
+      "title": "How to Open and Refill a Commercial Soap Dispenser",
+      "facts": [
+        {"topic": "opening", "applies_to": "Tork wall-mounted soap dispensers (blog does not name article numbers)", "text": "Insert your Tork key into the keyhole at the top of the dispenser, turning it clockwise. Then pull down the front of the dispenser."},
+        {"topic": "key", "applies_to": "Tork wall-mounted soap dispensers", "text": "Key goes in the keyhole at the top; clockwise to open, counterclockwise to lock again after closing."},
+        {"topic": "loading", "applies_to": "S1 and S4 refills", "text": "Check the refill packaging to see whether it has an S1 or S4 nozzle ('You can tell which type of soap nozzle you're dealing with by simply checking on the packaging')."},
+        {"topic": "loading", "applies_to": "S4 nozzle, which the blog associates with Intuition sensor dispensers", "text": "The S4 nozzle is twisted counterclockwise until it clicks. Load the bottle nozzle-down so it sits securely."},
+        {"topic": "loading", "applies_to": "Tork wall-mounted soap dispensers", "text": "Push the front cover back up and turn the key counterclockwise to lock it. If it feels like you have to force the cover shut, readjust the refill and make sure it is properly aligned."},
+        {"topic": "indicator_light", "applies_to": "Tork soap dispensers with Intuition sensor", "text": "A flashing red light means the batteries are nearly out of charge; a steady red light means there is no charge left."},
+        {"topic": "battery", "applies_to": "Tork soap dispensers with Intuition sensor", "text": "Remove the front panel to reach the battery section and replace the batteries with 4 new C batteries."},
+        {"topic": "troubleshooting", "applies_to": "Tork wall-mounted soap dispensers", "text": "Cover will not close without force: the refill is misaligned; take it out/readjust and close again."}
+      ]
+    },
+    {
+      "url": "https://www.torkglobal.com/us/en/about/blog/how-to-install-a-tork-soap-dispenser",
+      "title": "How to Install a Tork Soap Dispenser",
+      "facts": [
+        {"topic": "installation", "applies_to": "wall-mounted Tork soap dispensers", "text": "The mounting surface should be flat and plumb before mounting."},
+        {"topic": "installation", "applies_to": "wall-mounted Tork soap dispensers", "text": "If the wall already has holes that match the template, reuse them; otherwise use the template to mark the spots on the wall and drill new holes."},
+        {"topic": "installation", "applies_to": "wall-mounted Tork soap dispensers", "text": "The template is taped in place and fastened with wall anchors; once it is firmly mounted, line up the back of the dispenser with it and secure with four screws. (Search-tool paraphrase; exact wording of this step not seen.)"},
+        {"topic": "mounting_height", "applies_to": "wall-mounted Tork soap dispensers, especially sensor models", "text": "Allow at least 6 inches of space between the bottom of the dispenser and anything below it. No floor-to-dispenser mounting height is given."},
+        {"topic": "battery", "applies_to": "wall-mounted Intuition sensor soap dispensers", "text": "Load four Type-C batteries into the battery pack, then press the pack into the dispenser until it clicks."},
+        {"topic": "installation", "applies_to": "mirror mounting (adhesive)", "text": "No drilling: peel the protective layer off the tape on the back of the dispenser and press the unit into place for about 30 seconds. Keep the refill and batteries out for at least 30 minutes after mounting."},
+        {"topic": "installation", "applies_to": "counter mount soap dispenser (faucet + hoses)", "text": "The dispenser and faucet should be a maximum of 6 feet apart. Hoses connect to the faucet; position the tube connector backward at a 45-degree angle. Press the prime button 10 times to activate."},
+        {"topic": "battery", "applies_to": "counter mount soap dispenser", "text": "Uses four Type-D batteries."}
+      ]
+    },
+    {
+      "url": "https://www.torkglobal.com/us/en/about/blog/how-to-install-and-refill-a-tork-centerfeed-dispenser",
+      "title": "How to Install and Refill a Tork Centerfeed Dispenser",
+      "facts": [
+        {"topic": "loading", "applies_to": "Tork Centerfeed dispenser (no article numbers named)", "text": "Step four: 'Remove the cardboard core from a fresh Centerfeed roll.' Load the roll so the paper feeds downward."},
+        {"topic": "loading", "applies_to": "Tork Centerfeed dispenser", "text": "'To refill a Tork Centerfeed dispenser, open the cover and funnel door. Next, remove any leftover pieces of paper inside. You can then continue with step four above to load the new roll.'"}
+      ]
+    }
+  ],
+  "accessories": [
+    {"article": "570018", "name": "Mounting Kit for Tork Skincare Dispenser", "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/accessories/soaps-and-sanitizers-accessories/570018", "text": null, "compatible_with": []},
+    {"article": "580180", "name": "Tork Floor Protector Soap and Sanitizer Dispenser Black", "url": "https://www.torkglobal.com/us/en/product/580180", "text": null, "compatible_with": []}
+  ],
+  "conflicts": [
+    "401800 vs 581508/581500: one search summary said refill 401800 'lists the 571508 and 581508 dispensers as compatible' (US URL in the result set), but the dedicated 401800 search said the US page only carries generic wording ('compatible with manual and automatic Tork Skincare dispensers') and that the named article list (466000, 466100, 571600, 571608, 581500, 581508) came from the ca/en page. Recorded only 401800 -> 571608 (attributed to the US 571608 dispenser page). 401800 -> 581508 / 581500 / 571600 / 466100 left unrecorded.",
+    "Bottle volume for S4 1 L refills on US pages is shown three ways: 1005.48 ml (listing pages), 34 oz (product pages for 401813, 401800), and 1.15 oz (some dispenser-page 'Works with' cards, e.g. for 400217) -- 1.15 oz is evidently a data error on Tork's side.",
+    "400217: the US listing shows 'replaces 400217' against article 400217 itself (self-referential). A ca/en page uses 4002170 for 'Tork Hand Sanitizing Alcohol Foam'. No US successor article confirmed.",
+    "Battery type: the US blogs say 4 Type-C batteries for wall-mounted Intuition sensor soap dispensers and 4 Type-D for the counter mount model; the 571718 product page agrees on 4 D cells. No US product page for 571608 / 571600 / 466100 stated a battery type, so the C-cell fact is tied to the blog's 'Intuition sensor' wording, not to those article numbers (which Tork now names 'Automatic Soap and Sanitizer Dispenser').",
+    "571608 naming: current US page title is 'Tork Automatic Soap and Sanitizer Dispenser Black S4'; an older US URL (/product/restroom/toilet-seat-cleaners/liquid-dispensers/571608) is titled 'Tork Intuition(TM) Sensor Skincare Dispenser Black S4'.",
+    "571718: main US page title says 'Chrome Plated' but the spec table lists colour Black; an alternate US URL is titled 'Tork Counter Mount Foam Soap Dispenser Black S26' (system S26 seen in a result title only, not confirmed from spec text). Shipping-unit width/length are swapped between consumer and carton listings.",
+    "581508 / 581500 dimensions are listed as Height 3.90 in, Width 4.40 in, Depth 11.40 in -- height and depth look transposed on Tork's page; recorded as shown.",
+    "581508 'replaces 570028A and 571508' was attributed to a US listing page, not the product page; source_url given is the dispensers category page as the most likely origin.",
+    "132451A: US product page says 4 units per case, a US category listing shows 'Rolls per case: 2' near the same product name (search tool attributes that to 13244101). A ca/en page lists a dispenser numbered 659028 under the name 'Tork Centrefeed Dispenser White M2', which conflicts with the US 659028 being Red and Smoke -- ignored.",
+    "659028 works-with list: only 130251A was explicitly quoted from the US page's 'Works with' section; 120932, 121201, 121202, 121204, 121211, 100230, 120133 were given by the search tool as a summarised list 'on the 659028 page' -- recorded, medium confidence.",
+    "100230 -> 559028A: on the US 100230 page the black dispenser appears only under 'You might also be interested in', not under compatible products. Not recorded."
+  ],
+  "not_found": [
+    "571508: the US page's 'Works with' list (lead: 400020, 400031, 400032, 400217) could not be confirmed; search found none of those article numbers attributed to the US 571508 page.",
+    "Dose counts per bottle: no US refill page returned a doses-per-bottle figure for any S4 refill.",
+    "400031 and 400032: volume and units per case not returned from the US pages.",
+    "401813: the US refill page's dispenser article list (only generic 'Tork S4 Skincare Dispensers' wording returned).",
+    "401815: article numbers of the 'IoT and stainless steel models' its page lists.",
+    "Battery type/quantity on the product pages of 571608, 571600, 466100, 651610, 651618.",
+    "Indicator light colours/meanings on product pages (571608 only says 'LED refill indicator that shows when maintenance is needed').",
+    "Key type / whether a key is supplied for any dispenser (581508 and 559028A say only 'lockable').",
+    "Refill capacity (ml) of 581508/581500/571608/571600/466100 as a dispenser spec.",
+    "Documents (mounting instructions, product sheets) -- no PDF titles or URLs were exposed for any product in search results.",
+    "Mounting height from floor: the US soap install blog gives only the 6-inch clearance below the dispenser.",
+    "AC adapter article number and installation steps for 571718; US product page for refill 400039.",
+    "US centerfeed blog: the page exists at /us/en/ but only step four (remove core, feed downward) and the refill paragraph were attributed to it. The installation steps (template, level bubble, four holes, anchors, screws), key-unlock and funnel-door steps and cleaning advice were visible only via the gb/en version and are therefore NOT recorded.",
+    "Soap open/refill blog: S1 nozzle loading step, any cleaning or further troubleshooting text not returned.",
+    "559028A and 559020A: full 'Works with' article lists on the dispenser pages (US 559020A page lists products by name without codes in the snippet). No US evidence either way for 120932, 121204, 130251A, 132451A on these two dispensers.",
+    "132451A: no US dispenser article number listed as compatible.",
+    "S1-system dispensers: none surfaced on US pages in this run (570020A / 570028A appear only as articles replaced by 581500 / 581508).",
+    "Not queried (budget): 401804 Tork Mildly Scented Hand Washing Foam Soap, 121201, 120133, 13244101, 93T Tork Centerfeed Hand Towel Dispenser, 571719, 653028 Tork Centerfeed Roll Dispenser Red and Smoke W2, product pages of 466000 / 651610 / 651618 / 659020."
+  ]
+}

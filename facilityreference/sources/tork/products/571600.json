@@ -1,0 +1,197 @@
+{
+ "id": "tork:product:571600",
+ "kind": "product",
+ "brand": "Tork",
+ "sku": "571600",
+ "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571600",
+ "final_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571600",
+ "fetched_at": "2026-12-23T01:55:28.706Z",
+ "http_status": 200,
+ "bytes": 690022,
+ "sha256": "3413848b771afcaa4caeb3556177c31e1d0e0d662816e7b1fd52019a91908226",
+ "title": "Tork Automatic Soap and Sanitizer Dispenser White S4",
+ "record": {
+  "productSku": "571600",
+  "productName": "Tork Automatic Soap and Sanitizer Dispenser White S4",
+  "productType": "Dispenser",
+  "brand": "Tork",
+  "category": "Sanitizer",
+  "subCategory": "Foam sanitizer",
+  "variants": [
+   "571600",
+   "571608"
+  ],
+  "successorProductIds": null,
+  "replacingProductIds": null,
+  "isDiscontinued": false,
+  "productStatus": "",
+  "localStatus": "ZA",
+  "validFrom": null,
+  "description": "Tork Automatic Soap and Sanitizer Dispenser in Elevation Design allows you to make a good impression on your guests and can be used with a wide range of skincare products in sealed bottles. It's touch free dispensing secures good hand hygiene for all users. Elevation dispensers have a functional and modern design, that makes a lasting impression on your guests.",
+  "uniqueSellingPoints": [
+   "Sensor driven, touch-free dispensing reduces the risk of cross contamination",
+   "Reduce time for cleaning staff: Certified effortless refilling  in less than 10 sec ",
+   "High-capacity reducing waste: Helps reduce consumption by up to 50%***",
+   "Helps secure good hand hygiene: Factory-sealed bottle with a new pump for every refill helps reduce risk of contamination and protect the formulations all the way to the hands.",
+   "Reliable performance and intuitive maintenance with an LED refill indicator that shows when maintance is needed, delivers peace of mind."
+  ],
+  "references": [
+   "***  Essity test: Using Tork Foam Soap 0,4 ml/push vs Tork Liquid Soap 1,0ml/push in 1000ml refill in an Elevation dispenser "
+  ],
+  "systemName": "S4 - Soap and Sanitizer System",
+  "systemCode": "S4",
+  "quality": "Universal",
+  "designLine": "Elevation",
+  "dispenserType": "Sensor",
+  "dispenserPlacement": [
+   "Wall"
+  ],
+  "dispenserSize": "Standard",
+  "compatibleProducts": [
+   "400217",
+   "400020",
+   "400032",
+   "401800",
+   "401811",
+   "401815",
+   "400031",
+   "401804",
+   "401801"
+  ],
+  "coN_Pieces": 1,
+  "coN_PackagingMaterial": "Box",
+  "trP_Pieces": 4,
+  "trP_CON": 4,
+  "trP_Pieces_formatted": "4 (4 CON)",
+  "trP_PackagingMaterial": "Carton",
+  "paL_TRP": 72,
+  "productPDPURL": "product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/571600",
+  "formattedAttribute": "Sensor, White",
+  "color": [
+   "White"
+  ],
+  "systems": [
+   {
+    "code": "S4",
+    "name": "S4 - Soap and Sanitizer System"
+   }
+  ],
+  "keyBenefits": [
+   {
+    "short": "Sensor",
+    "long": "Sensor dispensing gives your guests the ultimate no-touch experience"
+   },
+   {
+    "short": "Elevation",
+    "long": "Leave a lasting impression on your guests with this sleek modern design"
+   },
+   {
+    "short": "Flexibility",
+    "long": "All our refills whether soap/sanitizer foam or liquid are compatible with one dispenser system."
+   }
+  ],
+  "specialDemands": [
+   {
+    "code": "Tork Vision Cleaning Enabled",
+    "description": "Tork Vision Cleaning Enabled"
+   }
+  ],
+  "productDataAttributes": [
+   {
+    "name": "System",
+    "value": "S4 - Soap and Sanitizer System"
+   },
+   {
+    "name": "Quality",
+    "value": "Universal"
+   },
+   {
+    "name": "Height",
+    "value": "10.90 in"
+   },
+   {
+    "name": "Width",
+    "value": "4.41 in"
+   },
+   {
+    "name": "Depth",
+    "value": "5.04 in"
+   },
+   {
+    "name": "Material",
+    "value": "Plastic"
+   },
+   {
+    "name": "Color",
+    "value": "White"
+   }
+  ],
+  "attributes": [
+   {
+    "code": "roll-net-weight",
+    "name": "Roll/Piece Net Weight",
+    "unit": "lb",
+    "value": "1.5"
+   },
+   {
+    "code": "kind-of-material",
+    "name": "Dispenser Material",
+    "unit": null,
+    "value": "Plastic"
+   },
+   {
+    "code": "product-size",
+    "name": "Size",
+    "unit": null,
+    "value": "Standard"
+   },
+   {
+    "code": "dispenser-placement",
+    "name": "Dispenser Placement",
+    "unit": null,
+    "value": "Wall"
+   },
+   {
+    "code": "dispenser-type",
+    "name": "Dispenser Type",
+    "unit": null,
+    "value": "Sensor"
+   },
+   {
+    "code": "length-without-packaging",
+    "name": "Product length/depth (without packaging)",
+    "unit": "in",
+    "value": "5.04"
+   },
+   {
+    "code": "width-without-packaging",
+    "name": "Product width (without packaging)",
+    "unit": "in",
+    "value": "4.41"
+   },
+   {
+    "code": "height-without-packaging",
+    "name": "Product height (without packaging)",
+    "unit": "in",
+    "value": "10.9"
+   }
+  ],
+  "productDocuments": [
+   {
+    "type": "Mounting Instructions",
+    "url": "https://tork-images.essity.com/images-c5/351/189351/original/571600-571608-foam-skincare-auto-dispenser-manual.pdf"
+   },
+   {
+    "type": "Safety Data Sheet",
+    "url": "https://tork-images.essity.com/images-c5/227/663227/original/ec-doc-tork-automatic-soap-and-sanitizer-dispenser-iot-651610-651618-460017-2025-11-20-signed.pdf"
+   }
+  ],
+  "downloads": [
+   {
+    "title": "MOUNTING INSTRUCTIONS VIDEO",
+    "url": "https://www.youtube.com/playlist?list=PL3QjHYL7UkMDVg3aodpkqm9bHwqGyjFlD"
+   }
+  ]
+ },
+ "page_text": "Back\nHome\n/\nSoaps & Sanitizers\n/\nDispensers\n/\nSoaps and sanitizers dispensers\n/\nTork Automatic Soap and Sanitizer Dispenser White S4\n1 / 7\n1 of 7\n571600\nTork Automatic Soap and Sanitizer Dispenser White S4\nColor\n+ More\nDispenser Type\nSensor\nDesign Line\nElevation\nDownload data sheet\nCertified by\nLearn more\nTork Vision Cleaning Enabled\nKey benefits\nDescription\nSpecs\nDelivery\nResources\nReviews\nKey benefits\nSensor\nSensor dispensing gives your guests the ultimate no-touch experience\nElevation\nLeave a lasting impression on your guests with this sleek modern design\nFlexibility\nAll our refills whether soap/sanitizer foam or liquid are compatible with one dispenser system.\nDescription\nTork Automatic Soap and Sanitizer Dispenser in Elevation Design allows you to make a good impression on your guests and can be used with a wide range of skincare products in sealed bottles. It's touch free dispensing secures good hand hygiene for all users. Elevation dispensers have a functional and modern design, that makes a lasting impression on your guests.\nDisclaimers\nSensor driven, touch-free dispensing reduces the risk of cross contamination\nReduce time for cleaning staff: Certified effortless refilling in less than 10 sec\nHigh-capacity reducing waste: Helps reduce consumption by up to 50%***\nHelps secure good hand hygiene: Factory-sealed bottle with a new pump for every refill helps reduce risk of contamination and protect the formulations all the way to the hands.\nReliable performance and intuitive maintenance with an LED refill indicator that shows when maintance is needed, delivers peace of mind.\nWorks with\n400020\nTork Odor-Control Hand Washing Liquid Soap\n400031\nTork Extra Mild Hand Washing Liquid Soap\n400032\nTork Luxury Hand Washing Liquid Soap\n400217\nTork Hand Sanitizing Alcohol Foam\n401800\nTork Clarity Hand Washing Foam Soap\n401804\nTork Mildly Scented Hand Washing Foam Soap\n401811\nTork Extra Mild Hand Washing Foam Soap\n401815\nTork Antimicrobial Hand Washing Foam Soap\nProduct specifications\nSystem\nS4 - Soap and Sanitizer System\nQuality\nUniversal\nHeight\n10.90 in\nWidth\n4.41 in\nDepth\n5.04 in\nMaterial\nPlastic\nColor\nWhite\nDelivery details\nConsumer units (CON)\nTransport Units (TRP)\nPallet (PAL)\nEAN\n73286627391\n10073286627398\n7322540845631\nPackage material\nBox\nCarton\n-\nUnits\n1\n4 (4 CON)\n288(72 TRP)\nGross weight\n1.50 lb\n8.70 lb\n626.36 lb\nHeight\n5.51 in\n13.50 in\n81 in\nLength\n6.10 in\n12.52 in\n50 in\nWidth\n11.81 in\n11.61 in\n34.88 in\nNet weight\n1.50 lb\n6 lb\n432.01 lb\nVolume\n0.23 ft3\n1.14 ft3\n81.74 ft3\nLayer per Pallet\n-\n-\n6\nTransport Units per Layer\n-\n-\n12\nConsumer units (CON)\nEAN\n73286627391\nPackage material\nBox\nUnits\n1\nGross weight\n1.50 lb\nHeight\n5.51 in\nLength\n6.10 in\nWidth\n11.81 in\nNet weight\n1.50 lb\nVolume\n0.23 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nTransport Units (TRP)\nEAN\n10073286627398\nPackage material\nCarton\nUnits\n4 (4 CON)\nGross weight\n8.70 lb\nHeight\n13.50 in\nLength\n12.52 in\nWidth\n11.61 in\nNet weight\n6 lb\nVolume\n1.14 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nPallet (PAL)\nEAN\n7322540845631\nPackage material\n-\nUnits\n288(72 TRP)\nGross weight\n626.36 lb\nHeight\n81 in\nLength\n50 in\nWidth\n34.88 in\nNet weight\n432.01 lb\nVolume\n81.74 ft3\nLayer per Pallet\n6\nTransport Units per Layer\n12\nResources\nReviews\nDisclaimers\nTork Automatic Soap and Sanitizer Dispenser White S4\nWhere to buy"
+}

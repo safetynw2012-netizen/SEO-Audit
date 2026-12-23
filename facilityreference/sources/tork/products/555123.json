@@ -1,0 +1,100 @@
+{
+ "id": "tork:product:555123",
+ "kind": "product",
+ "brand": "Tork",
+ "sku": "555123",
+ "url": "https://www.torkglobal.com/us/en/product/555123",
+ "final_url": "https://www.torkglobal.com/us/en/product/555123",
+ "fetched_at": "2026-12-23T01:55:41.343Z",
+ "http_status": 200,
+ "bytes": 618950,
+ "sha256": "415b172d540f87b2b8dd3779c4b4c851a59e01d0e9c37a61bc8a3a598873725e",
+ "title": "Tork Xpress Adapter for Compressed Multifold Hand Towels",
+ "record": {
+  "productSku": "555123",
+  "productName": "Tork Xpress Adapter for Compressed Multifold Hand Towels",
+  "productType": "Accessory",
+  "brand": "Tork",
+  "category": "Paper towels",
+  "subCategory": "Multifold Hand Towels",
+  "variants": null,
+  "successorProductIds": null,
+  "replacingProductIds": null,
+  "isDiscontinued": false,
+  "productStatus": "",
+  "localStatus": "ZA",
+  "validFrom": "2024-08-01T22:00:00Z",
+  "description": "This new adapter is compatible with H2 Elevation dispensers 553020, 553028, 553120, 553128 manufactured before 2019 that feature an oval mouth. It will avoid the cost of replacing dispensers when using Tork Xpress Compressed Multifold Hand Towels (424834 and 420590).",
+  "uniqueSellingPoints": [
+   "One-at-a-time dispensing for increased hygiene",
+   "Easy installation",
+   "No hardware required",
+   "Increase capacity instantly with pairing of compressed multifold refills",
+   "Easy to remove and clean"
+  ],
+  "references": [],
+  "systemName": "H2 - Multifold Hand Towel System",
+  "systemCode": "H2",
+  "quality": "Universal",
+  "designLine": "Other dispenser",
+  "dispenserType": "",
+  "dispenserPlacement": null,
+  "dispenserSize": "",
+  "compatibleProducts": [],
+  "coN_Pieces": 2,
+  "coN_PackagingMaterial": "none",
+  "trP_Pieces": 4,
+  "trP_CON": 2,
+  "trP_Pieces_formatted": "4 (2 CON)",
+  "trP_PackagingMaterial": "Carton",
+  "paL_TRP": 156,
+  "productPDPURL": "product/555123",
+  "formattedAttribute": "Universal, Grey",
+  "color": [
+   "Grey"
+  ],
+  "systems": [
+   {
+    "code": "H2",
+    "name": "H2 - Multifold Hand Towel System"
+   }
+  ],
+  "keyBenefits": [],
+  "specialDemands": [],
+  "productDataAttributes": [
+   {
+    "name": "System",
+    "value": "H2 - Multifold Hand Towel System"
+   },
+   {
+    "name": "Quality",
+    "value": "Universal"
+   },
+   {
+    "name": "Material",
+    "value": "Plastic"
+   },
+   {
+    "name": "Color",
+    "value": "Grey"
+   }
+  ],
+  "attributes": [
+   {
+    "code": "roll-net-weight",
+    "name": "Roll/Piece Net Weight",
+    "unit": "lb",
+    "value": "0.119"
+   },
+   {
+    "code": "kind-of-material",
+    "name": "Dispenser Material",
+    "unit": null,
+    "value": "Plastic"
+   }
+  ],
+  "productDocuments": [],
+  "downloads": []
+ },
+ "page_text": "Back\nHome\n/\nTork Xpress Adapter for Compressed Multifold Hand Towels\n1 / 3\n1 of 3\n555123\nTork Xpress Adapter for Compressed Multifold Hand Towels\nDesign Line\nOther dispenser\nSub Category\nMultifold Hand Towels\nDownload data sheet\nDescription\nSpecs\nDelivery\nResources\nReviews\nDescription\nThis new adapter is compatible with H2 Elevation dispensers 553020, 553028, 553120, 553128 manufactured before 2019 that feature an oval mouth. It will avoid the cost of replacing dispensers when using Tork Xpress Compressed Multifold Hand Towels (424834 and 420590).\nOne-at-a-time dispensing for increased hygiene\nEasy installation\nNo hardware required\nIncrease capacity instantly with pairing of compressed multifold refills\nEasy to remove and clean\nProduct specifications\nSystem\nH2 - Multifold Hand Towel System\nQuality\nUniversal\nMaterial\nPlastic\nColor\nGrey\nDelivery details\nConsumer units (CON)\nTransport Units (TRP)\nPallet (PAL)\nEAN\n73286668950\n10073286668957\n7322542470282\nPackage material\nnone\nCarton\n-\nUnits\n2\n4 (2 CON)\n624(156 TRP)\nGross weight\n0.24 lb\n1.25 lb\n195.69 lb\nHeight\n2.99 in\n6.30 in\n81.89 in\nLength\n5 in\n15.16 in\n45.47 in\nWidth\n10 in\n10.43 in\n41.73 in\nNet weight\n0.24 lb\n0.48 lb\n74.29 lb\nVolume\n0.09 ft3\n0.58 ft3\n89.93 ft3\nLayer per Pallet\n-\n-\n13\nTransport Units per Layer\n-\n-\n12\nConsumer units (CON)\nEAN\n73286668950\nPackage material\nnone\nUnits\n2\nGross weight\n0.24 lb\nHeight\n2.99 in\nLength\n5 in\nWidth\n10 in\nNet weight\n0.24 lb\nVolume\n0.09 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nTransport Units (TRP)\nEAN\n10073286668957\nPackage material\nCarton\nUnits\n4 (2 CON)\nGross weight\n1.25 lb\nHeight\n6.30 in\nLength\n15.16 in\nWidth\n10.43 in\nNet weight\n0.48 lb\nVolume\n0.58 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nPallet (PAL)\nEAN\n7322542470282\nPackage material\n-\nUnits\n624(156 TRP)\nGross weight\n195.69 lb\nHeight\n81.89 in\nLength\n45.47 in\nWidth\n41.73 in\nNet weight\n74.29 lb\nVolume\n89.93 ft3\nLayer per Pallet\n13\nTransport Units per Layer\n12\nResources\nReviews\nTork Xpress Adapter for Compressed Multifold Hand Towels\nWhere to buy"
+}

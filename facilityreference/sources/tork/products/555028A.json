@@ -1,0 +1,191 @@
+{
+ "id": "tork:product:555028A",
+ "kind": "product",
+ "brand": "Tork",
+ "sku": "555028A",
+ "url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-toilet-paper-dispensers/555028A",
+ "final_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-toilet-paper-dispensers/555028A",
+ "fetched_at": "2026-12-23T01:55:38.055Z",
+ "http_status": 200,
+ "bytes": 726672,
+ "sha256": "d669f6ccba446e20d85ac9eec1b230f5de4db60c4feffa876eb3d9751b89678b",
+ "title": "Tork Mini Jumbo Toilet Paper Roll Dispenser Black T2",
+ "record": {
+  "productSku": "555028A",
+  "productName": "Tork Mini Jumbo Toilet Paper Roll Dispenser Black T2",
+  "productType": "Dispenser",
+  "brand": "Tork",
+  "category": "Toilet paper",
+  "subCategory": "Jumbo Roll Toilet Paper Refills",
+  "variants": [
+   "555020A",
+   "555028A"
+  ],
+  "successorProductIds": null,
+  "replacingProductIds": null,
+  "isDiscontinued": false,
+  "productStatus": "",
+  "localStatus": "ZA",
+  "validFrom": null,
+  "description": "The Tork Mini Jumbo Bath Tissue Dispenser in Elevation Design is designed for medium to high-traffic washrooms where time efficiency and reduced cost are important. The high capacity saves maintenance time and ensures that paper is always available. Tork Elevation dispensers have a functional, modern design, that makes a lasting impression on your guests.",
+  "uniqueSellingPoints": [
+   "Smart, stub-roll holder allows for full roll consumption to minimize waste",
+   "Optimal roll brake avoids free spinning rolls and therefore reduces consumption",
+   "See-through window indicates when it's time to refill"
+  ],
+  "references": [],
+  "systemName": "T2 - Mini Jumbo toilet paper system",
+  "systemCode": "T2",
+  "quality": "Universal",
+  "designLine": "Elevation",
+  "dispenserType": "Manual",
+  "dispenserPlacement": [
+   "Wall"
+  ],
+  "dispenserSize": "High Capacity",
+  "compatibleProducts": [
+   "12024402",
+   "12013903",
+   "11020602"
+  ],
+  "coN_Pieces": 1,
+  "coN_PackagingMaterial": "Box",
+  "trP_Pieces": 1,
+  "trP_CON": 1,
+  "trP_Pieces_formatted": "1 (1 CON)",
+  "trP_PackagingMaterial": "Carton",
+  "paL_TRP": 176,
+  "productPDPURL": "product/toilet-paper/dispensers/jumbo-toilet-paper-dispensers/555028A",
+  "formattedAttribute": "Manual, Black",
+  "color": [
+   "Black"
+  ],
+  "systems": [
+   {
+    "code": "T2",
+    "name": "T2 - Mini Jumbo toilet paper system"
+   }
+  ],
+  "keyBenefits": [
+   {
+    "short": "High traffic",
+    "long": "Suitable for high traffic areas such as airports and sports arenas"
+   },
+   {
+    "short": "Lockable",
+    "long": "Versatile lock mechanism helps control misuse"
+   },
+   {
+    "short": "Tork Vision Cleaning enabled",
+    "long": "Make restroom maintenance easy and efficient with real-time data from Tork Vision Cleaning."
+   },
+   {
+    "short": "ADA compliant",
+    "long": "Adheres to Americans with Disabilities Act (ADA) standards and regulations"
+   },
+   {
+    "short": "Elevation",
+    "long": "Leave a lasting impression on your guests with this sleek modern design"
+   }
+  ],
+  "specialDemands": [
+   {
+    "code": "ADA compliant",
+    "description": "Meets the accessibility requirements of the U.S. Americans with Disabilities Act (ADA), helping ensure the dispenser can be used by people with a wide range of abilities."
+   }
+  ],
+  "productDataAttributes": [
+   {
+    "name": "System",
+    "value": "T2 - Mini Jumbo toilet paper system"
+   },
+   {
+    "name": "Quality",
+    "value": "Universal"
+   },
+   {
+    "name": "Height",
+    "value": "10.80 in"
+   },
+   {
+    "name": "Width",
+    "value": "13.60 in"
+   },
+   {
+    "name": "Depth",
+    "value": "5.20 in"
+   },
+   {
+    "name": "Material",
+    "value": "Plastic"
+   },
+   {
+    "name": "Color",
+    "value": "Black"
+   }
+  ],
+  "attributes": [
+   {
+    "code": "roll-net-weight",
+    "name": "Roll/Piece Net Weight",
+    "unit": "lb",
+    "value": "2.09699"
+   },
+   {
+    "code": "kind-of-material",
+    "name": "Dispenser Material",
+    "unit": null,
+    "value": "Plastic"
+   },
+   {
+    "code": "product-size",
+    "name": "Size",
+    "unit": null,
+    "value": "High Capacity"
+   },
+   {
+    "code": "dispenser-placement",
+    "name": "Dispenser Placement",
+    "unit": null,
+    "value": "Wall"
+   },
+   {
+    "code": "dispenser-type",
+    "name": "Dispenser Type",
+    "unit": null,
+    "value": "Manual"
+   },
+   {
+    "code": "length-without-packaging",
+    "name": "Product length/depth (without packaging)",
+    "unit": "in",
+    "value": "5.2"
+   },
+   {
+    "code": "width-without-packaging",
+    "name": "Product width (without packaging)",
+    "unit": "in",
+    "value": "13.6"
+   },
+   {
+    "code": "height-without-packaging",
+    "name": "Product height (without packaging)",
+    "unit": "in",
+    "value": "10.8"
+   }
+  ],
+  "productDocuments": [
+   {
+    "type": "Mounting Instructions",
+    "url": "https://tork-images.essity.com/images-c5/820/382820/original/555020a-555028a-elevation-t2-jrt-dispenser-manual.pdf"
+   }
+  ],
+  "downloads": [
+   {
+    "title": "MOUNTING INSTRUCTIONS VIDEO",
+    "url": "https://www.youtube.com/playlist?list=PL3QjHYL7UkMBzIZHg97_Ohs4iq4hJFuqI"
+   }
+  ]
+ },
+ "page_text": "Back\nHome\n/\nToilet paper\n/\nDispensers\n/\nJumbo toilet paper dispensers\n/\nTork Mini Jumbo Toilet Paper Roll Dispenser Black T2\n1 / 8\n1 of 8\n555028A\nTork Mini Jumbo Toilet Paper Roll Dispenser Black T2\nColor\n+ More\nDesign Line\nElevation\nDispenser Size\nHigh Capacity\nSub Category\nJumbo Roll Toilet Paper Refills\nDownload data sheet\nCertified by\nLearn more\nADA compliant\nKey benefits\nDescription\nSpecs\nDelivery\nResources\nReviews\nKey benefits\nHigh traffic\nSuitable for high traffic areas such as airports and sports arenas\nLockable\nVersatile lock mechanism helps control misuse\nTork Vision Cleaning enabled\nMake restroom maintenance easy and efficient with real-time data from Tork Vision Cleaning.\nADA compliant\nAdheres to Americans with Disabilities Act (ADA) standards and regulations\nDescription\nThe Tork Mini Jumbo Bath Tissue Dispenser in Elevation Design is designed for medium to high-traffic washrooms where time efficiency and reduced cost are important. The high capacity saves maintenance time and ensures that paper is always available. Tork Elevation dispensers have a functional, modern design, that makes a lasting impression on your guests.\nSmart, stub-roll holder allows for full roll consumption to minimize waste\nOptimal roll brake avoids free spinning rolls and therefore reduces consumption\nSee-through window indicates when it's time to refill\nWorks with\n11020602\nTork Advanced Soft Mini Jumbo Bath Tissue Roll\n12013903\nTork Mini Jumbo Toilet Paper Roll White T2\n12024402\nTork Advanced Mini Jumbo Bath Tissue Roll, 2-Ply\nProduct specifications\nSystem\nT2 - Mini Jumbo toilet paper system\nQuality\nUniversal\nHeight\n10.80 in\nWidth\n13.60 in\nDepth\n5.20 in\nMaterial\nPlastic\nColor\nBlack\nDelivery details\nConsumer units (CON)\nTransport Units (TRP)\nPallet (PAL)\nEAN\n10073286621303\n10073286621303\n7322540846621\nPackage material\nBox\nCarton\n-\nUnits\n1\n1 (1 CON)\n176(176 TRP)\nGross weight\n2.10 lb\n2.75 lb\n484.63 lb\nHeight\n10.79 in\n11.50 in\n92 in\nLength\n13.58 in\n13.86 in\n43 in\nWidth\n5.20 in\n5.39 in\n38.50 in\nNet weight\n2.10 lb\n2.10 lb\n369.07 lb\nVolume\n0.44 ft3\n0.50 ft3\n88.14 ft3\nLayer per Pallet\n-\n-\n8\nTransport Units per Layer\n-\n-\n22\nConsumer units (CON)\nEAN\n10073286621303\nPackage material\nBox\nUnits\n1\nGross weight\n2.10 lb\nHeight\n10.79 in\nLength\n13.58 in\nWidth\n5.20 in\nNet weight\n2.10 lb\nVolume\n0.44 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nTransport Units (TRP)\nEAN\n10073286621303\nPackage material\nCarton\nUnits\n1 (1 CON)\nGross weight\n2.75 lb\nHeight\n11.50 in\nLength\n13.86 in\nWidth\n5.39 in\nNet weight\n2.10 lb\nVolume\n0.50 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nPallet (PAL)\nEAN\n7322540846621\nPackage material\n-\nUnits\n176(176 TRP)\nGross weight\n484.63 lb\nHeight\n92 in\nLength\n43 in\nWidth\n38.50 in\nNet weight\n369.07 lb\nVolume\n88.14 ft3\nLayer per Pallet\n8\nTransport Units per Layer\n22\nResources\nReviews"
+}

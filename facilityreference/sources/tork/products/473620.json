@@ -1,0 +1,188 @@
+{
+ "id": "tork:product:473620",
+ "kind": "product",
+ "brand": "Tork",
+ "sku": "473620",
+ "url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/coreless-toilet-paper-dispensers/473620",
+ "final_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/coreless-toilet-paper-dispensers/473620",
+ "fetched_at": "2026-12-23T01:55:34.353Z",
+ "http_status": 200,
+ "bytes": 715709,
+ "sha256": "0dcf0c098da3e9b34982cffd04bef584c3c81bc93eb012c4469fe5348753a269",
+ "title": "Tork OptiServe® 4-Roll Coreless Toilet Paper Dispenser White T7/T5",
+ "record": {
+  "productSku": "473620",
+  "productName": "Tork OptiServe® 4-Roll Coreless Toilet Paper Dispenser White T7/T5",
+  "productType": "Dispenser",
+  "brand": "Tork",
+  "category": "Toilet paper",
+  "subCategory": "Coreless Toilet Paper",
+  "variants": [
+   "473620",
+   "473628"
+  ],
+  "successorProductIds": null,
+  "replacingProductIds": null,
+  "isDiscontinued": false,
+  "productStatus": "",
+  "localStatus": "ZA",
+  "validFrom": "2024-08-01T22:00:00Z",
+  "description": "Tork OptiServe® Coreless is a high-capacity toilet paper system for facilities where efficiency, sustainability and providing a great experience are key. It´s a better alternative than conventional toilet paper and traditional jumbo rolls. The wide offer of dispensers means different needs within a facility can be met with only one type of toilet paper. Compared to conventional toilet paper, Tork OptiServe coreless rolls hold 2x more paper and have no core and no wrap creating much less waste\n",
+  "uniqueSellingPoints": [
+   "High capacity: holds 4 compact rolls that serve up to 312 guests\n",
+   "High capacity: refill less often and save time\n",
+   "Fast to load\n",
+   "Half the storage space needed",
+   "Touchless, automatic roll-transfer for better hygiene",
+   "Easy to find tail eliminates need to reach inside dispenser",
+   "Certified Easy to use for washroom users and cleaners"
+  ],
+  "references": [],
+  "systemName": "T7 - Coreless toilet paper system",
+  "systemCode": "T7",
+  "quality": "Universal",
+  "designLine": "Elevation",
+  "dispenserType": "Manual",
+  "dispenserPlacement": [
+   "Wall"
+  ],
+  "dispenserSize": "High Capacity",
+  "compatibleProducts": [
+   "472880",
+   "472884",
+   "472881",
+   "472882",
+   "472885"
+  ],
+  "coN_Pieces": 1,
+  "coN_PackagingMaterial": "Box",
+  "trP_Pieces": 1,
+  "trP_CON": 1,
+  "trP_Pieces_formatted": "1 (1 CON)",
+  "trP_PackagingMaterial": "Carton",
+  "paL_TRP": 108,
+  "productPDPURL": "product/toilet-paper/dispensers/coreless-toilet-paper-dispensers/473620",
+  "formattedAttribute": "Manual, White",
+  "color": [
+   "White"
+  ],
+  "systems": [
+   {
+    "code": "T7",
+    "name": "T7 - Coreless toilet paper system"
+   }
+  ],
+  "keyBenefits": [
+   {
+    "short": "High traffic",
+    "long": "Suitable for high traffic areas such as airports and sports arenas"
+   },
+   {
+    "short": "Lockable",
+    "long": "Versatile lock mechanism helps control misuse"
+   },
+   {
+    "short": "ADA compliant",
+    "long": "Adheres to Americans with Disabilities Act (ADA) standards and regulations"
+   }
+  ],
+  "specialDemands": [],
+  "productDataAttributes": [
+   {
+    "name": "System",
+    "value": "T7 - Coreless toilet paper system"
+   },
+   {
+    "name": "Quality",
+    "value": "Universal"
+   },
+   {
+    "name": "Height",
+    "value": "7.36 in"
+   },
+   {
+    "name": "Width",
+    "value": "13.07 in"
+   },
+   {
+    "name": "Depth",
+    "value": "13.07 in"
+   },
+   {
+    "name": "Material",
+    "value": "Plastic"
+   },
+   {
+    "name": "Color",
+    "value": "White"
+   }
+  ],
+  "attributes": [
+   {
+    "code": "roll-net-weight",
+    "name": "Roll/Piece Net Weight",
+    "unit": "lb",
+    "value": "4.630004"
+   },
+   {
+    "code": "kind-of-material",
+    "name": "Dispenser Material",
+    "unit": null,
+    "value": "Plastic"
+   },
+   {
+    "code": "product-size",
+    "name": "Size",
+    "unit": null,
+    "value": "High Capacity"
+   },
+   {
+    "code": "dispenser-placement",
+    "name": "Dispenser Placement",
+    "unit": null,
+    "value": "Wall"
+   },
+   {
+    "code": "dispenser-type",
+    "name": "Dispenser Type",
+    "unit": null,
+    "value": "Manual"
+   },
+   {
+    "code": "length-without-packaging",
+    "name": "Product length/depth (without packaging)",
+    "unit": "in",
+    "value": "13.071"
+   },
+   {
+    "code": "width-without-packaging",
+    "name": "Product width (without packaging)",
+    "unit": "in",
+    "value": "13.071"
+   },
+   {
+    "code": "height-without-packaging",
+    "name": "Product height (without packaging)",
+    "unit": "in",
+    "value": "7.362"
+   }
+  ],
+  "productDocuments": [
+   {
+    "type": "Mounting Instructions",
+    "url": "https://tork-images.essity.com/images-c5/482/541482/original/tork-optiserve-coreless-toilet-paper-4-roll-dispenser-instruction-manual.pdf"
+   }
+  ],
+  "downloads": [
+   {
+    "title": "MOUNTING INSTRUCTIONS VIDEO",
+    "url": "https://www.torkglobal.com/iv/coreless/4roll/"
+   },
+   {
+    "title": "BIM OBJECT",
+    "url": "https://www.bimobject.com/essity-na/product/473620"
+   }
+  ]
+ },
+ "page_text": "Back\nHome\n/\nToilet paper\n/\nDispensers\n/\nCoreless roll dispenser\n/\nTork OptiServe® 4-Roll Coreless Toilet Paper Dispenser White T7/T5\n1 / 5\n1 of 5\n473620\nTork OptiServe\n®\n4-Roll Coreless Toilet Paper Dispenser White T7/T5\nColor\n+ More\nDesign Line\nElevation\nDispenser Size\nHigh Capacity\nSub Category\nCoreless Toilet Paper\nDownload data sheet\nKey benefits\nDescription\nSpecs\nDelivery\nResources\nReviews\nKey benefits\nHigh traffic\nSuitable for high traffic areas such as airports and sports arenas\nLockable\nVersatile lock mechanism helps control misuse\nADA compliant\nAdheres to Americans with Disabilities Act (ADA) standards and regulations\nDescription\nTork OptiServe® Coreless is a high-capacity toilet paper system for facilities where efficiency, sustainability and providing a great experience are key. It´s a better alternative than conventional toilet paper and traditional jumbo rolls. The wide offer of dispensers means different needs within a facility can be met with only one type of toilet paper. Compared to conventional toilet paper, Tork OptiServe coreless rolls hold 2x more paper and have no core and no wrap creating much less waste\nHigh capacity: holds 4 compact rolls that serve up to 312 guests\nHigh capacity: refill less often and save time\nFast to load\nHalf the storage space needed\nTouchless, automatic roll-transfer for better hygiene\nEasy to find tail eliminates need to reach inside dispenser\nCertified Easy to use for washroom users and cleaners\nWorks with\n472880\nTork OptiServe® Coreless Toilet Paper - 2 ply\n472881\nTork OptiServe® Coreless Toilet Paper - 2 ply\n472882\nTork OptiServe® Coreless Toilet Paper - 2 ply\n472884\nTork OptiServe® Coreless Toilet Paper - 2 ply\n472885\nTork OptiServe® Coreless Toilet Paper - 2 ply\nProduct specifications\nSystem\nT7 - Coreless toilet paper system\nQuality\nUniversal\nHeight\n7.36 in\nWidth\n13.07 in\nDepth\n13.07 in\nMaterial\nPlastic\nColor\nWhite\nDelivery details\nConsumer units (CON)\nTransport Units (TRP)\nPallet (PAL)\nEAN\n10073286666670\n10073286666670\n7322542437926\nPackage material\nBox\nCarton\n-\nUnits\n1\n1 (1 CON)\n108(108 TRP)\nGross weight\n5.40 lb\n5.40 lb\n582.87 lb\nHeight\n7.36 in\n7.36 in\n88.35 in\nLength\n13.07 in\n13.07 in\n39.21 in\nWidth\n13.07 in\n13.07 in\n39.21 in\nNet weight\n4.63 lb\n4.63 lb\n500.04 lb\nVolume\n0.73 ft3\n0.73 ft3\n78.61 ft3\nLayer per Pallet\n-\n-\n12\nTransport Units per Layer\n-\n-\n9\nConsumer units (CON)\nEAN\n10073286666670\nPackage material\nBox\nUnits\n1\nGross weight\n5.40 lb\nHeight\n7.36 in\nLength\n13.07 in\nWidth\n13.07 in\nNet weight\n4.63 lb\nVolume\n0.73 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nTransport Units (TRP)\nEAN\n10073286666670\nPackage material\nCarton\nUnits\n1 (1 CON)\nGross weight\n5.40 lb\nHeight\n7.36 in\nLength\n13.07 in\nWidth\n13.07 in\nNet weight\n4.63 lb\nVolume\n0.73 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nPallet (PAL)\nEAN\n7322542437926\nPackage material\n-\nUnits\n108(108 TRP)\nGross weight\n582.87 lb\nHeight\n88.35 in\nLength\n39.21 in\nWidth\n39.21 in\nNet weight\n500.04 lb\nVolume\n78.61 ft3\nLayer per Pallet\n12\nTransport Units per Layer\n9\nResources\nReviews"
+}

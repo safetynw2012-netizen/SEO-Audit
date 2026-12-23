@@ -1,0 +1,275 @@
+{
+  "brand": "Georgia-Pacific GP PRO (enMotion, plus SofPull, Compact, Pacific Blue Ultra)",
+  "manufacturer_domains": ["gppro.com", "www.gppro.com", "catalog.gppro.com", "www3.gppro.com", "gp.com"],
+  "documentation": {
+    "a_refill_compatibility": {
+      "status": "yes",
+      "url": "https://www.gppro.com/gp/gppro/p/59462A",
+      "example": "59462A product page: compatible with enMotion 10\" paper towel refills 89460, 89470, 89480, 89485 and 89490. Reverse mapping also exists on the refill page (https://www.gppro.com/gp/gppro/p/89460): compatible with enMotion 10\" dispensers 59462A, 59407A, 59460A, 59488A, 59447A, 59487A. Help page https://www.gppro.com/gp/dispenser-help/enmotion/recessed-automated-towel lists 8\" rolls 89420, 89430, 89440, 89410 for the 8\" recessed dispenser."
+    },
+    "b_replacement_keys": {
+      "status": "partial",
+      "url": "https://www.gppro.com/gp/category/dispenser-keys",
+      "example": "Item 50504 is listed as 'Steel Dispenser Key For Most Dispensers With Lock Mechanisms By GP Pro, 1 Key' and is shown on several enMotion dispenser pages; the keys category also describes 50504 as a permanent key for Compact toilet paper dispensers and lists 50429 as a permanent key for paper towel dispensers. Other key items seen: 50480 (SofPull key), 50416 (turn knob for keyless access to paper towel and wiper dispensers), a push button/key/latch kit for enMotion Flex. Free key request pages: https://www.gppro.com/gp/key and https://www3.gppro.com/keys (keys said to work with most locking GP dispensers incl. enMotion, Compact, Pacific Blue Ultra, SofPull, Cormatic). A clean per-model key table was not found."
+    },
+    "c_battery": {
+      "status": "yes",
+      "url": "https://www.gppro.com/gp/p/59460?site=gppro",
+      "example": "enMotion 10\" page (59460): '4 Standard Alkaline D-Cell batteries (included) or optional AC power adapters'. Pacific Blue Ultra 59590 page (https://www.gppro.com/gp/p/59590): up to 4 years on one set of 4 D-cell batteries. Battery type for the enMotion Gen2 soap dispenser (52057): not found on the manufacturer site (a Zoro listing for 52060 says 4 D batteries included)."
+    },
+    "d_indicator_lights": {
+      "status": "partial",
+      "url": "https://gppro.com/gp/dispenser-help/enmotion/10-inch-automated-towel",
+      "example": "Manufacturer product pages only say settings are 'indicated by a light when selected'. Light meanings were found off-site: an Amazon listing for 59462A says a blue light confirms a successful dispense and three lights flash behind the sensor lens on a jam; manuals.plus (https://manuals.plus/asin/B079RK5H8R) says a red light behind the battery icon means low battery and flashes when very low. Whether the gppro help page states these could not be confirmed (page not fetchable from this session)."
+    },
+    "e_troubleshooting": {
+      "status": "yes",
+      "url": "https://gppro.com/gp/dispenser-help/enmotion/10-inch-automated-towel",
+      "example": "Per-dispenser 'FAQs and Troubleshooting' help pages exist under /gp/dispenser-help/, e.g. enmotion/10-inch-automated-towel, enmotion/recessed-automated-towel, enmotion/gen2-automated-soap, enmotion/counter-mount-automated-soap, pbu/automated-towel-dispenser, pbu/mini-automated-towel, pbu/automated-soap-sanitizer, compact/4-roll-quad. Page titles and FAQ headings (e.g. 'How do I reload the dispenser?') were visible in search; the answer text was not retrieved."
+    },
+    "f_opening_loading": {
+      "status": "yes",
+      "url": "https://www.gppro.com/gp/dispenser-help/pbu/automated-towel-dispenser",
+      "example": "Pacific Blue Ultra automated towel help page has a 'How do I reload the dispenser?' FAQ; 59590 product page says the front cover opens 180 degrees. GP loading-instruction PDFs are public on distributor hosts, e.g. GP4509 enMotion Recessed Loading Instructions (https://www.nasscoinc.com/literature/GP4509-enMotion-Recessed-Loading-Instructions.pdf) and GP5268 SofPull 59489 Installation and Loading (https://www.nasscoinc.com/literature/GP5268-SofPull-59489-Installation-and-Loading.pdf)."
+    },
+    "g_installation_mounting": {
+      "status": "partial",
+      "url": "https://www.gppro.com/gp/dispenser-help/enmotion/gen2-automated-soap",
+      "example": "Gen2 soap help page (items 52057, 52058, 52060, 52056) links to a step-by-step installation reference guide and an install video. Specific mounting heights or templates on the manufacturer site: not found via search. A GP spec sheet for 59462A/59460A/59407A is hosted by a distributor: https://cdn.mscdirect.com/global/images/ProductDataSheet/pds_sku_1186050_technicaldatasheet_technicalspecifications_1_spec.pdf (contents not read)."
+    },
+    "h_manuals_pdf": {
+      "status": "partial",
+      "url": "https://www.gppro.com/gp/dispenser-help/enmotion/gen2-automated-soap",
+      "example": "Help pages link to reference guides, but no direct gppro.com PDF URL surfaced in search. GP-authored PDFs are indexed on third-party hosts: nasscoinc.com (GP4509, GP5268), henryschein.com sell sheets, hdsupplysolutions.com brochures, manualslib.com (Georgia Pacific enMotion Operating and Installation Instructions, https://manualslib.com/manual/1396907/Georgia-Pacific-Enmotion.html), manuals.plus."
+    },
+    "i_parts_lists": {
+      "status": "partial",
+      "url": "https://www.gppro.com/gp/category/parts-keys-accessories",
+      "example": "Parts are sold as individual SKUs in a 'Replacement Parts, Keys and Accessories' category: 57463A 'Replacement Chassis For enMotion 10\" 1-Roll Automated Touchless Paper Towel Dispensers' (https://www.gppro.com/gp/gppro/p/57463A), 57459 replacement chassis (https://www.gppro.com/gp/gppro/p/57459), replacement covers, plug-in AC adapter kit, hardwired 24VAC adapter kit. No exploded-diagram parts list per model was found."
+    },
+    "j_discontinued_successors": {
+      "status": "yes",
+      "url": "https://www.gppro.com/gp/p/59462",
+      "example": "Product page for 59462 (translucent smoke) is labelled Discontinued and 'Replaced By Similar Product 59462A'. Same pattern: 59460 -> 59460A, 59407 -> 59407A, 59487 -> 59487A (category listing), and Compact 56744A -> 56744B (https://www.gppro.com/gp/gppro/p/56744A)."
+    }
+  },
+  "documentation_notes": "www.gppro.com could NOT be fetched from this session (host is outside the session's allowed network domains), so every manufacturer statement above comes from search-result titles, snippets and the search tool's summaries, not from reading the pages. They need a direct check before being relied on. gppro.com product pages (/gp/p/<SKU>, /gp/gppro/p/<SKU>), category pages and /gp/dispenser-help/ pages are indexed and appear in search; the same product is indexed under several URL variants. No gppro.com-hosted PDF URL appeared in results, so whether the PDFs are public on the manufacturer site is unconfirmed; GP PDFs are public on distributor sites. Support phone shown on GP materials: 1-866-HELLOGP (435-5647). enMotion dispensers are also offered via a one-time lifetime lease through GP PRO or distributors (per GP sell sheet hosted at henryschein.com).",
+  "models": [
+    {
+      "model": "59462A",
+      "name": "enMotion 10\" Automated Touchless Paper Towel Dispenser, Black (same unit: 59460A gray, 59407A white; Kolo-enabled 59462AKB; discontinued predecessor 59462)",
+      "type": "automated roll paper towel dispenser, wall mount",
+      "refills": [
+        {"sku": "89460", "name": "enMotion 10\" Paper Towel Rolls, White, 6 rolls per case (800 ft per roll)", "source_url": "https://www.gppro.com/gp/gppro/p/89460"},
+        {"sku": "89470", "name": "enMotion 10\" Paper Towel Rolls, White, 6 rolls per case", "source_url": "https://www.gppro.com/gp/gppro/p/89470"},
+        {"sku": "89480", "name": "enMotion 10\" roll (name not confirmed)", "source_url": "https://www.gppro.com/gp/gppro/p/59462A"},
+        {"sku": "89485", "name": "enMotion 10\" Recycled Paper Towel Rolls, Brown, 3 rolls per case", "source_url": "https://www.gppro.com/gp/gppro/p/89485"},
+        {"sku": "89490", "name": "enMotion 10\" roll (name not confirmed)", "source_url": "https://www.gppro.com/gp/gppro/p/59462A"}
+      ],
+      "source_url": "https://www.gppro.com/gp/gppro/p/59462A"
+    },
+    {
+      "model": "59488A",
+      "name": "enMotion Impulse 10\" 1-Roll Automated Touchless Paper Towel Dispenser, Black (also 59487A, 59447A)",
+      "type": "automated roll paper towel dispenser, wall mount",
+      "refills": [
+        {"sku": "89460", "name": "enMotion 10\" Paper Towel Rolls, White, 6 rolls per case; refill page names 59488A, 59447A, 59487A as compatible", "source_url": "https://www.gppro.com/gp/gppro/p/89460"}
+      ],
+      "source_url": "https://www.gppro.com/gp/gppro/p/59488A"
+    },
+    {
+      "model": "59498A",
+      "name": "enMotion Impulse 8\" 1-Roll Automated Touchless Paper Towel Dispenser, Black (also 59437A white, 59497A gray; Kolo 59498AKB)",
+      "type": "automated roll paper towel dispenser, wall mount",
+      "refills": [
+        {"sku": "89410", "name": "enMotion 8\" Premium Paper Towel Rolls, White, 6 rolls per case; refill page names 59466A, 59498A, 59437A, 59497A", "source_url": "https://www.gppro.com/gp/gppro/p/89410"},
+        {"sku": "89420", "name": "enMotion 8\" Paper Towel Rolls, White (stated on the 59437AKB page for the 8\" Impulse family, not on the 59498A page itself)", "source_url": "https://www.gppro.com/gp/gppro/p/59437AKB"},
+        {"sku": "89430", "name": "enMotion 8\" Recycled Paper Towel Rolls, White (same caveat)", "source_url": "https://www.gppro.com/gp/gppro/p/59437AKB"},
+        {"sku": "89440", "name": "enMotion 8\" Recycled Paper Towel Rolls, Brown (same caveat)", "source_url": "https://www.gppro.com/gp/gppro/p/59437AKB"}
+      ],
+      "source_url": "https://www.gppro.com/gp/gppro/p/59498A"
+    },
+    {
+      "model": "59466A",
+      "name": "enMotion 8\" Recessed Automated Touchless Paper Towel Dispenser, Stainless Steel (predecessor 59466)",
+      "type": "automated roll paper towel dispenser, recessed",
+      "refills": [
+        {"sku": "89420", "name": "enMotion 8\" Paper Towel Rolls", "source_url": "https://www.gppro.com/gp/dispenser-help/enmotion/recessed-automated-towel"},
+        {"sku": "89430", "name": "enMotion 8\" Recycled Paper Towel Rolls", "source_url": "https://www.gppro.com/gp/dispenser-help/enmotion/recessed-automated-towel"},
+        {"sku": "89440", "name": "enMotion 8\" Recycled Paper Towel Rolls (brown)", "source_url": "https://www.gppro.com/gp/dispenser-help/enmotion/recessed-automated-towel"},
+        {"sku": "89410", "name": "enMotion 8\" Premium Paper Towel Rolls", "source_url": "https://www.gppro.com/gp/dispenser-help/enmotion/recessed-automated-towel"}
+      ],
+      "source_url": "https://www.gppro.com/gp/p/59466"
+    },
+    {
+      "model": "59762",
+      "name": "enMotion Flex Automated Touchless Roll Paper Towel Dispenser, Black (also 59766 stainless, 59798 Flex Mini, Kolo 59762KB)",
+      "type": "automated dual-roll paper towel dispenser, wall mount",
+      "refills": [
+        {"sku": "89720", "name": "enMotion Flex 8\" Paper Towel Roll, White, 6 rolls per case", "source_url": "https://www.gppro.com/gp/gppro/p/89720"},
+        {"sku": "89730", "name": "enMotion Flex 8\" Recycled Paper Towel Roll, White, 6 rolls per case", "source_url": "https://www.gppro.com/gp/gppro/p/59762"},
+        {"sku": "89740", "name": "enMotion Flex 8\" Recycled Paper Towel Roll, Brown, 6 rolls per case", "source_url": "https://www.gppro.com/gp/gppro/p/89740"}
+      ],
+      "source_url": "https://www.gppro.com/gp/gppro/p/59762"
+    },
+    {
+      "model": "52057",
+      "name": "enMotion Gen2 Automated Touchless Soap & Sanitizer Dispenser, Black (also 52058, 52060 stainless finish, 52056; Kolo 52057KB)",
+      "type": "automated foam soap / sanitizer dispenser, wall mount, 1200 mL soap / 1000 mL sanitizer refills",
+      "refills": [
+        {"sku": "42714", "name": "enMotion Gen2 Moisturizing Foam Soap Refill, dye & fragrance free, 1200 mL, 2 bottles/case", "source_url": "https://www.gppro.com/gp/gppro/p/52057KB"},
+        {"sku": "42715", "name": "enMotion Gen2 Moisturizing Foam Soap Refill, Tranquil Aloe, 2 bottles/case", "source_url": "https://www.gppro.com/gp/p/42715"},
+        {"sku": "42818", "name": "enMotion Gen2 Antimicrobial Foam Soap Refill (listed for 52057 in distributor copy of GP text)", "source_url": "https://supplies.bradyindustries.com/Product/52057-138225"},
+        {"sku": "42819", "name": "enMotion Gen2 Antimicrobial Foam Soap Refill, Tranquil Aloe, 2 bottles/case", "source_url": "https://www.gppro.com/gp/p/42819"},
+        {"sku": "42334", "name": "enMotion Gen2 Moisturizing Foam Hand Sanitizer Refill, 1000 mL, 2/case (distributor copy of GP text)", "source_url": "https://supplies.bradyindustries.com/Product/52057-138225"},
+        {"sku": "42336", "name": "enMotion High-Frequency-Use Foam Sanitizer Refill, 2 bottles/case", "source_url": "https://www.gppro.com/gp/p/42336"},
+        {"sku": "42337", "name": "enMotion Gen2 E3-Rated Gel Hand Sanitizer Refill, 2 bottles/case", "source_url": "https://www.gppro.com/gp/p/42337"},
+        {"sku": "42338", "name": "Foam sanitizer refill (name not confirmed; distributor copy of GP text)", "source_url": "https://supplies.bradyindustries.com/Product/52057-138225"}
+      ],
+      "source_url": "https://www.gppro.com/gp/dispenser-help/enmotion/gen2-automated-soap"
+    },
+    {
+      "model": "59590",
+      "name": "Pacific Blue Ultra 8\" High-Capacity Automated Touchless Paper Towel Dispenser, Black (starter kit 59536)",
+      "type": "automated roll paper towel dispenser, wall mount",
+      "refills": [
+        {"sku": "26490", "name": "Pacific Blue Ultra 8\" High-Capacity Paper Towel Rolls, White, 6 rolls", "source_url": "https://www.gppro.com/gp/gppro/p/26490"},
+        {"sku": "26491", "name": "Pacific Blue Ultra 8\" High-Capacity Paper Towel Rolls, White, 3 rolls", "source_url": "https://www.gppro.com/gp/p/26491"},
+        {"sku": "26495", "name": "Pacific Blue Ultra 8\" Recycled Paper Towel Rolls, Brown, 1150 ft, 6 rolls", "source_url": "https://www.gppro.com/GP-PRO-Categories/Commercial-Paper-Towels-and-Dispensers/p/26495"},
+        {"sku": "26496", "name": "Pacific Blue Ultra brown, 3 rolls (distributor listing only)", "source_url": "https://www.applied.com/c-janitorial-gpc59590/p/113785599"}
+      ],
+      "source_url": "https://www.gppro.com/gp/p/59590"
+    },
+    {
+      "model": "59589",
+      "name": "Pacific Blue Ultra 8\" High-Capacity Mechanical Touchless Paper Towel Dispenser, Black (related mechanical items 59594, 59537)",
+      "type": "mechanical (no battery) roll paper towel dispenser, wall mount",
+      "refills": [
+        {"sku": "26490", "name": "Pacific Blue Ultra 8\" High-Capacity Paper Towel Rolls, White, 6 rolls", "source_url": "https://www.gppro.com/gp/gppro/p/26490"},
+        {"sku": "26491", "name": "Pacific Blue Ultra 8\" High-Capacity Paper Towel Rolls, White, 3 rolls", "source_url": "https://www.gppro.com/gp/p/26491"},
+        {"sku": "26495", "name": "Pacific Blue Ultra 8\" Recycled Paper Towel Rolls, Brown, 6 rolls", "source_url": "https://www.gppro.com/GP-PRO-Categories/Commercial-Paper-Towels-and-Dispensers/p/26495"}
+      ],
+      "source_url": "https://www.gppro.com/gp/p/59589"
+    },
+    {
+      "model": "54518",
+      "name": "Pacific Blue Ultra 9\" Mini Automated Touchless Paper Towel Dispenser, Black",
+      "type": "automated roll paper towel dispenser, wall mount",
+      "refills": [
+        {"sku": "26610", "name": "Pacific Blue Ultra 9\" roll (name not confirmed)", "source_url": "https://www.gppro.com/gp/dispenser-help/pbu/mini-automated-towel"},
+        {"sku": "26611", "name": "Pacific Blue Ultra 9\" roll (name not confirmed)", "source_url": "https://www.gppro.com/gp/dispenser-help/pbu/mini-automated-towel"}
+      ],
+      "source_url": "https://www.gppro.com/gp/gppro/p/54518"
+    },
+    {
+      "model": "56744B",
+      "name": "Compact Quad 4-Roll Coreless Toilet Paper Dispenser, Black (successor to discontinued 56744A)",
+      "type": "coreless toilet paper dispenser, wall mount, key lock",
+      "refills": [
+        {"sku": "19371", "name": "Compact coreless toilet paper", "source_url": "https://www.gppro.com/gp/gppro/p/56744B"},
+        {"sku": "19372", "name": "Compact coreless toilet paper", "source_url": "https://www.gppro.com/gp/gppro/p/56744B"},
+        {"sku": "19374", "name": "Compact coreless toilet paper", "source_url": "https://www.gppro.com/gp/gppro/p/56744B"},
+        {"sku": "19375", "name": "Compact coreless 2-ply, 36 rolls x 1000 sheets", "source_url": "https://www.gppro.com/gp/gppro/p/56744B"},
+        {"sku": "19378", "name": "Compact coreless 2-ply, 18 rolls x 1500 sheets", "source_url": "https://www.gppro.com/gp/gppro/p/56744B"},
+        {"sku": "19379", "name": "Compact coreless toilet paper", "source_url": "https://www.gppro.com/gp/gppro/p/56744B"}
+      ],
+      "source_url": "https://www.gppro.com/gp/gppro/p/56744B"
+    },
+    {
+      "model": "58204",
+      "name": "SofPull Centerpull Regular Capacity Paper Towel Dispenser, Translucent Smoke (58204B black noted by a distributor as replacement; high-capacity versions 58201 / 58201B)",
+      "type": "manual centerpull paper towel dispenser, wall mount",
+      "refills": [
+        {"sku": "28124", "name": "SofPull Regular Centerpull Premium towel (pairing from a GP sell sheet hosted by a distributor; 58201 pairs with 28143)", "source_url": "https://henryschein.com/assets/Medical/SofpullCenterpullPaperTowelDispenserSystem.pdf"}
+      ],
+      "source_url": "https://www.gppro.com/gp/gppro/USD/p/58201B"
+    }
+  ],
+  "amazon": {
+    "dispensers": "Listed. Search shows Amazon product pages for 59462A (two separate listings), 59460A gray and an enMotion Impulse 8\" white. The 59462A listing snippet showed '10 offers from $65.00' and 4.4/5 from 131 reviews, which reads as multiple marketplace sellers rather than a single first-party offer.",
+    "refills": "Listed by the case. 89460 appears as '10 in 800 Linear Feet Paper Towel Roll, White, 6-Roll Case' with manufacturer shown as Georgia-Pacific NA Commercial; 89420 as '8 in 700 Linear Feet ... 6-Roll Case'; 89430 as '8 Inch, 700 Linear Ft ... 6-Roll Case'. Seller (first-party vs third-party) and stock status not visible in search results.",
+    "keys": "Only third-party 'compatible with' 50504 keys were seen (2-, 5-, 10-, 15-, 20-packs from brands such as Mellbree, IDEASURE, Product Movement). No Georgia-Pacific-branded key listing was seen.",
+    "examples": [
+      {"title": "enMotion 59462A Dispenser, 14.700\" x 9.500'' x 17.300\", Black", "url": "https://amazon.com/Enmotion-59462A-Automated-Touchless-Dispenser/dp/B079RK5H8R"},
+      {"title": "Georgia-Pacific GP Pro enMotion 10\" Automated Touchless Roll Paper Towel Dispenser (#59462A) - Black", "url": "https://www.amazon.com/Georgia-Pacific-enMotion%C2%AE-Automated-Touchless-Dispenser/dp/B0HR7SVBF9"},
+      {"title": "ENMOTION 10\" AUTOMATED TOUCHLESS Paper Towel Dispenser by GP PRO (GEORGIA-PACIFIC), Gray, 1 Dispenser", "url": "https://www.amazon.com/Automated-Touchless-Paper-Towel-Dispenser/dp/B07JM91LC3"},
+      {"title": "ENMOTION Impulse 8\" 1-ROLL AUTOMATED TOUCHLESS Paper Towel Dispenser by GP PRO (GEORGIA-PACIFIC), White, 1 Dispenser", "url": "https://www.amazon.com/ENMOTION%C2%AE-AUTOMATED-TOUCHLESS-Dispenser-GEORGIA-PACIFIC/dp/B0F227TZ94"},
+      {"title": "enMotion Georgia-Pacific (by GP PRO) 10 in 800 Linear Feet Paper Towel Roll, White, 6-Roll Case Paper Towel Rolls, 89460", "url": "https://www.amazon.com/Georgia-Pacific-Consumer-Products-89460-Enmotion/dp/B07CY54RWY"},
+      {"title": "Enmotion 10\" Paper Towel Rolls by Georgia-Pacific, White, 89460", "url": "https://www.amazon.com/clp/B00JY4A30U"},
+      {"title": "enMotion Georgia-Pacific (by GP PRO) 8 in 700 Linear Feet Paper Towel Roll, White, 6-Roll Case Paper Towel Rolls, 89420", "url": "https://www.amazon.com/clp/B004MDM1SA"},
+      {"title": "2 Pack 50504 Replacement Paper Towel Dispenser Keys Compatible with Select Geor-gia-Pacific/GP PRO, Cormatic and en-Motion Models", "url": "https://us.amazon.com/50504-Dispenser-Geor-gia-Pacific-Toilet-Dispensers/dp/B0G1H6CC74"},
+      {"title": "IDEASURE 50504 Keys, Commercial-Grade Universal Paper Towel Dispenser Keys Compatible with Georgia Pacific ... 20 Pack", "url": "https://www.amazon.com/IDEASURE-50504-Commercial-Grade-Compatible-Dispensers/dp/B0D2HMDV13"},
+      {"title": "Mellbree Paper Towel Dispenser Key 50504 Fit for Georgia Pacific 15-Pack", "url": "https://www.amazon.com/Dispenser-Universal-Compatible-Georgia-Dispensers/dp/B0BHMVS1S8"}
+    ],
+    "caveats": "Amazon presence is from web search results only; Amazon pages were not opened. No ASIN, price, seller, pack size or availability is verified. Soap/sanitizer refills, Compact, SofPull and Pacific Blue Ultra items were not searched on Amazon."
+  },
+  "competition": [
+    {
+      "query": "how to open georgia pacific paper towel dispenser",
+      "results": [
+        {"domain": "gppro.com", "type": "manufacturer", "note": "Product page for 50416 turn knob (keyless access part), two URL variants at the top"},
+        {"domain": "ifixit.com", "type": "independent reference site", "note": "Generic 'How To Fix A Paper Towel Dispenser' guide, not model-specific"},
+        {"domain": "gppro.com", "type": "manufacturer", "note": "Per-dispenser help pages: enmotion/recessed-automated-towel, enmotion/10-inch-automated-towel, pbu/mini-automated-towel, pbu/automated-towel-dispenser"},
+        {"domain": "nasscoinc.com", "type": "distributor", "note": "Hosted GP PDF 'GP5268 SofPull 59489 Installation and Loading' (model-specific)"},
+        {"domain": "static.globalindustrial.com", "type": "distributor", "note": "Hosted product PDF"},
+        {"domain": "uline.com", "type": "distributor", "note": "Instruction PDF for a Uline dispenser"},
+        {"domain": "wolfboss.pages.dev", "type": "independent reference site", "note": "Thin blog post 'how do you open the georgia pacific paper towel dispenser without a key'; low quality, self-contradictory"},
+        {"domain": "domtar.com", "type": "manufacturer", "note": "Competitor's loading instructions PDF"},
+        {"domain": "torkglobal.com", "type": "manufacturer", "note": "Competitor blog on opening Tork dispensers"},
+        {"domain": "webstaurantstore.com", "type": "distributor", "note": "GP universal push paddle dispenser listing and spec sheet"},
+        {"domain": "henryschein.com", "type": "distributor", "note": "Hosted GP SofPull sell sheet PDF"}
+      ],
+      "reference_site_present": "no"
+    },
+    {
+      "query": "enmotion 59462a",
+      "results": [
+        {"domain": "henryschein.com", "type": "distributor", "note": "Hosted GP battery-life brochure PDF"},
+        {"domain": "gppro.com", "type": "manufacturer", "note": "Parts page 57459; with the brand name added the 59462A product page ranks (several URL variants)"},
+        {"domain": "motion.com", "type": "distributor", "note": "Product listing"},
+        {"domain": "manualslib.com", "type": "independent reference site", "note": "Manual host: Georgia Pacific enMotion Installation Instructions Manual"},
+        {"domain": "manuals.plus", "type": "independent reference site", "note": "Manual aggregator with a model-specific page 'enMotion 59462A ... Instruction Manual' (seen on a related query)"},
+        {"domain": "quill.com / imperialdade.com / mms.mckesson.com / partstown.com", "type": "distributor", "note": "Product listings (seen with brand name added)"},
+        {"domain": "danfoss.com, regalrexnord.com, se.com, zoro.com", "type": "other", "note": "Unrelated industrial parts matched on the number; the bare query is poorly served"}
+      ],
+      "reference_site_present": "unclear"
+    },
+    {
+      "query": "enmotion paper towel dispenser not working",
+      "results": [
+        {"domain": "manualmachine.com", "type": "independent reference site", "note": "Manual host: Enmotion GP4671 User Manual (model-specific troubleshooting)"},
+        {"domain": "gppro.com", "type": "manufacturer", "note": "'FAQs and Troubleshooting' help pages for 8\" recessed and 10\" automated towel dispensers"},
+        {"domain": "img.uline.com", "type": "distributor", "note": "Troubleshooting PDFs for Uline's own dispensers (not enMotion)"},
+        {"domain": "manuals.online", "type": "independent reference site", "note": "Manual host, Global Industrial dispenser"},
+        {"domain": "manualslib.com", "type": "independent reference site", "note": "Georgia Pacific enMotion Operating and Installation Instructions, page 'Replacing Batteries; Loading The Roll'"},
+        {"domain": "berls.com", "type": "distributor", "note": "Blog: generic 'Paper Towel Dispenser Troubleshooting Guide'"},
+        {"domain": "staplesadvantage.com / staples.ca / zoro.com / newegg.com", "type": "distributor", "note": "Product listings"}
+      ],
+      "reference_site_present": "unclear"
+    },
+    {
+      "query": "enmotion paper towel dispenser refill",
+      "results": [
+        {"domain": "walmart.com", "type": "marketplace", "note": "Refill listing and brand page"},
+        {"domain": "officedepot.com", "type": "distributor", "note": "Refill listings"},
+        {"domain": "staples.com", "type": "distributor", "note": "Refill listings (89420, 89720)"},
+        {"domain": "gppro.com", "type": "manufacturer", "note": "8\" recessed help page (lists compatible rolls) and refill product pages 89410, 89430"},
+        {"domain": "officecrave.com", "type": "distributor", "note": "Category page 'Shop enMotion Refills and Dispensers' with buying guidance (check model number, verify refill SKU)"},
+        {"domain": "quill.com", "type": "distributor", "note": "Dispenser listings"}
+      ],
+      "reference_site_present": "no"
+    }
+  ],
+  "risks": [
+    "www.gppro.com is not reachable from this session, so all manufacturer facts here rest on search snippets and the search tool's summaries; each needs a direct page check, and gppro.com would have to be allowed in the session's network settings to do that here.",
+    "The manufacturer already publishes model-specific help pages (FAQs and Troubleshooting) and states refill compatibility on both dispenser and refill pages, and those pages rank for all four queries.",
+    "Indicator light meanings and battery details for some models (e.g. Gen2 soap dispenser) were only found on third-party manual hosts and marketplace listings, not confirmed on the manufacturer site.",
+    "Key documentation is inconsistent: 50504 is described two different ways on gppro.com, and GP also gives keys away through a key request form, with no per-model key table found.",
+    "Many SKU variants per dispenser (colour, 'A'/'B' revisions, 'KB' Kolo-enabled, starter kits) and several URL variants per product raise the chance of mapping errors.",
+    "Battery-life and capacity claims differ between sources (4 vs 5 years; 150 vs over 200 rolls per battery set).",
+    "enMotion dispensers are often supplied on lease through distributors, and some retailers restrict sales to business accounts, which may limit consumer purchase paths.",
+    "Manual aggregators (manualslib.com, manuals.plus, manualmachine.com) already hold model-specific manuals for enMotion models.",
+    "Search results are US-only and returned as a summarised list, not true ranked SERPs; positions are approximate."
+  ],
+  "searches_used": 26
+}

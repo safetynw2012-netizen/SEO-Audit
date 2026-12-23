@@ -1,0 +1,296 @@
+[
+  {
+    "path": "/",
+    "type": "home",
+    "title": "Facility Reference: Dispenser Refill Compatibility Lookup",
+    "h1": "Find the refill that fits your dispenser",
+    "description": "Look up a commercial dispenser by article number to see the refills its manufacturer lists, how to open and load it, and how many cases to order."
+  },
+  {
+    "path": "/tork/",
+    "type": "brand",
+    "title": "Tork Dispensers: Refills, Keys and Loading by Model",
+    "h1": "Tork dispensers and the refills that fit them",
+    "crumb": "Tork",
+    "description": "Tork paper towel, toilet paper and soap dispensers by US article number, with the refills Tork lists for each and links to opening and loading steps."
+  },
+  {
+    "path": "/tork/matic-hand-towel-roll-dispenser/",
+    "type": "model",
+    "dispensers": [
+      "tork-5510282",
+      "tork-5510202"
+    ],
+    "short": "Tork Matic roll towel dispenser",
+    "title": "Tork Matic 5510282 / 5510202: Refills, Loading and Jams",
+    "h1": "Tork Matic Hand Towel Roll Dispenser (5510282, 5510202): Refills and Loading",
+    "description": "Refills Tork lists for the Matic roll towel dispenser 5510282 and 5510202, with case sizes, opening steps and what to do when towels stop feeding.",
+    "question": "Which paper towel rolls fit the Tork Matic dispenser, and what do you do when towels stop feeding?",
+    "crumb": "Tork Matic roll towel dispenser"
+  },
+  {
+    "path": "/tork/matic-automatic-hand-towel-roll-dispenser/",
+    "type": "model",
+    "dispensers": [
+      "tork-5511284",
+      "tork-5511204"
+    ],
+    "short": "Tork Matic Automatic roll towel dispenser",
+    "title": "Tork Matic Automatic 5511284 / 5511204: Refills, Batteries",
+    "h1": "Tork Matic Automatic Hand Towel Roll Dispenser (5511284, 5511204): Refills and Batteries",
+    "description": "Refills Tork lists for the sensor-operated Matic Automatic 5511284 and 5511204, plus battery type and life, the AC adapter part number and opening steps.",
+    "question": "Which rolls fit the sensor-operated Tork Matic, and what does it need to keep running?",
+    "crumb": "Tork Matic Automatic roll towel dispenser"
+  },
+  {
+    "path": "/tork/peakserve-continuous-hand-towel-dispenser/",
+    "type": "model",
+    "dispensers": [
+      "tork-552528",
+      "tork-552520",
+      "tork-552538",
+      "tork-552530"
+    ],
+    "short": "Tork PeakServe and PeakServe Mini towel dispensers",
+    "title": "Tork PeakServe 552528 / 552538 and Mini: Refills, Case Sizes",
+    "h1": "Tork PeakServe and PeakServe Mini Towel Dispensers (552528, 552520, 552538, 552530)",
+    "description": "The two PeakServe towel refills Tork lists for the full-size 552528 and 552520 and the Mini 552538 and 552530, with capacity and case sizes.",
+    "question": "Which towels go in a Tork PeakServe or PeakServe Mini dispenser, and how many cases cover a month?",
+    "crumb": "Tork PeakServe and PeakServe Mini towel dispensers"
+  },
+  {
+    "path": "/tork/peakserve-automatic-continuous-hand-towel-dispenser/",
+    "type": "model",
+    "dispensers": [
+      "tork-552548",
+      "tork-552540"
+    ],
+    "short": "Tork PeakServe Automatic towel dispenser",
+    "title": "Tork PeakServe Automatic 552548 / 552540: Refills, Power",
+    "h1": "Tork PeakServe Automatic Hand Towel Dispenser (552548, 552540): Refills and Power",
+    "description": "Refills Tork lists for the PeakServe Automatic 552548 and 552540, its battery type and life, what the red light means and the AC adapter part number.",
+    "question": "Which towels fit the PeakServe Automatic, and can it run from a wall plug?",
+    "crumb": "Tork PeakServe Automatic towel dispenser"
+  },
+  {
+    "path": "/tork/xpress-multifold-hand-towel-dispenser/",
+    "type": "model",
+    "dispensers": [
+      "tork-553028",
+      "tork-553020"
+    ],
+    "short": "Tork Xpress multifold towel dispenser",
+    "title": "Tork Xpress Multifold 553028 / 553020: Towels That Fit",
+    "h1": "Tork Xpress Multifold Hand Towel Dispenser (553028, 553020): Refills and Adapter",
+    "description": "Multifold towels Tork lists for the wall-mounted Xpress dispenser 553028 and 553020, pack and case sizes, and the adapter older units need.",
+    "question": "Which multifold towels fit the wall-mounted Tork Xpress, and does an older unit need an adapter?",
+    "crumb": "Tork Xpress multifold towel dispenser"
+  },
+  {
+    "path": "/tork/xpress-countertop-multifold-hand-towel-dispenser/",
+    "type": "model",
+    "dispensers": [
+      "tork-302028",
+      "tork-302030",
+      "tork-302020"
+    ],
+    "short": "Tork Xpress Countertop towel dispenser",
+    "title": "Tork Xpress Countertop 302028 / 302030 / 302020 Refills",
+    "h1": "Tork Xpress Countertop Multifold Hand Towel Dispenser (302028, 302030, 302020): Refills",
+    "description": "Towels Tork lists for the Xpress Countertop dispenser 302028, 302030 and 302020, with pack and case sizes, and the fix for a dislodged spring.",
+    "question": "Which folded towels fit the Tork Xpress Countertop dispenser on your counter?",
+    "crumb": "Tork Xpress Countertop towel dispenser"
+  },
+  {
+    "path": "/tork/soap-and-sanitizer-dispenser-s4/",
+    "type": "model",
+    "dispensers": [
+      "tork-581508",
+      "tork-581500"
+    ],
+    "short": "Tork Soap and Sanitizer Dispenser S4",
+    "title": "Tork S4 Soap Dispenser 581508 / 581500: Refills, Opening",
+    "h1": "Tork Soap and Sanitizer Dispenser S4 (581508, 581500): Refills and Opening",
+    "description": "Soap and sanitizer refills Tork lists for the manual S4 dispenser 581508 and 581500, the older models it replaces, and how to open and load it.",
+    "question": "Which soap and sanitizer bottles fit the manual Tork S4 dispenser, and how does it open?",
+    "crumb": "Tork Soap and Sanitizer Dispenser S4"
+  },
+  {
+    "path": "/tork/automatic-soap-and-sanitizer-dispenser-s4/",
+    "type": "model",
+    "dispensers": [
+      "tork-571608",
+      "tork-571600"
+    ],
+    "short": "Tork Automatic Soap and Sanitizer Dispenser S4",
+    "title": "Tork Automatic S4 Soap Dispenser 571608 / 571600: Refills",
+    "h1": "Tork Automatic Soap and Sanitizer Dispenser S4 (571608, 571600): Refills and Red Light",
+    "description": "Refills Tork lists for the sensor soap dispenser 571608 and 571600, what a flashing or steady red light means, and how to change the batteries.",
+    "question": "Which refills fit the Tork sensor soap dispenser, and what does the red light mean?",
+    "crumb": "Tork Automatic Soap and Sanitizer Dispenser S4"
+  },
+  {
+    "path": "/tork/centerfeed-towel-dispenser-m2/",
+    "type": "model",
+    "dispensers": [
+      "tork-559028a",
+      "tork-559020a"
+    ],
+    "short": "Tork Centerfeed towel dispenser M2",
+    "title": "Tork Centerfeed 559028A / 559020A: Rolls That Fit",
+    "h1": "Tork Centerfeed Towel Dispenser M2 (559028A, 559020A): Refills and Loading",
+    "description": "Centerfeed rolls Tork lists for dispensers 559028A and 559020A, with case sizes, loading steps, the adjustment for 1-ply towels and part numbers.",
+    "question": "Which centerfeed rolls fit the Tork M2 dispenser, and why will the towel not tear?",
+    "crumb": "Tork Centerfeed towel dispenser M2"
+  },
+  {
+    "path": "/tork/optiserve-4-roll-coreless-toilet-paper-dispenser/",
+    "type": "model",
+    "dispensers": [
+      "tork-473628",
+      "tork-473620"
+    ],
+    "short": "Tork OptiServe 4-roll coreless toilet paper dispenser",
+    "title": "Tork OptiServe 4-Roll Coreless 473628 / 473620: Refills",
+    "h1": "Tork OptiServe 4-Roll Coreless Toilet Paper Dispenser (473628, 473620): Refills",
+    "description": "Coreless toilet paper rolls Tork lists for the OptiServe 4-roll dispenser 473628 and 473620, with sheets per roll, case sizes and refill steps.",
+    "question": "Which coreless rolls fit the Tork OptiServe 4-roll dispenser, and how do you refill it?",
+    "crumb": "Tork OptiServe 4-roll coreless toilet paper dispenser"
+  },
+  {
+    "path": "/tork/twin-toilet-paper-dispenser-t26/",
+    "type": "model",
+    "dispensers": [
+      "tork-555628",
+      "tork-555620"
+    ],
+    "short": "Tork Twin toilet paper dispenser T26",
+    "title": "Tork Twin Toilet Paper Dispenser 555628 / 555620: Refill",
+    "h1": "Tork Twin Toilet Paper Dispenser T26 (555628, 555620): Refill, Key and Parts",
+    "description": "The bath tissue roll Tork lists for the Twin dispenser 555628 and 555620, its case size, lock and hood part numbers, and the notice that the model is ending.",
+    "question": "Which toilet paper roll fits the Tork Twin T26 dispenser?",
+    "crumb": "Tork Twin toilet paper dispenser T26"
+  },
+  {
+    "path": "/tork/mini-jumbo-toilet-paper-dispenser-t2/",
+    "type": "model",
+    "dispensers": [
+      "tork-555028a",
+      "tork-555020a"
+    ],
+    "short": "Tork Mini Jumbo toilet paper dispenser T2",
+    "title": "Tork Mini Jumbo Dispenser 555028A / 555020A: Rolls That Fit",
+    "h1": "Tork Mini Jumbo Toilet Paper Roll Dispenser T2 (555028A, 555020A): Refills and Key",
+    "description": "The three mini jumbo rolls Tork lists for dispensers 555028A and 555020A, with roll length and case size, the key part number and the mounting height.",
+    "question": "Which jumbo rolls fit the Tork Mini Jumbo T2 dispenser, and which key opens it?",
+    "crumb": "Tork Mini Jumbo toilet paper dispenser T2"
+  },
+  {
+    "path": "/tork/matic-hand-towel-roll-refills/",
+    "type": "refills",
+    "refills": [
+      "tork-290088",
+      "tork-290089",
+      "tork-290092a",
+      "tork-290094",
+      "tork-290095",
+      "tork-290096"
+    ],
+    "title": "Tork Matic Paper Towel Rolls Compared: 290088 to 290096",
+    "h1": "Tork Matic hand towel rolls compared",
+    "crumb": "Matic towel rolls",
+    "description": "Six Tork Matic roll towel refills side by side: feet per roll, ply, rolls per case, and the dispensers Tork lists each one for.",
+    "question": "Six Matic rolls look alike on the shelf. Here is how they differ and which dispensers Tork lists each one for."
+  },
+  {
+    "path": "/tork/s4-soap-and-sanitizer-refills/",
+    "type": "refills",
+    "refills": [
+      "tork-401811",
+      "tork-401815",
+      "tork-401813",
+      "tork-401800",
+      "tork-401804",
+      "tork-401801",
+      "tork-400020",
+      "tork-400031",
+      "tork-400032",
+      "tork-400217",
+      "tork-400033"
+    ],
+    "title": "Tork S4 Soap and Sanitizer Refills by Dispenser",
+    "h1": "Tork S4 soap and sanitizer refills by dispenser",
+    "crumb": "S4 soap refills",
+    "description": "Tork S4 foam soap, liquid soap and sanitizer refills with bottle and case sizes, and the dispenser article numbers Tork lists for each bottle.",
+    "question": "Foam, liquid or sanitizer: which S4 bottles does Tork list for your dispenser?"
+  },
+  {
+    "path": "/tools/refill-finder/",
+    "type": "tool-finder",
+    "title": "Refill Finder: Match a Dispenser and Its Refills",
+    "h1": "Refill finder",
+    "description": "Enter a dispenser or refill article number to see manufacturer-confirmed matches, or pick several dispensers to find one refill that fits them all."
+  },
+  {
+    "path": "/tools/case-calculator/",
+    "type": "tool-calculator",
+    "title": "Case Calculator and Restock List Builder",
+    "h1": "Case calculator and restock list",
+    "description": "Work out how many cases of towels, tissue or soap to order from your usage, using manufacturer case sizes, and build one restock list."
+  },
+  {
+    "path": "/tork/dispenser-keys/",
+    "type": "keys",
+    "title": "Tork Dispenser Key 200260: Opening a Locked Dispenser",
+    "h1": "Tork dispenser keys and opening a locked dispenser",
+    "crumb": "Keys and locks",
+    "description": "The Tork key part number from its service manuals (200260), what Tork says to do when a key is lost, and which way the key turns on each dispenser type.",
+    "question": "The key is missing and the dispenser is empty. What does Tork say to do, and which key do you order?"
+  },
+  {
+    "path": "/tork/system-codes/",
+    "type": "systems",
+    "title": "Tork System Codes (H1, H2, H5, S4, M2, T7): What They Mean",
+    "h1": "Tork system codes: what H1, H5, S4 and the rest tell you",
+    "crumb": "System codes",
+    "description": "What the system code on a Tork dispenser or carton tells you, which dispensers carry each code, and why the code alone does not prove a refill fits.",
+    "question": "Is a matching system code enough to know a refill fits?"
+  },
+  {
+    "path": "/about/",
+    "type": "trust",
+    "title": "About Facility Reference",
+    "h1": "About Facility Reference",
+    "description": "Who Facility Reference is for, what the site covers, how it is funded and why every compatibility match is tied to manufacturer documentation."
+  },
+  {
+    "path": "/methodology/",
+    "type": "trust",
+    "title": "How We Verify Compatibility and Product Facts",
+    "h1": "How we verify",
+    "crumb": "How we verify",
+    "description": "The rules behind every match on Facility Reference: manufacturer listings only, no matching by system code, cited sources and a second review."
+  },
+  {
+    "path": "/affiliate-disclosure/",
+    "type": "trust",
+    "title": "Affiliate Disclosure for Facility Reference",
+    "h1": "Affiliate disclosure",
+    "description": "How Facility Reference earns commission from Amazon links, and why commission never changes which refills are shown as compatible."
+  },
+  {
+    "path": "/privacy/",
+    "type": "trust",
+    "title": "Privacy Policy for Facility Reference",
+    "h1": "Privacy policy",
+    "crumb": "Privacy",
+    "description": "What Facility Reference collects when you use the refill finder and case calculator, and how links to manufacturer and retailer sites behave."
+  },
+  {
+    "path": "/contact/",
+    "type": "trust",
+    "title": "Contact Facility Reference and Report a Correction",
+    "h1": "Contact and corrections",
+    "description": "How to report a correction to Facility Reference, and the article numbers and manufacturer links that help us check it quickly."
+  }
+]

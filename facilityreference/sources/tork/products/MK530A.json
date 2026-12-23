@@ -1,0 +1,230 @@
+{
+ "id": "tork:product:MK530A",
+ "kind": "product",
+ "brand": "Tork",
+ "sku": "MK530A",
+ "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MK530A",
+ "final_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MK530A",
+ "fetched_at": "2026-12-23T01:56:45.421Z",
+ "http_status": 200,
+ "bytes": 761000,
+ "sha256": "984a959475698a1b5b34b06bba7ad4cfe412ab9b7f5c8ac5b10e1f6bf4660457",
+ "title": "Tork Multifold Hand Towel Natural H2",
+ "record": {
+  "productSku": "MK530A",
+  "productName": "Tork Multifold Hand Towel Natural H2",
+  "productType": "Refill",
+  "brand": "Tork",
+  "category": "Paper towels",
+  "subCategory": "Multifold Hand Towels",
+  "variants": null,
+  "successorProductIds": null,
+  "replacingProductIds": null,
+  "isDiscontinued": false,
+  "productStatus": "",
+  "localStatus": "ZA",
+  "validFrom": null,
+  "description": "Tork Universal 3-Panel Multifold Hand Towels provide the right combination of performance and value. Multifold design offers quality and value for high-volume rest rooms. Ideal for medium traffic washrooms, fits small spaces and provides both comfort and hygiene to your guests.",
+  "uniqueSellingPoints": [
+   "Embossing enhances hand feel and maximizes absorbency",
+   "One-at-a-time dispensing for reduced consumption and increased hygiene",
+   "An economic value for money - hand towel suitable for basic needs",
+   "Bundles can be topped up easily to avoid paper run-outs"
+  ],
+  "references": [],
+  "systemName": "H2 - Multifold Hand Towel System",
+  "systemCode": "H2",
+  "quality": "Universal",
+  "designLine": "",
+  "dispenserType": "",
+  "dispenserPlacement": null,
+  "dispenserSize": "",
+  "compatibleProducts": [
+   "553028",
+   "553020",
+   "553128",
+   "553120",
+   "309696",
+   "309697",
+   "73TR",
+   "463002"
+  ],
+  "coN_Pieces": 250,
+  "coN_PackagingMaterial": "Sleeve",
+  "trP_Pieces": 4000,
+  "trP_CON": 16,
+  "trP_Pieces_formatted": "4000 (16 CON)",
+  "trP_PackagingMaterial": "Carton",
+  "paL_TRP": 70,
+  "productPDPURL": "product/paper-hand-towels/refills/multifold-hand-towels/MK530A",
+  "formattedAttribute": "Universal, Natural",
+  "color": [
+   "Natural"
+  ],
+  "systems": [
+   {
+    "code": "H2",
+    "name": "H2 - Multifold Hand Towel System"
+   }
+  ],
+  "keyBenefits": [
+   {
+    "short": "100 % Recycled",
+    "long": "Sustainable product made from 100% recycled fibers."
+   },
+   {
+    "short": "Tork Easy Handling ® Packaging",
+    "long": "Allows for easier carrying and disposal of packaging"
+   },
+   {
+    "short": "Natural Colored Fibers",
+    "long": "Between 30% and 50% of the tissue is made from recycled cardboard boxes."
+   },
+   {
+    "short": "Universal",
+    "long": "Meets the basic needs of customers, offering good value for money and low maintenance."
+   }
+  ],
+  "specialDemands": [
+   {
+    "code": "Environmental Label",
+    "description": "Environmental Label"
+   }
+  ],
+  "productDataAttributes": [
+   {
+    "name": "System",
+    "value": "H2 - Multifold Hand Towel System"
+   },
+   {
+    "name": "Quality",
+    "value": "Universal"
+   },
+   {
+    "name": "Unfolded length",
+    "value": "3.74 in"
+   },
+   {
+    "name": "Unfolded width",
+    "value": "3.58 in"
+   },
+   {
+    "name": "Folded length",
+    "value": "1.26 in"
+   },
+   {
+    "name": "Ply",
+    "value": "1"
+   },
+   {
+    "name": "Print",
+    "value": "No"
+   },
+   {
+    "name": "Embossing",
+    "value": "Yes"
+   },
+   {
+    "name": "Color",
+    "value": "Natural"
+   },
+   {
+    "name": "Folding type",
+    "value": "Multifold Z"
+   },
+   {
+    "name": "Sheets per bundle",
+    "value": "250"
+   }
+  ],
+  "attributes": [
+   {
+    "code": "roll-gross-weight",
+    "name": "Roll Gross Weight",
+    "unit": "lb",
+    "value": "0.004614"
+   },
+   {
+    "code": "roll-net-weight",
+    "name": "Roll/Piece Net Weight",
+    "unit": "lb",
+    "value": "0.004614"
+   },
+   {
+    "code": "ply",
+    "name": "Ply",
+    "unit": null,
+    "value": "1"
+   },
+   {
+    "code": "print",
+    "name": "Print",
+    "unit": null,
+    "value": "false"
+   },
+   {
+    "code": "fiber-type",
+    "name": "Fibre Type",
+    "unit": null,
+    "value": "Recycled"
+   },
+   {
+    "code": "piece-technology",
+    "name": "Piece technology",
+    "unit": null,
+    "value": "WC"
+   },
+   {
+    "code": "total-grammage",
+    "name": "Total Grammage",
+    "unit": "lb/ft2",
+    "value": "0.0047"
+   },
+   {
+    "code": "folding-type",
+    "name": "Folding type",
+    "unit": null,
+    "value": "Multifold Z"
+   },
+   {
+    "code": "folded-length",
+    "name": "Folded length",
+    "unit": "in",
+    "value": "1.26"
+   },
+   {
+    "code": "folded-width",
+    "name": "Folded width",
+    "unit": "in",
+    "value": "3.583"
+   },
+   {
+    "code": "embossing",
+    "name": "Embossing",
+    "unit": null,
+    "value": "true"
+   },
+   {
+    "code": "unfolded-length",
+    "name": "Unfolded length",
+    "unit": "in",
+    "value": "3.74"
+   },
+   {
+    "code": "unfolded-width",
+    "name": "Unfolded Width",
+    "unit": "in",
+    "value": "3.583"
+   },
+   {
+    "code": "panel",
+    "name": "Panel",
+    "unit": null,
+    "value": "3"
+   }
+  ],
+  "productDocuments": [],
+  "downloads": []
+ },
+ "page_text": "Back\nHome\n/\nPaper hand towels\n/\nRefills\n/\nMultifold hand towels\n/\nTork Multifold Hand Towel Natural H2\n1 / 9\n1 of 9\nMK530A\nTork Multifold Hand Towel Natural H2\nQuality\nUniversal\nNumber of plies\n1\nUnits per case\n4000\nDownload data sheet\nCertified by\nLearn more\nEcoLogo\nFSC Recycled credit\nCMA\nKey benefits\nDescription\nSpecs\nDelivery\nResources\nReviews\nKey benefits\n100 % Recycled\nSustainable product made from 100% recycled fibers.\nTork Easy Handling ® Packaging\nAllows for easier carrying and disposal of packaging\nNatural Colored Fibers\nBetween 30% and 50% of the tissue is made from recycled cardboard boxes.\nUniversal\nMeets the basic needs of customers, offering good value for money and low maintenance.\nDescription\nTork Universal 3-Panel Multifold Hand Towels provide the right combination of performance and value. Multifold design offers quality and value for high-volume rest rooms. Ideal for medium traffic washrooms, fits small spaces and provides both comfort and hygiene to your guests.\nEmbossing enhances hand feel and maximizes absorbency\nOne-at-a-time dispensing for reduced consumption and increased hygiene\nAn economic value for money - hand towel suitable for basic needs\nBundles can be topped up easily to avoid paper run-outs\nWorks with\n309696\nTork Xpress® Medium Recessed Cabinet Towel Adapter White H2\n309697\nTork Xpress® Small Recessed Cabinet Towel Adapter White H2\n463002\nTork Xpress® Multifold Hand Towel Dispenser Stainless Steel H2\n553020\nTork Xpress Multifold Hand Towel Dispenser\n553028\nTork Xpress Multifold Hand Towel Dispenser\n553120\nTork Xpress® Mini Multifold Hand Towel Dispenser White H2\n553128\nTork Xpress® Mini Multifold Hand Towel Dispenser Black H2\n73TR\nTork Multifold Hand Towel Dispenser Smoke H2\nProduct specifications\nSystem\nH2 - Multifold Hand Towel System\nQuality\nUniversal\nUnfolded length\n3.74 in\nUnfolded width\n3.58 in\nFolded length\n1.26 in\nPly\n1\nPrint\nNo\nEmbossing\nYes\nColor\nNatural\nFolding type\nMultifold Z\nSheets per bundle\n250\nDelivery details\nConsumer units (CON)\nTransport Units (TRP)\nPallet (PAL)\nEAN\n73286616906\n10073286616903\n7322540849905\nPackage material\nSleeve\nCarton\n-\nUnits\n250\n4000 (16 CON)\n280000(70 TRP)\nGross weight\n1.15 lb\n19.72 lb\n1380.43 lb\nHeight\n9.25 in\n9.88 in\n98.75 in\nLength\n3.50 in\n20.63 in\n47.62 in\nWidth\n5 in\n13.50 in\n41.25 in\nNet weight\n1.15 lb\n18.46 lb\n1292.29 lb\nVolume\n0.09 ft3\n1.59 ft3\n112.27 ft3\nLayer per Pallet\n-\n-\n10\nTransport Units per Layer\n-\n-\n7\nConsumer units (CON)\nEAN\n73286616906\nPackage material\nSleeve\nUnits\n250\nGross weight\n1.15 lb\nHeight\n9.25 in\nLength\n3.50 in\nWidth\n5 in\nNet weight\n1.15 lb\nVolume\n0.09 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nTransport Units (TRP)\nEAN\n10073286616903\nPackage material\nCarton\nUnits\n4000 (16 CON)\nGross weight\n19.72 lb\nHeight\n9.88 in\nLength\n20.63 in\nWidth\n13.50 in\nNet weight\n18.46 lb\nVolume\n1.59 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nPallet (PAL)\nEAN\n7322540849905\nPackage material\n-\nUnits\n280000(70 TRP)\nGross weight\n1380.43 lb\nHeight\n98.75 in\nLength\n47.62 in\nWidth\n41.25 in\nNet weight\n1292.29 lb\nVolume\n112.27 ft3\nLayer per Pallet\n10\nTransport Units per Layer\n7\nResources\nReviews"
+}

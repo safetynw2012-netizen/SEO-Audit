@@ -1,0 +1,189 @@
+{
+ "id": "tork:product:553020",
+ "kind": "product",
+ "brand": "Tork",
+ "sku": "553020",
+ "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553020",
+ "final_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553020",
+ "fetched_at": "2026-12-23T01:55:19.026Z",
+ "http_status": 200,
+ "bytes": 745264,
+ "sha256": "5bddcf00e1d8896bc0c6971cc139298d05e45f0b31bdc91cb8b4660f923a6fae",
+ "title": "Tork Xpress Multifold Hand Towel Dispenser",
+ "record": {
+  "productSku": "553020",
+  "productName": "Tork Xpress Multifold Hand Towel Dispenser",
+  "productType": "Dispenser",
+  "brand": "Tork",
+  "category": "Paper towels",
+  "subCategory": "Multifold Hand Towels",
+  "variants": [
+   "553020",
+   "553028"
+  ],
+  "successorProductIds": null,
+  "replacingProductIds": null,
+  "isDiscontinued": false,
+  "productStatus": "",
+  "localStatus": "ZA",
+  "validFrom": "2024-08-01T22:00:00Z",
+  "description": "The Tork Xpress® Multifold Hand Towel Dispenser in Elevation Design is suitable for environments that demand both comfort and hygiene. This slim, attractive dispenser reduces consumption and waste with one-at-a-time dispensing. Tork Elevation dispensers have a functional, modern design, that makes a lasting impression on your guests.",
+  "uniqueSellingPoints": [],
+  "references": [],
+  "systemName": "H2 - Multifold Hand Towel System",
+  "systemCode": "H2",
+  "quality": "Advanced",
+  "designLine": "Elevation",
+  "dispenserType": "Manual",
+  "dispenserPlacement": [
+   "Wall"
+  ],
+  "dispenserSize": "Standard",
+  "compatibleProducts": [
+   "424824",
+   "420580",
+   "424834",
+   "420590",
+   "424835",
+   "MK530A",
+   "MK520A",
+   "MB540A",
+   "101293",
+   "MB579",
+   "101298"
+  ],
+  "coN_Pieces": 1,
+  "coN_PackagingMaterial": "Box",
+  "trP_Pieces": 1,
+  "trP_CON": 1,
+  "trP_Pieces_formatted": "1 (1 CON)",
+  "trP_PackagingMaterial": "Carton",
+  "paL_TRP": 132,
+  "productPDPURL": "product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553020",
+  "formattedAttribute": "Manual, White",
+  "color": [
+   "White"
+  ],
+  "systems": [
+   {
+    "code": "H2",
+    "name": "H2 - Multifold Hand Towel System"
+   }
+  ],
+  "keyBenefits": [
+   {
+    "short": "Single sheet dispensing",
+    "long": "Reduce waste with economical single-sheet dispensing"
+   },
+   {
+    "short": "Lockable",
+    "long": "Versatile lock mechanism helps control misuse"
+   },
+   {
+    "short": "ADA compliant",
+    "long": "Adheres to Americans with Disabilities Act (ADA) standards and regulations"
+   }
+  ],
+  "specialDemands": [],
+  "productDataAttributes": [
+   {
+    "name": "System",
+    "value": "H2 - Multifold Hand Towel System"
+   },
+   {
+    "name": "Quality",
+    "value": "Advanced"
+   },
+   {
+    "name": "Height",
+    "value": "4.25 in"
+   },
+   {
+    "name": "Width",
+    "value": "12.25 in"
+   },
+   {
+    "name": "Depth",
+    "value": "18.50 in"
+   },
+   {
+    "name": "Material",
+    "value": "Plastic"
+   },
+   {
+    "name": "Color",
+    "value": "White"
+   }
+  ],
+  "attributes": [
+   {
+    "code": "roll-net-weight",
+    "name": "Roll/Piece Net Weight",
+    "unit": "lb",
+    "value": "2.593002"
+   },
+   {
+    "code": "kind-of-material",
+    "name": "Dispenser Material",
+    "unit": null,
+    "value": "Plastic"
+   },
+   {
+    "code": "product-size",
+    "name": "Size",
+    "unit": null,
+    "value": "Standard"
+   },
+   {
+    "code": "dispenser-placement",
+    "name": "Dispenser Placement",
+    "unit": null,
+    "value": "Wall"
+   },
+   {
+    "code": "dispenser-type",
+    "name": "Dispenser Type",
+    "unit": null,
+    "value": "Manual"
+   },
+   {
+    "code": "length-without-packaging",
+    "name": "Product length/depth (without packaging)",
+    "unit": "in",
+    "value": "18.5"
+   },
+   {
+    "code": "width-without-packaging",
+    "name": "Product width (without packaging)",
+    "unit": "in",
+    "value": "12.25"
+   },
+   {
+    "code": "height-without-packaging",
+    "name": "Product height (without packaging)",
+    "unit": "in",
+    "value": "4.25"
+   }
+  ],
+  "productDocuments": [
+   {
+    "type": "Mounting Instructions",
+    "url": "https://tork-images.essity.com/images-c5/77/522077/original/553020-553028-h2-instruction-manual.pdf"
+   },
+   {
+    "type": "Drilling Template",
+    "url": "https://tork-images.essity.com/images-c5/79/522079/original/553020-553028-h2-mounting-guide.pdf"
+   },
+   {
+    "type": "Mounting Instructions",
+    "url": "https://tork-images.essity.com/images-c5/185/386185/original/552020-552028-elevation-h2-interfold-towel-dispenser-manual.pdf"
+   },
+   {
+    "type": "Mounting Instructions",
+    "url": "https://tork-images.essity.com/images-c5/50/510050/original/tork-level-sensor-30-instruction-manual-va.pdf"
+   }
+  ],
+  "downloads": []
+ },
+ "page_text": "Back\nHome\n/\nPaper hand towels\n/\nDispensers\n/\nMultifold Hand Towel dispensers\n/\nTork Xpress Multifold Hand Towel Dispenser\n1 / 8\n1 of 8\n553020\nTork Xpress Multifold Hand Towel Dispenser\nColor\n+ More\nDesign Line\nElevation\nDispenser Type\nManual\nSub Category\nMultifold Hand Towels\nDownload data sheet\nKey benefits\nDescription\nSpecs\nDelivery\nResources\nReviews\nKey benefits\nSingle sheet dispensing\nReduce waste with economical single-sheet dispensing\nLockable\nVersatile lock mechanism helps control misuse\nADA compliant\nAdheres to Americans with Disabilities Act (ADA) standards and regulations\nDescription\nThe Tork Xpress® Multifold Hand Towel Dispenser in Elevation Design is suitable for environments that demand both comfort and hygiene. This slim, attractive dispenser reduces consumption and waste with one-at-a-time dispensing. Tork Elevation dispensers have a functional, modern design, that makes a lasting impression on your guests.\nWorks with\n420580\nTork Multifold Hand Towel White H2\n420590\nTork Xpress Compressed Multifold Hand Towel, 3-panel\n424824\nTork Multifold Hand Towel White H2\n424834\nTork Xpress Compressed Multifold Hand Towel, 3-panel\n424835\nTork Xpress® Compressed Multifold Hand Towel White H2\nMB540A\nTork Universal Multifold Hand Towel\nMK520A\nTork Multifold Hand Towel Natural H2\nMK530A\nTork Multifold Hand Towel Natural H2\nProduct specifications\nSystem\nH2 - Multifold Hand Towel System\nQuality\nAdvanced\nHeight\n4.25 in\nWidth\n12.25 in\nDepth\n18.50 in\nMaterial\nPlastic\nColor\nWhite\nDelivery details\nConsumer units (CON)\nTransport Units (TRP)\nPallet (PAL)\nEAN\n10073286668889\n10073286668889\n7322542460566\nPackage material\nBox\nCarton\n-\nUnits\n1\n1 (1 CON)\n132(132 TRP)\nGross weight\n2.59 lb\n3.32 lb\n438.84 lb\nHeight\n18.50 in\n4.25 in\n74 in\nLength\n4.25 in\n18.50 in\n46.75 in\nWidth\n12.24 in\n12.24 in\n36.75 in\nNet weight\n2.59 lb\n2.59 lb\n342.28 lb\nVolume\n0.56 ft3\n0.56 ft3\n73.58 ft3\nLayer per Pallet\n-\n-\n4\nTransport Units per Layer\n-\n-\n33\nConsumer units (CON)\nEAN\n10073286668889\nPackage material\nBox\nUnits\n1\nGross weight\n2.59 lb\nHeight\n18.50 in\nLength\n4.25 in\nWidth\n12.24 in\nNet weight\n2.59 lb\nVolume\n0.56 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nTransport Units (TRP)\nEAN\n10073286668889\nPackage material\nCarton\nUnits\n1 (1 CON)\nGross weight\n3.32 lb\nHeight\n4.25 in\nLength\n18.50 in\nWidth\n12.24 in\nNet weight\n2.59 lb\nVolume\n0.56 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nPallet (PAL)\nEAN\n7322542460566\nPackage material\n-\nUnits\n132(132 TRP)\nGross weight\n438.84 lb\nHeight\n74 in\nLength\n46.75 in\nWidth\n36.75 in\nNet weight\n342.28 lb\nVolume\n73.58 ft3\nLayer per Pallet\n4\nTransport Units per Layer\n33\nResources\nReviews"
+}

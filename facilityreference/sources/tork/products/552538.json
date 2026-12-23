@@ -1,0 +1,201 @@
+{
+ "id": "tork:product:552538",
+ "kind": "product",
+ "brand": "Tork",
+ "sku": "552538",
+ "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552538",
+ "final_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552538",
+ "fetched_at": "2026-12-23T01:55:13.253Z",
+ "http_status": 200,
+ "bytes": 740454,
+ "sha256": "37a623ce8e6e8e349e2157d336ab32ec5f11bae397ea5c882e65089e4e503ce1",
+ "title": "Tork PeakServe® Mini Continuous™ Paper Hand Towel Dispenser Black H5",
+ "record": {
+  "productSku": "552538",
+  "productName": "Tork PeakServe® Mini Continuous™ Paper Hand Towel Dispenser Black H5",
+  "productType": "Dispenser",
+  "brand": "Tork",
+  "category": "Paper towels",
+  "subCategory": "Continuous Hand Towels",
+  "variants": [
+   "552530",
+   "552538"
+  ],
+  "successorProductIds": null,
+  "replacingProductIds": null,
+  "isDiscontinued": false,
+  "productStatus": "",
+  "localStatus": "ZA",
+  "validFrom": null,
+  "description": "Tork PeakServereg: the latest innovation designed for high-traffic washrooms where staff needs to maximise cleaning time and maintain a good flow of people. Compatible with Tork PeakServereg Continuoustrade hand towels, the system has a very high capacity of 1230 towels, which can be dispensed quickly and without interruption to keep the flow. The compressed refills are fast to fill, can be topped up at any time and are easy to store and transport, enabling staff to focus on cleaning, not refilling.",
+  "uniqueSellingPoints": [
+   "Towels served in 3 seconds for a better washroom flow with no hold ups for guests",
+   "High capacity: less maintenance and reduced risk of paper shortage",
+   "Extra slim design: Attractive and space saving",
+   "Top up with hand towels when it suits you. More flexibility means more time to clean",
+   "Taking a towel is always smooth and easy with our patented Continuous hand towel system",
+   "Carbon neutral – reduced and offset"
+  ],
+  "references": [],
+  "systemName": "H5 - Continuous Hand Towel System",
+  "systemCode": "H5",
+  "quality": "Universal",
+  "designLine": "Elevation",
+  "dispenserType": "Manual",
+  "dispenserPlacement": [
+   "Wall"
+  ],
+  "dispenserSize": "Mini",
+  "compatibleProducts": [
+   "105065",
+   "105066"
+  ],
+  "coN_Pieces": 1,
+  "coN_PackagingMaterial": "Box",
+  "trP_Pieces": 1,
+  "trP_CON": 1,
+  "trP_Pieces_formatted": "1 (1 CON)",
+  "trP_PackagingMaterial": "Carton",
+  "paL_TRP": 96,
+  "productPDPURL": "product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552538",
+  "formattedAttribute": "Manual, Black",
+  "color": [
+   "Black"
+  ],
+  "systems": [
+   {
+    "code": "H5",
+    "name": "H5 - Continuous Hand Towel System"
+   }
+  ],
+  "keyBenefits": [
+   {
+    "short": "High traffic",
+    "long": "Suitable for high traffic areas such as airports and sports arenas"
+   },
+   {
+    "short": "Single sheet dispensing",
+    "long": "Reduce waste with economical single-sheet dispensing"
+   },
+   {
+    "short": "Tork Vision Cleaning enabled",
+    "long": "Make restroom maintenance easy and efficient with real-time data from Tork Vision Cleaning."
+   },
+   {
+    "short": "ADA compliant",
+    "long": "Adheres to Americans with Disabilities Act (ADA) standards and regulations"
+   },
+   {
+    "short": "Elevation",
+    "long": "Leave a lasting impression on your guests with this sleek modern design"
+   }
+  ],
+  "specialDemands": [
+   {
+    "code": "Tork Vision Cleaning Enabled",
+    "description": "Tork Vision Cleaning Enabled"
+   },
+   {
+    "code": "ADA compliant",
+    "description": "Meets the accessibility requirements of the U.S. Americans with Disabilities Act (ADA), helping ensure the dispenser can be used by people with a wide range of abilities."
+   }
+  ],
+  "productDataAttributes": [
+   {
+    "name": "System",
+    "value": "H5 - Continuous Hand Towel System"
+   },
+   {
+    "name": "Quality",
+    "value": "Universal"
+   },
+   {
+    "name": "Height",
+    "value": "19.30 in"
+   },
+   {
+    "name": "Width",
+    "value": "14.44 in"
+   },
+   {
+    "name": "Depth",
+    "value": "3.97 in"
+   },
+   {
+    "name": "Material",
+    "value": "Plastic"
+   },
+   {
+    "name": "Color",
+    "value": "Black"
+   }
+  ],
+  "attributes": [
+   {
+    "code": "roll-net-weight",
+    "name": "Roll/Piece Net Weight",
+    "unit": "lb",
+    "value": "6.040005"
+   },
+   {
+    "code": "kind-of-material",
+    "name": "Dispenser Material",
+    "unit": null,
+    "value": "Plastic"
+   },
+   {
+    "code": "product-size",
+    "name": "Size",
+    "unit": null,
+    "value": "Mini"
+   },
+   {
+    "code": "dispenser-placement",
+    "name": "Dispenser Placement",
+    "unit": null,
+    "value": "Wall"
+   },
+   {
+    "code": "dispenser-type",
+    "name": "Dispenser Type",
+    "unit": null,
+    "value": "Manual"
+   },
+   {
+    "code": "length-without-packaging",
+    "name": "Product length/depth (without packaging)",
+    "unit": "in",
+    "value": "3.97"
+   },
+   {
+    "code": "width-without-packaging",
+    "name": "Product width (without packaging)",
+    "unit": "in",
+    "value": "14.44"
+   },
+   {
+    "code": "height-without-packaging",
+    "name": "Product height (without packaging)",
+    "unit": "in",
+    "value": "19.3"
+   }
+  ],
+  "productDocuments": [
+   {
+    "type": "Mounting Instructions",
+    "url": "https://tork-images.essity.com/images-c5/299/273299/original/552530-552538.pdf"
+   },
+   {
+    "type": "Drilling Template",
+    "url": "https://tork-images.essity.com/images-c5/583/292583/original/tork-peakserve-standard-mini-mountingguide-final.pdf"
+   }
+  ],
+  "downloads": [
+   {
+    "title": "MOUNTING INSTRUCTIONS VIDEO",
+    "url": "https://www.torkglobal.com/iv/h5/ele/"
+   }
+  ]
+ },
+ "page_text": "Back\nHome\n/\nPaper hand towels\n/\nDispensers\n/\nContinuous Hand Towel dispensers\n/\nTork PeakServe® Mini Continuous™ Paper Hand Towel Dispenser Black H5\n1 / 9\n1 of 9\n552538\nTork PeakServe\n®\nMini Continuous™ Paper Hand Towel Dispenser Black H5\nColor\n+ More\nDesign Line\nElevation\nDispenser Type\nManual\nSub Category\nContinuous Hand Towels\nDownload data sheet\nCertified by\nLearn more\nTork Vision Cleaning Enabled\nADA compliant\nKey benefits\nDescription\nSpecs\nDelivery\nResources\nReviews\nKey benefits\nHigh traffic\nSuitable for high traffic areas such as airports and sports arenas\nSingle sheet dispensing\nReduce waste with economical single-sheet dispensing\nTork Vision Cleaning enabled\nMake restroom maintenance easy and efficient with real-time data from Tork Vision Cleaning.\nADA compliant\nAdheres to Americans with Disabilities Act (ADA) standards and regulations\nDescription\nTork PeakServereg: the latest innovation designed for high-traffic washrooms where staff needs to maximise cleaning time and maintain a good flow of people. Compatible with Tork PeakServereg Continuoustrade hand towels, the system has a very high capacity of 1230 towels, which can be dispensed quickly and without interruption to keep the flow. The compressed refills are fast to fill, can be topped up at any time and are easy to store and transport, enabling staff to focus on cleaning, not refilling.\nTowels served in 3 seconds for a better washroom flow with no hold ups for guests\nHigh capacity: less maintenance and reduced risk of paper shortage\nExtra slim design: Attractive and space saving\nTop up with hand towels when it suits you. More flexibility means more time to clean\nTaking a towel is always smooth and easy with our patented Continuous hand towel system\nCarbon neutral – reduced and offset\nWorks with\n105065\nTork Advanced PeakServe Continuous Hand Towel\n105066\nTork PeakServe Continuous Hand Towel\nProduct specifications\nSystem\nH5 - Continuous Hand Towel System\nQuality\nUniversal\nHeight\n19.30 in\nWidth\n14.44 in\nDepth\n3.97 in\nMaterial\nPlastic\nColor\nBlack\nDelivery details\nConsumer units (CON)\nTransport Units (TRP)\nPallet (PAL)\nEAN\n10073286656374\n10073286656374\n7322541167053\nPackage material\nBox\nCarton\n-\nUnits\n1\n1 (1 CON)\n96(96 TRP)\nGross weight\n6.04 lb\n7.12 lb\n683.61 lb\nHeight\n19.29 in\n21.46 in\n85.83 in\nLength\n14.45 in\n15.28 in\n45.83 in\nWidth\n3.98 in\n4.84 in\n38.74 in\nNet weight\n6.04 lb\n6.04 lb\n579.84 lb\nVolume\n0.64 ft3\n0.92 ft3\n88.19 ft3\nLayer per Pallet\n-\n-\n4\nTransport Units per Layer\n-\n-\n24\nConsumer units (CON)\nEAN\n10073286656374\nPackage material\nBox\nUnits\n1\nGross weight\n6.04 lb\nHeight\n19.29 in\nLength\n14.45 in\nWidth\n3.98 in\nNet weight\n6.04 lb\nVolume\n0.64 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nTransport Units (TRP)\nEAN\n10073286656374\nPackage material\nCarton\nUnits\n1 (1 CON)\nGross weight\n7.12 lb\nHeight\n21.46 in\nLength\n15.28 in\nWidth\n4.84 in\nNet weight\n6.04 lb\nVolume\n0.92 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nPallet (PAL)\nEAN\n7322541167053\nPackage material\n-\nUnits\n96(96 TRP)\nGross weight\n683.61 lb\nHeight\n85.83 in\nLength\n45.83 in\nWidth\n38.74 in\nNet weight\n579.84 lb\nVolume\n88.19 ft3\nLayer per Pallet\n4\nTransport Units per Layer\n24\nResources\nReviews"
+}

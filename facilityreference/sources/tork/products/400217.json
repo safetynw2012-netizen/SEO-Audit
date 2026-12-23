@@ -1,0 +1,143 @@
+{
+ "id": "tork:product:400217",
+ "kind": "product",
+ "brand": "Tork",
+ "sku": "400217",
+ "url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-sanitizer-refills/400217",
+ "final_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/refills/hand-sanitizer-refills/400217",
+ "fetched_at": "2026-12-23T01:56:17.100Z",
+ "http_status": 200,
+ "bytes": 710454,
+ "sha256": "8c8da5ccfc36823ecd438b2ec28f53d2a3356884b2c6e6f9f5e33a1ed655d841",
+ "title": "Tork Hand Sanitizing Alcohol Foam",
+ "record": {
+  "productSku": "400217",
+  "productName": " Tork Hand Sanitizing Alcohol Foam",
+  "productType": "Refill",
+  "brand": "Tork",
+  "category": "Sanitizer",
+  "subCategory": "Foam sanitizer",
+  "variants": null,
+  "successorProductIds": [
+   "400217"
+  ],
+  "replacingProductIds": [
+   "400217"
+  ],
+  "isDiscontinued": false,
+  "productStatus": "",
+  "localStatus": "ZA",
+  "validFrom": "2023-05-01T22:00:00Z",
+  "description": "With 70% Alcohol, Tork Alcohol Foam Hand Sanitizer kills 99.99% of many common germs which may cause illness*  This alcohol based formula is ideal for hand hygiene critical setting like healthcare environments, food processing and food preparation areas.   This  dermatologically tested formula is NSF E3 rated.  It is also certified  Green Seal ,Ecologo, and USDA Biopreferred which help support sustainability goals.  Tork Alcohol Foam Hand Sanitizer is compatible with Tork  S4 Skincare dispensers which are designed to be easy to use and  help promote good hand hygiene for all . \n*Based on ASTM ES315-16 in 60 seconds",
+  "uniqueSellingPoints": [
+   "Kills harmful bacteria and germs",
+   "Easy to handle foam formula spreads easily and is gentle to the skin.",
+   "Dermatologically tested\n",
+   "Reduce time for cleaning staff: Certified effortless refilling * in less than 10 sec **",
+   "Contains betaine to moisturize and protect the skin",
+   "Reduce waste: Bottle is collapsible, leading to ​70% less waste volume​***",
+   "Use biocides safely. Always read the label and product information before use. "
+  ],
+  "references": [
+   "*  Certified by the Swedish Rheumatism association, tested according to The Design for All Test, published in the Swedish Design Research Journal, 2011.\n",
+   "** Based on internal panel test soap refilling time.",
+   "*** Based on Essity test"
+  ],
+  "systemName": "S4 - Soap and Sanitizer System",
+  "systemCode": "S4",
+  "quality": "Premium",
+  "designLine": "",
+  "dispenserType": "",
+  "dispenserPlacement": null,
+  "dispenserSize": "",
+  "compatibleProducts": [
+   "571600",
+   "571608",
+   "581508",
+   "581500",
+   "466000",
+   "466100",
+   "651618",
+   "651610"
+  ],
+  "coN_Pieces": 1,
+  "coN_PackagingMaterial": "Bottle",
+  "trP_Pieces": 6,
+  "trP_CON": 6,
+  "trP_Pieces_formatted": "6 (6 CON)",
+  "trP_PackagingMaterial": "Carton",
+  "paL_TRP": 80,
+  "productPDPURL": "product/soaps-sanitizers/refills/hand-sanitizer-refills/400217",
+  "formattedAttribute": "Premium, colorless",
+  "color": [
+   "colorless"
+  ],
+  "systems": [
+   {
+    "code": "S4",
+    "name": "S4 - Soap and Sanitizer System"
+   }
+  ],
+  "keyBenefits": [
+   {
+    "short": "Helps secure good hygiene",
+    "long": "Factory-sealed bottle with a new pump for every refill helps reduce risk of contamination and protects users."
+   },
+   {
+    "short": "Help prevent infections",
+    "long": "Reduce the risk of harmful microorganisms, such as bacteria or viruses entering the body to cause illness."
+   },
+   {
+    "short": "Flexibility",
+    "long": "All our refills whether soap/sanitizer foam or liquid are compatible with one dispenser system."
+   }
+  ],
+  "specialDemands": [],
+  "productDataAttributes": [
+   {
+    "name": "System",
+    "value": "S4 - Soap and Sanitizer System"
+   },
+   {
+    "name": "Quality",
+    "value": "Premium"
+   },
+   {
+    "name": "Color",
+    "value": "colorless"
+   }
+  ],
+  "attributes": [
+   {
+    "code": "appearance",
+    "name": "Appearance",
+    "unit": null,
+    "value": "White foam"
+   },
+   {
+    "code": "content",
+    "name": "Content",
+    "unit": "oz",
+    "value": "33.999425161"
+   },
+   {
+    "code": "soap-type",
+    "name": "Type of product",
+    "unit": null,
+    "value": "Foam Sanitizer"
+   }
+  ],
+  "productDocuments": [
+   {
+    "type": "Time Kill Sheet",
+    "url": "https://tork-images.essity.com/images-c5/632/274632/original/400217-tork-premium-alcohol-foam-hand-sanitizer-time-killpdf.pdf"
+   },
+   {
+    "type": "Safety Data Sheet",
+    "url": "https://tork-images.essity.com/images-c5/629/274629/original/400217-sds-tork-alcohol-foam-hand-sanitizer-english-pdf.pdf"
+   }
+  ],
+  "downloads": []
+ },
+ "page_text": "Back\nHome\n/\nSoaps & Sanitizers\n/\nRefills\n/\nHand sanitizer refills\n/\nTork Hand Sanitizing Alcohol Foam\nThis product replaces\n400217\n1 / 9\n1 of 9\n400217\nTork Hand Sanitizing Alcohol Foam\nVolume\n1005.48 ml\nType of product\nFoam Sanitizer\nUnits per case\n6\nDownload data sheet\nCertified by\nLearn more\nNSF E-3\nGreen Seal\nEcoLogo\nUSDA Bio-Based\nKey benefits\nDescription\nSpecs\nDelivery\nResources\nReviews\nKey benefits\nHelps secure good hygiene\nFactory-sealed bottle with a new pump for every refill helps reduce risk of contamination and protects users.\nHelp prevent infections\nReduce the risk of harmful microorganisms, such as bacteria or viruses entering the body to cause illness.\nFlexibility\nAll our refills whether soap/sanitizer foam or liquid are compatible with one dispenser system.\nDescription\nWith 70% Alcohol, Tork Alcohol Foam Hand Sanitizer kills 99.99% of many common germs which may cause illness* This alcohol based formula is ideal for hand hygiene critical setting like healthcare environments, food processing and food preparation areas. This dermatologically tested formula is NSF E3 rated. It is also certified Green Seal ,Ecologo, and USDA Biopreferred which help support sustainability goals. Tork Alcohol Foam Hand Sanitizer is compatible with Tork S4 Skincare dispensers which are designed to be easy to use and help promote good hand hygiene for all .\n*Based on ASTM ES315-16 in 60 seconds\nDisclaimers\nKills harmful bacteria and germs\nEasy to handle foam formula spreads easily and is gentle to the skin.\nDermatologically tested\nReduce time for cleaning staff: Certified effortless refilling * in less than 10 sec **\nContains betaine to moisturize and protect the skin\nReduce waste: Bottle is collapsible, leading to ​70% less waste volume​***\nUse biocides safely. Always read the label and product information before use.\nWorks with\n466000\nTork Skincare Dispenser Stainless Steel S4\n466100\nTork Automatic Soap and Sanitizer Dispenser Stainless Steel S4\n571600\nTork Automatic Soap and Sanitizer Dispenser White S4\n571608\nTork Automatic Soap and Sanitizer Dispenser Black S4\n581500\nTork Soap and Sanitizer Dispenser White S4\n581508\nTork Soap and Sanitizer Dispenser Black S4\n651610\nTork Automatic Soap and Sanitizer Dispenser IoT\n651618\nTork Automatic Soap and Sanitizer Dispenser IoT\nProduct specifications\nSystem\nS4 - Soap and Sanitizer System\nQuality\nPremium\nColor\ncolorless\nDelivery details\nConsumer units (CON)\nTransport Units (TRP)\nPallet (PAL)\nEAN\n73286658425\n10073286658422\n7322541229027\nPackage material\nBottle\nCarton\n-\nUnits\n1\n6 (6 CON)\n480(80 TRP)\nGross weight\n2.08 lb\n13.51 lb\n1080.62 lb\nHeight\n9.84 in\n10.75 in\n48 in\nLength\n3.54 in\n11.30 in\n47.62 in\nWidth\n3.54 in\n7.95 in\n38.50 in\nNet weight\n2.08 lb\n12.48 lb\n998.40 lb\nVolume\n0.07 ft3\n0.56 ft3\n50.93 ft3\nLayer per Pallet\n-\n-\n4\nTransport Units per Layer\n-\n-\n20\nConsumer units (CON)\nEAN\n73286658425\nPackage material\nBottle\nUnits\n1\nGross weight\n2.08 lb\nHeight\n9.84 in\nLength\n3.54 in\nWidth\n3.54 in\nNet weight\n2.08 lb\nVolume\n0.07 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nTransport Units (TRP)\nEAN\n10073286658422\nPackage material\nCarton\nUnits\n6 (6 CON)\nGross weight\n13.51 lb\nHeight\n10.75 in\nLength\n11.30 in\nWidth\n7.95 in\nNet weight\n12.48 lb\nVolume\n0.56 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nPallet (PAL)\nEAN\n7322541229027\nPackage material\n-\nUnits\n480(80 TRP)\nGross weight\n1080.62 lb\nHeight\n48 in\nLength\n47.62 in\nWidth\n38.50 in\nNet weight\n998.40 lb\nVolume\n50.93 ft3\nLayer per Pallet\n4\nTransport Units per Layer\n20\nResources\nReviews\nDisclaimers\nTork Hand Sanitizing Alcohol Foam\nWhere to buy"
+}

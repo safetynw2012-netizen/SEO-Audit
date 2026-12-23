@@ -1,0 +1,80 @@
+keyword,group,volume,cpc,sd,intent
+printer paper,office paper,33100,1.36,24,Transactional
+file folders,office filing,27100,0.86,33,Informational
+legal pads,office paper,4400,2.13,16,Transactional
+letter printer paper,office paper,33100,0.40,25,Transactional
+printer paper size,office paper,22200,1.18,19,Informational
+what is the size of a printer paper,office paper,14800,0.51,23,Informational
+file folders hanging,office filing,12100,1.02,33,Transactional
+letter size printer paper,office paper,12100,0.82,27,Transactional
+what size is printer paper,office paper,9900,0.20,20,Informational
+standard printer paper size,office paper,9900,0.58,26,Informational
+file folders that hang,office filing,9900,0.69,28,Informational
+printer paper dimensions,office paper,9900,0.74,21,Informational
+file folders organizer,office filing,8100,0.78,38,Transactional
+printer paper near me,office paper,8100,0.75,23,Transactional
+what size is normal printer paper,office paper,6600,1.09,24,Informational
+what is standard printer paper size,office paper,6600,0.61,18,Informational
+toner cartridges,printer supplies,5400,6.72,60,Transactional
+label maker,labeling,90500,1.98,52,Transactional
+shipping labels,shipping,27100,8.28,36,Commercial
+labels for label maker,labeling,74000,1.57,49,Transactional
+label maker for shipping,labeling,27100,1.74,44,
+brother p touch label maker,labeling,22200,2.01,24,Transactional
+dymo label maker,labeling,18100,2.02,49,
+printer shipping labels,shipping,18100,2.60,37,Transactional
+brother label maker,labeling,14800,1.99,30,Commercial
+thermal label maker printer,labeling,14800,2.60,40,
+printer for shipping labels,shipping,14800,2.88,44,Transactional
+packing tape,shipping,40500,2.07,42,Transactional
+shipping boxes,shipping,49500,6.21,61,Transactional
+bubble mailers,shipping,12100,4.54,52,Transactional
+corrugated shipping boxes,shipping,14800,12.30,38,Transactional
+shipping boxes near me,shipping,12100,2.04,52,Commercial
+small shipping boxes,shipping,9900,4.57,50,Transactional
+shipping boxes corrugated,shipping,8100,12.60,22,Transactional
+where do i buy shipping boxes,shipping,6600,3.14,24,Transactional
+padded bubble mailers,shipping,6600,3.03,36,Transactional
+sturdy shipping boxes,shipping,6600,5.00,31,Transactional
+large shipping boxes,shipping,5400,3.04,26,Transactional
+bubble mailers poly,shipping,5400,3.73,24,Transactional
+packing tape holder,shipping,5400,3.81,45,
+toilet paper dispenser,restroom dispensers,2900,7.31,25,Transactional
+commercial soap dispenser,restroom dispensers,1000,10.09,33,Transactional
+hand sanitizer dispenser purell,restroom dispensers,1900,4.90,22,Transactional
+ada compliant toilet paper dispenser,restroom dispensers,1300,12.34,15,Transactional
+bobrick toilet paper dispenser,restroom dispensers,1300,10.76,21,Transactional
+commercial toilet paper dispenser,restroom dispensers,880,13.96,24,Transactional
+toilet paper dispenser roll,restroom dispensers,880,4.96,23,Transactional
+key for toilet paper dispenser,restroom dispensers,720,1.35,25,Transactional
+tork toilet paper dispenser,restroom dispensers,590,12.78,25,Transactional
+auto hand sanitizer dispenser,restroom dispensers,590,2.22,20,Transactional
+wall mounted toilet paper dispenser,restroom dispensers,480,1.24,30,Transactional
+commercial soap dispenser wall mount,restroom dispensers,480,11.17,35,Transactional
+toilet paper dispenser georgia pacific,restroom dispensers,480,7.60,24,Navigational
+wall mount hand sanitizer dispenser,restroom dispensers,390,6.56,20,Transactional
+ada toilet paper dispenser height,restroom dispensers,390,12.17,18,Informational
+jumbo roll toilet paper,restroom paper,1600,3.16,20,Transactional
+multifold paper towels,restroom paper,2400,3.50,13,Transactional
+c fold paper towels,restroom paper,1900,4.06,18,Transactional
+marathon multifold paper towels,restroom paper,320,1.63,20,Informational
+jumbo roll toilet paper dispenser,restroom dispensers,320,3.78,18,Transactional
+scott multifold paper towels,restroom paper,260,6.86,21,Transactional
+c fold paper towels dispenser,restroom dispensers,260,5.03,18,
+scott c fold paper towels,restroom paper,210,4.10,19,Informational
+multifold paper towels costco,restroom paper,170,1.67,24,Transactional
+kleenex multifold paper towels,restroom paper,140,5.29,35,Transactional
+genuine joe multifold paper towels,restroom paper,110,10.39,21,Transactional
+tork multifold paper towels,restroom paper,90,13.55,15,Transactional
+trash bags,janitorial,40500,1.54,22,Transactional
+trash can liners,janitorial,1900,3.35,19,Transactional
+55 gallon trash bags,janitorial,4400,2.11,24,Transactional
+13 gallon trash bags,janitorial,18100,1.15,23,Transactional
+garbage trash bags,janitorial,14800,1.69,23,Transactional
+heavy duty trash bags,janitorial,12100,1.24,24,Transactional
+glad trash bags,janitorial,9900,1.35,24,Transactional
+costco trash bags,janitorial,9900,0.48,25,Transactional
+hefty trash bags,janitorial,8100,0.84,35,Transactional
+trash bags sizes,janitorial,8100,1.24,46,
+compost trash bags,janitorial,6600,1.56,45,
+trash bags 30 gallons,janitorial,6600,1.60,37,

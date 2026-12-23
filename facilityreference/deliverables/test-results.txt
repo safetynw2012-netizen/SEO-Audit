@@ -1,0 +1,55 @@
+
+> facilityreference@0.1.0 test
+> node scripts/build.mjs && node --test --test-reporter=spec tests/*.test.mjs
+
+Built 25 pages (preview) -> dist/
+✔ the committed data passes every rule (15.709993ms)
+✔ launch scope is exactly 25 pages (33.016681ms)
+✔ a fact without manufacturer evidence is rejected (98.01121ms)
+✔ evidence must be a manufacturer US page (52.86098ms)
+✔ compatibility rows need evidence and may not rest on a system code (78.061772ms)
+✔ procedures need steps, a stated scope and evidence (29.638963ms)
+✔ every dispenser belongs to exactly one declared page; none is generated automatically (20.898905ms)
+✔ titles, descriptions and headings are unique and within length (33.586041ms)
+✔ aliases cannot collide across products (12.239987ms)
+✔ Amazon mapping: no verified ASIN without a recorded check, no active links without a tag (41.849658ms)
+✔ no unused evidence, and every ledger entry is direct-fetched and awaits or has passed independent review (50.439168ms)
+✔ a manual counts as evidence only when it sits on the manufacturer file host and a product page links it (32.296675ms)
+✔ a compatibility row must quote both product pages naming each other (39.873716ms)
+✔ every quote is present in the stored copy of its manufacturer source (101.823848ms)
+✔ compatibility covers every pair Tork lists on both pages, and nothing else (5.173471ms)
+✔ a production build is refused until independent review is recorded (139.165289ms)
+✔ the gate lists unverified evidence as a blocker (76.205936ms)
+✔ a buy link renders only for a verified ASIN with links switched on (7.672842ms)
+✔ a field with no evidence is not rendered (21.183394ms)
+✔ model-number aliases resolve to the same product (1.977498ms)
+✔ dispenser to refill returns exactly the evidenced rows (2.134184ms)
+✔ refill to dispenser is the exact mirror of dispenser to refill (0.940244ms)
+✔ compatibility is never inferred from a shared system code (0.407039ms)
+✔ a compatibility row without evidence is ignored by the engine (8.87716ms)
+✔ shared supplies across several dispensers (11.897858ms)
+✔ free search: exact, prefix and name matches (3.474322ms)
+✔ case quantity calculation (0.554302ms)
+✔ restock list uses manufacturer case sizes and refuses to guess (7.679325ms)
+✔ exactly the 25 declared pages are built, and nothing else (3.246763ms)
+✔ sitemap lists the same 25 URLs (0.593002ms)
+✔ preview build cannot be indexed and carries no tracking (3.28213ms)
+✔ no Amazon or affiliate link is active anywhere (8.191957ms)
+✔ each page has one h1, a unique title and description, and a correct canonical (2.107489ms)
+✔ no template leakage or placeholder text in rendered pages (19.54576ms)
+✔ internal links resolve and every page is reachable from the home page (5.009232ms)
+✔ external links go only to the manufacturer pages in the evidence ledger (2.594708ms)
+✔ structured data parses and makes no price, rating or review claims (1.70372ms)
+✔ model pages answer first, show only database matches, and are not thin (25.022549ms)
+✔ every fact shown on a page is footnoted to the ledger (40.6545ms)
+✔ basic accessibility: labelled inputs, captioned tables, link text, skip link (10.942749ms)
+✔ the site stays out of general educational topics already covered elsewhere (0.722599ms)
+✔ browser data carries only evidenced compatibility rows (2.630894ms)
+ℹ tests 42
+ℹ suites 0
+ℹ pass 42
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 734.178813

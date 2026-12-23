@@ -1,0 +1,244 @@
+{
+ "id": "tork:product:472885",
+ "kind": "product",
+ "brand": "Tork",
+ "sku": "472885",
+ "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-toilet-paper/472885",
+ "final_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-toilet-paper/472885",
+ "fetched_at": "2026-12-23T01:56:37.517Z",
+ "http_status": 200,
+ "bytes": 711827,
+ "sha256": "085d66d7b85b2411b1aef297aaed5582a465306d90ff308c4bb026f24919e1ac",
+ "title": "Tork OptiServe® Coreless Toilet Paper - 2 ply",
+ "record": {
+  "productSku": "472885",
+  "productName": "Tork OptiServe® Coreless Toilet Paper - 2 ply",
+  "productType": "Refill",
+  "brand": "Tork",
+  "category": "Toilet paper",
+  "subCategory": "Coreless Toilet Paper",
+  "variants": null,
+  "successorProductIds": null,
+  "replacingProductIds": null,
+  "isDiscontinued": false,
+  "productStatus": "",
+  "localStatus": "ZA",
+  "validFrom": null,
+  "description": "Tork OptiServe® Coreless is a high-capacity toilet paper system for facilities where efficiency, sustainability and providing a great experience are key. It´s a better alternative than conventional toilet paper and traditional jumbo rolls. The wide offer of dispensers means different needs within a facility can be met with only one type of toilet paper.\n",
+  "uniqueSellingPoints": [
+   "Soft, luxurious, perforated 2-ply toilet paper with attractive design for at-home like experience&nbsp;",
+   "2x more paper compared to conventional rolls to avoid run outs",
+   "Compact rolls, refill less often and save time",
+   "No core and no wrap mean less waste",
+   "Half the storage space vs conventional toilet rolls",
+   "Tork Easy Handling® packaging for ergonomic carrying"
+  ],
+  "references": [],
+  "systemName": "T7 - Coreless toilet paper system",
+  "systemCode": "T7",
+  "quality": "Premium",
+  "designLine": "",
+  "dispenserType": "",
+  "dispenserPlacement": null,
+  "dispenserSize": "",
+  "compatibleProducts": [
+   "473628",
+   "473528",
+   "473620",
+   "473520",
+   "558060",
+   "558068",
+   "473420",
+   "473428",
+   "473430"
+  ],
+  "coN_Pieces": 1,
+  "coN_PackagingMaterial": "Roll",
+  "trP_Pieces": 12,
+  "trP_CON": 12,
+  "trP_Pieces_formatted": "12 (12 CON)",
+  "trP_PackagingMaterial": "Carton",
+  "paL_TRP": 144,
+  "productPDPURL": "product/toilet-paper/refills/coreless-toilet-paper/472885",
+  "formattedAttribute": "Premium, White",
+  "color": [
+   "White"
+  ],
+  "systems": [
+   {
+    "code": "T7",
+    "name": "T7 - Coreless toilet paper system"
+   }
+  ],
+  "keyBenefits": [
+   {
+    "short": "Coreless",
+    "long": "The coreless design produces zero waste, improving both your sustainability and reputation."
+   },
+   {
+    "short": "High capacity",
+    "long": "Offers high capacity to serve more guests between refills. "
+   },
+   {
+    "short": "Space Saving",
+    "long": "Fit more refills into storage spaces and cleaning carts."
+   },
+   {
+    "short": "Embossing",
+    "long": "Attractive Tork Leaf décor: designed to make a great impression."
+   }
+  ],
+  "specialDemands": [],
+  "productDataAttributes": [
+   {
+    "name": "System",
+    "value": "T7 - Coreless toilet paper system"
+   },
+   {
+    "name": "Quality",
+    "value": "Premium"
+   },
+   {
+    "name": "Roll length",
+    "value": "250 ft"
+   },
+   {
+    "name": "Roll width",
+    "value": "3.66 in"
+   },
+   {
+    "name": "Roll diameter",
+    "value": "4.80 in"
+   },
+   {
+    "name": "Number of sheets",
+    "value": "750"
+   },
+   {
+    "name": "Sheet length",
+    "value": "4 in"
+   },
+   {
+    "name": "Ply",
+    "value": "2"
+   },
+   {
+    "name": "Print",
+    "value": "No"
+   },
+   {
+    "name": "Embossing",
+    "value": "Yes"
+   },
+   {
+    "name": "Color",
+    "value": "White"
+   },
+   {
+    "name": "Folding type",
+    "value": "Roll"
+   }
+  ],
+  "attributes": [
+   {
+    "code": "roll-length",
+    "name": "Roll length",
+    "unit": "ft",
+    "value": "250"
+   },
+   {
+    "code": "roll-width",
+    "name": "Roll width",
+    "unit": "in",
+    "value": "3.65984"
+   },
+   {
+    "code": "roll-diameter",
+    "name": "Roll diameter",
+    "unit": "in",
+    "value": "4.8"
+   },
+   {
+    "code": "roll-gross-weight",
+    "name": "Roll Gross Weight",
+    "unit": "lb",
+    "value": "0.58941"
+   },
+   {
+    "code": "roll-net-weight",
+    "name": "Roll/Piece Net Weight",
+    "unit": "lb",
+    "value": "0.5833"
+   },
+   {
+    "code": "number-of-sheets",
+    "name": "Number of Sheets",
+    "unit": null,
+    "value": "750"
+   },
+   {
+    "code": "sheet-length",
+    "name": "Sheet length",
+    "unit": "in",
+    "value": "4"
+   },
+   {
+    "code": "ply",
+    "name": "Ply",
+    "unit": null,
+    "value": "2"
+   },
+   {
+    "code": "print",
+    "name": "Print",
+    "unit": null,
+    "value": "false"
+   },
+   {
+    "code": "brightness",
+    "name": "Brightness",
+    "unit": null,
+    "value": "84"
+   },
+   {
+    "code": "fiber-type",
+    "name": "Fibre Type",
+    "unit": null,
+    "value": "Virgin"
+   },
+   {
+    "code": "piece-technology",
+    "name": "Piece technology",
+    "unit": null,
+    "value": "DC"
+   },
+   {
+    "code": "total-grammage",
+    "name": "Total Grammage",
+    "unit": "lb/ft2",
+    "value": "0.0047"
+   },
+   {
+    "code": "number-of-sheets",
+    "name": "Number of Sheets",
+    "unit": null,
+    "value": "750"
+   },
+   {
+    "code": "folding-type",
+    "name": "Folding type",
+    "unit": null,
+    "value": "Roll"
+   },
+   {
+    "code": "embossing",
+    "name": "Embossing",
+    "unit": null,
+    "value": "true"
+   }
+  ],
+  "productDocuments": [],
+  "downloads": []
+ },
+ "page_text": "Back\nHome\n/\nToilet paper\n/\nRefills\n/\nCoreless rolls\n/\nTork OptiServe® Coreless Toilet Paper - 2 ply\n1 / 5\n1 of 5\n472885\nTork OptiServe\n®\nCoreless Toilet Paper - 2 ply\nQuality\nPremium\nNumber of plies\n2\nUnits per case\n12\nDownload data sheet\nCertified by\nLearn more\nFSC MIX Credit\nKey benefits\nDescription\nSpecs\nDelivery\nResources\nReviews\nKey benefits\nCoreless\nThe coreless design produces zero waste, improving both your sustainability and reputation.\nHigh capacity\nOffers high capacity to serve more guests between refills.\nSpace Saving\nFit more refills into storage spaces and cleaning carts.\nEmbossing\nAttractive Tork Leaf décor: designed to make a great impression.\nDescription\nTork OptiServe® Coreless is a high-capacity toilet paper system for facilities where efficiency, sustainability and providing a great experience are key. It´s a better alternative than conventional toilet paper and traditional jumbo rolls. The wide offer of dispensers means different needs within a facility can be met with only one type of toilet paper.\nSoft, luxurious, perforated 2-ply toilet paper with attractive design for at-home like experience&nbsp;\n2x more paper compared to conventional rolls to avoid run outs\nCompact rolls, refill less often and save time\nNo core and no wrap mean less waste\nHalf the storage space vs conventional toilet rolls\nTork Easy Handling® packaging for ergonomic carrying\nWorks with\n473420\nTork Elevation Coreless High Capacity Toilet Paper Dispenser, Vertical, White\n473428\nTork Elevation Coreless High Capacity Toilet Paper Dispenser, Vertical, Black\n473520\nTork OptiServe® 2-Roll Coreless Toilet Paper Dispenser White T7/T5\n473528\nTork OptiServe® 2-Roll Coreless Toilet Paper Dispenser Black T7/T5\n473620\nTork OptiServe® 4-Roll Coreless Toilet Paper Dispenser White T7/T5\n473628\nTork OptiServe® 4-Roll Coreless Toilet Paper Dispenser Black T7/T5\n558060\nTork OptiServe® 2-Roll Coreless Toilet Paper Dispenser White T7\n558068\nTork OptiServe® 2-Roll Coreless Toilet Paper Dispenser Black T7\nProduct specifications\nSystem\nT7 - Coreless toilet paper system\nQuality\nPremium\nRoll length\n250 ft\nRoll width\n3.66 in\nRoll diameter\n4.80 in\nNumber of sheets\n750\nSheet length\n4 in\nPly\n2\nPrint\nNo\nEmbossing\nYes\nColor\nWhite\nFolding type\nRoll\nDelivery details\nConsumer units (CON)\nTransport Units (TRP)\nPallet (PAL)\nEAN\n73286662132\n10073286662139\n7322541489773\nPackage material\nRoll\nCarton\n-\nUnits\n1\n12 (12 CON)\n1728(144 TRP)\nGross weight\n0.59 lb\n7.07 lb\n1018.43 lb\nHeight\n4.80 in\n7.40 in\n88.80 in\nLength\n3.70 in\n14.29 in\n42.90 in\nWidth\n4.80 in\n9.76 in\n39 in\nNet weight\n0.58 lb\n7 lb\n1008.02 lb\nVolume\n0.05 ft3\n0.60 ft3\n85.98 ft3\nLayer per Pallet\n-\n-\n12\nTransport Units per Layer\n-\n-\n12\nConsumer units (CON)\nEAN\n73286662132\nPackage material\nRoll\nUnits\n1\nGross weight\n0.59 lb\nHeight\n4.80 in\nLength\n3.70 in\nWidth\n4.80 in\nNet weight\n0.58 lb\nVolume\n0.05 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nTransport Units (TRP)\nEAN\n10073286662139\nPackage material\nCarton\nUnits\n12 (12 CON)\nGross weight\n7.07 lb\nHeight\n7.40 in\nLength\n14.29 in\nWidth\n9.76 in\nNet weight\n7 lb\nVolume\n0.60 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nPallet (PAL)\nEAN\n7322541489773\nPackage material\n-\nUnits\n1728(144 TRP)\nGross weight\n1018.43 lb\nHeight\n88.80 in\nLength\n42.90 in\nWidth\n39 in\nNet weight\n1008.02 lb\nVolume\n85.98 ft3\nLayer per Pallet\n12\nTransport Units per Layer\n12\nResources\nReviews"
+}

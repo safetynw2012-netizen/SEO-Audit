@@ -1,0 +1,1215 @@
+{
+ "dispensers": [
+  {
+   "article": "473628",
+   "name": "Tork OptiServe 4-Roll Coreless Toilet Paper Dispenser Black T7/T5",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/coreless-roll-dispenser/473628",
+   "color": "Black",
+   "system_code_on_page": "T7/T5 (page text: 'T7 - Coreless toilet paper system'; name carries T7/T5)",
+   "works_with": [
+    {
+     "article": "472882",
+     "name": "Tork OptiServe Coreless Toilet Paper White T7 (2-ply)",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/coreless-roll-dispenser/473628"
+    },
+    {
+     "article": "472887",
+     "name": "Tork OptiServe Coreless High Capacity Toilet Paper (T5, 18/case)",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/coreless-roll-dispenser/473628"
+    },
+    {
+     "article": "472884",
+     "name": "Tork OptiServe Soft Coreless Toilet Paper White T7",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-rolls/472884"
+    }
+   ],
+   "replaces": [],
+   "replaced_by": null,
+   "discontinued": null,
+   "battery": null,
+   "power_accessory": null,
+   "capacity": {
+    "text": "Holds 4 compact rolls that serve up to 312 guests. Blocks access to the new roll until the first roll is used, minimizing stub-roll waste.",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/coreless-roll-dispenser/473628"
+   },
+   "dimensions": {
+    "text": "Height 12.71 in, Width 12.60 in, Length 6.85 in; plastic",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/coreless-roll-dispenser/473628"
+   },
+   "mounting": null,
+   "lock_or_key": {
+    "text": "Lockable; 'versatile lock mechanism helps control misuse'. No key type / key article stated.",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/coreless-roll-dispenser/473628"
+   },
+   "indicator": null,
+   "documents": [],
+   "notes": "ADA compliant per page. Dispenser page also lists a one-ply Universal refill sold 18 per case, article number not shown in the result (description matches 472889 but NOT confirmed - not recorded in works_with). Page does not clearly show which refills are for the T7 vs T5 setting. 472887 refill page separately lists 473628 under Works with."
+  },
+  {
+   "article": "473620",
+   "name": "Tork OptiServe 4-Roll Coreless Toilet Paper Dispenser White T7/T5",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/coreless-roll-dispenser/473620",
+   "color": "White",
+   "system_code_on_page": "T7/T5 (from product name)",
+   "works_with": [
+    {
+     "article": "472882",
+     "name": "Tork OptiServe Coreless Toilet Paper White T7 (2-ply)",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-rolls/472882"
+    },
+    {
+     "article": "472884",
+     "name": "Tork OptiServe Soft Coreless Toilet Paper White T7",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-rolls/472884"
+    }
+   ],
+   "replaces": [],
+   "replaced_by": null,
+   "discontinued": null,
+   "battery": null,
+   "power_accessory": null,
+   "capacity": null,
+   "dimensions": null,
+   "mounting": null,
+   "lock_or_key": null,
+   "indicator": null,
+   "documents": [],
+   "notes": "White colour variant of 473628. Own page specs (dimensions, lock) were not returned; compatibility comes from the refill pages only. 472887 and 472889 not confirmed for 473620."
+  },
+  {
+   "article": "473428",
+   "name": "Tork Elevation Coreless High Capacity Toilet Paper Dispenser, Vertical, Black",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/mid-size-roll-dispensers/473428",
+   "color": "Black",
+   "system_code_on_page": "T7 - Coreless toilet paper system",
+   "works_with": [
+    {
+     "article": "472884",
+     "name": "Tork OptiServe Soft Coreless Toilet Paper White T7",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-rolls/472884"
+    }
+   ],
+   "replaces": [],
+   "replaced_by": null,
+   "discontinued": true,
+   "battery": null,
+   "power_accessory": null,
+   "capacity": {
+    "text": "'Holds up to twice as [much] tissue than conventional bath tissue dispensers'; capacity to serve 312 users; automatic roll shift, blocks access to new roll until first roll is used.",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/mid-size-roll-dispensers/473428"
+   },
+   "dimensions": {
+    "text": "Height 14.20 in, Width 6.30 in, Length 6.46 in; plastic",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/mid-size-roll-dispensers/473428"
+   },
+   "mounting": null,
+   "lock_or_key": null,
+   "indicator": null,
+   "documents": [],
+   "notes": "Page banner: 'This product will be discontinued soon. Available while supplies last.' No replaced-by article shown. Lockable not confirmed for this SKU. Listed under both mid-size and coreless categories on the US site."
+  },
+  {
+   "article": "473208",
+   "name": "Tork OptiServe Coreless Toilet Paper Dispenser Black T7",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/coreless-roll-dispenser/473208",
+   "color": "Black",
+   "system_code_on_page": "T7 (from product name)",
+   "works_with": [
+    {
+     "article": "472884",
+     "name": "Tork OptiServe Soft Coreless Toilet Paper (2-ply)",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/coreless-roll-dispenser/473208"
+    },
+    {
+     "article": "472889",
+     "name": "Tork OptiServe Coreless Toilet Paper - 1 ply",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/coreless-roll-dispenser/473208"
+    }
+   ],
+   "replaces": [],
+   "replaced_by": null,
+   "discontinued": null,
+   "battery": null,
+   "power_accessory": null,
+   "capacity": null,
+   "dimensions": null,
+   "mounting": null,
+   "lock_or_key": null,
+   "indicator": null,
+   "documents": [],
+   "notes": "Only the compatible-products list was returned for this page. It shows 472884 with 'Units per case: 12' whereas the 472884 refill page says 36 (see conflicts)."
+  },
+  {
+   "article": "558068",
+   "name": "Tork OptiServe 2-Roll Coreless Toilet Paper Dispenser Black T7",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/coreless-toilet-paper-dispensers/558068",
+   "color": "Black",
+   "system_code_on_page": "T7 (from product name)",
+   "works_with": [
+    {
+     "article": "472889",
+     "name": "Tork OptiServe Coreless Toilet Paper - 1 ply",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/coreless-toilet-paper-dispensers/558068"
+    },
+    {
+     "article": "472884",
+     "name": "Tork OptiServe Soft Coreless Toilet Paper White T7",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-rolls/472884"
+    }
+   ],
+   "replaces": [],
+   "replaced_by": null,
+   "discontinued": null,
+   "battery": null,
+   "power_accessory": null,
+   "capacity": null,
+   "dimensions": null,
+   "mounting": null,
+   "lock_or_key": null,
+   "indicator": null,
+   "documents": [],
+   "notes": "Minimal data. Related US 2-roll articles seen but not researched: 473520 (2-Roll White T7/T5), 473528 (2-Roll Black T7/T5), 558060 (2-Roll White T7), 473430 (2-Roll Stainless Steel T7)."
+  },
+  {
+   "article": "565728",
+   "name": "Tork OptiCore Twin Toilet Paper Roll Dispenser Black T11",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/mid-size-roll-dispensers/565728",
+   "color": "Black",
+   "system_code_on_page": "T11 - Split-gap core toilet paper system",
+   "works_with": [
+    {
+     "article": "112990",
+     "name": "Tork Universal Bath Tissue Roll with OptiCore (T11)",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/mid-size-roll-dispensers/565728"
+    },
+    {
+     "article": "162090",
+     "name": "Tork Advanced Bath Tissue Roll with OptiCore (T11)",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/other-toilet-paper-and-systems/162090"
+    }
+   ],
+   "replaces": [],
+   "replaced_by": null,
+   "discontinued": null,
+   "battery": null,
+   "power_accessory": null,
+   "capacity": {
+    "text": "Holds two rolls of patented OptiCore tissue",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/mid-size-roll-dispensers/565728"
+   },
+   "dimensions": {
+    "text": "Height 7.18 in, Width 11.04 in, Depth 8.18 in; plastic",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/mid-size-roll-dispensers/565728"
+   },
+   "mounting": null,
+   "lock_or_key": {
+    "text": "Lockable. No key details / key article on page.",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/mid-size-roll-dispensers/565728"
+   },
+   "indicator": {
+    "text": "See-through window indicates when it is time to refill",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/mid-size-roll-dispensers/565728"
+   },
+   "documents": [],
+   "notes": "ADA; high-traffic. 112990 confirmed both ways (dispenser page list and refill page 'Works with'). 162090: one result said the 162090 page lists the Twin dispenser, another could not see 162090 in the 565728 list - treat as medium confidence. 'WP80400' appears near this model on the page but the replaces relationship was ambiguous - not recorded."
+  },
+  {
+   "article": "565828",
+   "name": "Tork OptiCore 3-Roll Toilet Paper Roll Dispenser Black T11",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/mid-size-roll-dispensers/565828",
+   "color": "Black",
+   "system_code_on_page": "T11 (from product name)",
+   "works_with": [
+    {
+     "article": "162090",
+     "name": "Tork Advanced Bath Tissue Roll with OptiCore (T11)",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/mid-size-roll-dispensers/565828"
+    }
+   ],
+   "replaces": [],
+   "replaced_by": null,
+   "discontinued": null,
+   "battery": null,
+   "power_accessory": null,
+   "capacity": null,
+   "dimensions": null,
+   "mounting": null,
+   "lock_or_key": null,
+   "indicator": null,
+   "documents": [],
+   "notes": "Only compatible-products list returned."
+  },
+  {
+   "article": "555628",
+   "name": "Tork Twin Toilet Paper Dispenser Black T26",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/mid-size-roll-dispensers/555628",
+   "color": "Black",
+   "system_code_on_page": "T26 - High-Capacity plugged core toilet paper system",
+   "works_with": [
+    {
+     "article": "110292A",
+     "name": "Tork Advanced High Capacity Bath Tissue Roll",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/mid-size-roll-dispensers/555628"
+    }
+   ],
+   "replaces": [
+    {
+     "article": "555628A",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/mid-size-roll-dispensers/555628"
+    }
+   ],
+   "replaced_by": null,
+   "discontinued": null,
+   "battery": null,
+   "power_accessory": null,
+   "capacity": {
+    "text": "Holds 60% more tissue than conventional bath tissue dispensers (no roll/sheet count stated)",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/mid-size-roll-dispensers/555628"
+   },
+   "dimensions": {
+    "text": "Height 14.20 in, Width 6.30 in, Depth 6.46 in; plastic",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/mid-size-roll-dispensers/555628"
+   },
+   "mounting": null,
+   "lock_or_key": {
+    "text": "Lockable; 'versatile lock mechanism helps control misuse'. No key type stated.",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/mid-size-roll-dispensers/555628"
+   },
+   "indicator": null,
+   "documents": [],
+   "notes": "Elevation design line; ADA compliant; high traffic. 110292A refill page also lists 555628."
+  },
+  {
+   "article": "555620",
+   "name": "Tork Twin Toilet Paper Roll Dispenser White T26",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/mid-size-roll-dispensers/555620",
+   "color": "White",
+   "system_code_on_page": "T26 (from product name)",
+   "works_with": [
+    {
+     "article": "110292A",
+     "name": "Tork Advanced High Capacity Bath Tissue Roll",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/mid-size-roll-dispensers/555620"
+    }
+   ],
+   "replaces": [],
+   "replaced_by": null,
+   "discontinued": null,
+   "battery": null,
+   "power_accessory": null,
+   "capacity": {
+    "text": "Holds 60% more tissue than conventional bath tissue dispensers",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/mid-size-roll-dispensers/555620"
+   },
+   "dimensions": null,
+   "mounting": null,
+   "lock_or_key": null,
+   "indicator": null,
+   "documents": [],
+   "notes": "White variant of 555628. 110292A refill page also lists 555620."
+  },
+  {
+   "article": "554028A",
+   "name": "Tork Jumbo Toilet Paper Roll Dispenser Black T1",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-roll-dispensers/554028A",
+   "color": "Black",
+   "system_code_on_page": "T1 - Jumbo",
+   "works_with": [
+    {
+     "article": "12021502",
+     "name": "Tork Jumbo Toilet Paper Roll White T1 (Advanced, 2-ply, 6/case)",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-roll-dispensers/554028A"
+    }
+   ],
+   "replaces": [],
+   "replaced_by": null,
+   "discontinued": null,
+   "battery": null,
+   "power_accessory": null,
+   "capacity": {
+    "text": "'Extra high capacity'; smart stub-roll holder allows full roll consumption (no numeric capacity)",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-roll-dispensers/554028A"
+   },
+   "dimensions": {
+    "text": "Height 14.20 in, Width 17.20 in, Length 5.20 in",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-roll-dispensers/554028A"
+   },
+   "mounting": null,
+   "lock_or_key": {
+    "text": "Lockable; lock mechanism helps control misuse. No key type stated.",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-roll-dispensers/554028A"
+   },
+   "indicator": {
+    "text": "Refill indicator and viewing window",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-roll-dispensers/554028A"
+   },
+   "documents": [],
+   "notes": "Elevation design, single jumbo roll + stub. One result said the dispenser 'Works with' section shows only the system name; another said the 554028A page lists 12021502 among compatible products (see conflicts)."
+  },
+  {
+   "article": "554020A",
+   "name": "Tork Jumbo Toilet Paper Roll Dispenser White T1",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-toilet-paper-dispensers/554020A",
+   "color": "White",
+   "system_code_on_page": "T1 - Jumbo",
+   "works_with": [],
+   "replaces": [],
+   "replaced_by": null,
+   "discontinued": null,
+   "battery": null,
+   "power_accessory": null,
+   "capacity": {
+    "text": "'Extra high capacity'; stub-roll holder allows full roll use (no numeric capacity)",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-toilet-paper-dispensers/554020A"
+   },
+   "dimensions": {
+    "text": "Height 14.20 in, Width 17.20 in, Depth 5.20 in",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-toilet-paper-dispensers/554020A"
+   },
+   "mounting": null,
+   "lock_or_key": null,
+   "indicator": null,
+   "documents": [],
+   "notes": "White variant of 554028A. No US page was found listing a refill article against 554020A (only the CA 12021502 page names it - ignored). Lock not confirmed in returned text for this SKU."
+  },
+  {
+   "article": "247549A",
+   "name": "Tork Twin Jumbo Toilet Paper Roll Dispenser Black T1",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-toilet-paper-dispensers/247549A",
+   "color": "Black",
+   "system_code_on_page": "T1 - Jumbo",
+   "works_with": [
+    {
+     "article": "12021502",
+     "name": "Tork Advanced Jumbo Bath Tissue Roll, 2-Ply, 10 inch Dia.",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-toilet-paper-dispensers/247549A"
+    }
+   ],
+   "replaces": [],
+   "replaced_by": null,
+   "discontinued": null,
+   "battery": null,
+   "power_accessory": null,
+   "capacity": {
+    "text": "Double 10 in roll capacity",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-toilet-paper-dispensers/247549A"
+   },
+   "dimensions": {
+    "text": "Height 13 in, Width 21.50 in, Depth 5.50 in; plastic",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-toilet-paper-dispensers/247549A"
+   },
+   "mounting": null,
+   "lock_or_key": {
+    "text": "'Robust design with lock to protect the roll and stop pilferage'. No key type stated.",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-toilet-paper-dispensers/247549A"
+   },
+   "indicator": null,
+   "documents": [],
+   "notes": "12021502 refill page also lists 247549A."
+  },
+  {
+   "article": "555020A",
+   "name": "Tork Mini Jumbo Toilet Paper Roll Dispenser White T2",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-roll-dispensers/555020A",
+   "color": "White",
+   "system_code_on_page": "T2 - Mini Jumbo",
+   "works_with": [
+    {
+     "article": "12024402",
+     "name": "Tork Advanced Mini Jumbo Bath Tissue Roll, 2-Ply",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/jumbo-toilet-papers/12024402"
+    }
+   ],
+   "replaces": [],
+   "replaced_by": null,
+   "discontinued": null,
+   "battery": null,
+   "power_accessory": null,
+   "capacity": {
+    "text": "Single mini jumbo roll with stub-roll holder for full roll use; roll brake stops free spinning (no numeric capacity)",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-roll-dispensers/555020A"
+   },
+   "dimensions": {
+    "text": "Height 10.80 in, Width 13.60 in, Depth 5.20 in; white plastic",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-roll-dispensers/555020A"
+   },
+   "mounting": null,
+   "lock_or_key": {
+    "text": "Has a lock that 'helps control misuse'. No key type stated.",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-roll-dispensers/555020A"
+   },
+   "indicator": {
+    "text": "See-through window shows when a refill is needed",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-roll-dispensers/555020A"
+   },
+   "documents": [],
+   "notes": "Compatibility comes from the 12024402 refill page 'Works with' list; the dispenser page's own refill list was not returned."
+  },
+  {
+   "article": "555028A",
+   "name": "Tork Mini Jumbo Toilet Paper Roll Dispenser Black T2",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-roll-dispensers/555028A",
+   "color": "Black",
+   "system_code_on_page": "T2 - Mini Jumbo",
+   "works_with": [
+    {
+     "article": "12024402",
+     "name": "Tork Advanced Mini Jumbo Bath Tissue Roll, 2-Ply",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/jumbo-toilet-papers/12024402"
+    }
+   ],
+   "replaces": [],
+   "replaced_by": null,
+   "discontinued": null,
+   "battery": null,
+   "power_accessory": null,
+   "capacity": null,
+   "dimensions": {
+    "text": "Height 10.79 in, Length 13.58 in, Width 5.20 in; black plastic",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-roll-dispensers/555028A"
+   },
+   "mounting": null,
+   "lock_or_key": null,
+   "indicator": null,
+   "documents": [],
+   "notes": "Black variant of 555020A. No replaces info returned."
+  },
+  {
+   "article": "555568",
+   "name": "Tork Mini Jumbo 2-roll Toilet Paper Dispenser Black",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-toilet-paper-dispensers/555568",
+   "color": "Black",
+   "system_code_on_page": null,
+   "works_with": [],
+   "replaces": [],
+   "replaced_by": null,
+   "discontinued": null,
+   "battery": null,
+   "power_accessory": null,
+   "capacity": {
+    "text": "Holds two rolls",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-toilet-paper-dispensers/555568"
+   },
+   "dimensions": {
+    "text": "Height 9.92 in, Width 17.64 in, Depth 5.71 in",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-toilet-paper-dispensers/555568"
+   },
+   "mounting": null,
+   "lock_or_key": {
+    "text": "Lockable",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-toilet-paper-dispensers/555568"
+   },
+   "indicator": {
+    "text": "Viewing window",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-toilet-paper-dispensers/555568"
+   },
+   "documents": [],
+   "notes": "Discovered incidentally; no refill list returned. Other US twin jumbo/mini-jumbo articles seen by title only: 5555200 (Tork Twin Mini Jumbo Toilet Paper Roll Dispenser White T2), 465500 (Tork Mini Jumbo Toilet Paper Roll Dispenser Stainless Steel T2), 56TR (Tork Twin Jumbo Toilet Paper Roll Dispenser Smoke T22)."
+  },
+  {
+   "article": "88411",
+   "name": "Tork Toilet Paper Dispenser 4-Roll Black T34",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/conventional-roll-dispensers/88411",
+   "color": "Black",
+   "system_code_on_page": "T34",
+   "works_with": [
+    {
+     "article": "240123",
+     "name": "Tork Toilet Paper Roll White T34 (Universal, 1-ply)",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/conventional-roll-dispensers/88411"
+    },
+    {
+     "article": "240616",
+     "name": "Tork Toilet Paper Roll White T34 (2-ply)",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/conventional-roll-dispensers/88411"
+    }
+   ],
+   "replaces": [
+    {
+     "article": "WP88400",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/conventional-roll-dispensers/88411"
+    }
+   ],
+   "replaced_by": null,
+   "discontinued": null,
+   "battery": null,
+   "power_accessory": null,
+   "capacity": {
+    "text": "High capacity, four rolls; design protects reserve rolls and eliminates pilferage",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/conventional-roll-dispensers/88411"
+   },
+   "dimensions": {
+    "text": "6 in / 15 in / 13.17 in (Length) - spec table labels unclear in the result (one reading: Height 6 in, Width 15 in, Length 13.17 in). Verify before use.",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/conventional-roll-dispensers/88411"
+   },
+   "mounting": null,
+   "lock_or_key": {
+    "text": "Lockable; 'robust design with lock to protect the roll and stop pilferage'. No key type stated.",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/conventional-roll-dispensers/88411"
+   },
+   "indicator": null,
+   "documents": [],
+   "notes": "240123 refill page also lists 88411 under 'Works with'. A Premium 2-ply NarrowRoll 246325 naming 88411 was seen only on the CA site - ignored."
+  },
+  {
+   "article": "55TR",
+   "name": "Tork Bath Tissue Roll Twin Dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/conventional-roll-dispensers/55TR",
+   "color": null,
+   "system_code_on_page": "T24 - Conventional toilet paper system (system text taken from compatible refill pages; CA page title says 'Smoke T24' - not used)",
+   "works_with": [
+    {
+     "article": "2461200",
+     "name": "Tork Advanced Bath Tissue Roll, 2-Ply",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/conventional-roll-dispensers/55TR"
+    },
+    {
+     "article": "2465100",
+     "name": "Tork Premium Soft Bath Tissue Roll, 2-Ply",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/conventional-roll-dispensers/55TR"
+    },
+    {
+     "article": "2465110",
+     "name": "Tork Premium Bath Tissue Roll, 2-Ply",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/conventional-roll-dispensers/55TR"
+    },
+    {
+     "article": "TM1616S",
+     "name": "Tork Toilet Paper Roll White T24",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/conventional-rolls/TM1616S"
+    },
+    {
+     "article": "TM6130S",
+     "name": "Tork Advanced Bath Tissue Roll, 2-Ply",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/conventional-rolls/TM6130S"
+    },
+    {
+     "article": "TM1601A",
+     "name": "Tork Universal Bath Tissue Roll, 2-Ply",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/conventional-rolls/TM1601A"
+    }
+   ],
+   "replaces": [
+    {
+     "article": "WP72300",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/conventional-roll-dispensers/55TR"
+    },
+    {
+     "article": "WP72200",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/conventional-roll-dispensers/55TR"
+    }
+   ],
+   "replaced_by": null,
+   "discontinued": null,
+   "battery": null,
+   "power_accessory": null,
+   "capacity": {
+    "text": "Twin (two conventional rolls)",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/conventional-roll-dispensers/55TR"
+   },
+   "dimensions": {
+    "text": "Height 12.75 in, Width 7.50 in, Depth 7 in; plastic",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/conventional-roll-dispensers/55TR"
+   },
+   "mounting": null,
+   "lock_or_key": {
+    "text": "Built-in pilferage control; replaceable covers and lock fingers. Page does not say how it opens or whether a key is needed; no part numbers for covers/lock fingers.",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/conventional-roll-dispensers/55TR"
+   },
+   "indicator": null,
+   "documents": [],
+   "notes": "Colour not confirmed from the US page. Sister article 59TR = 'Tork Twin Toilet Paper Roll Dispenser Smoke T24' (US page exists; refill 2465120 and TM1616S name 59TR)."
+  }
+ ],
+ "refills": [
+  {
+   "article": "472882",
+   "name": "Tork OptiServe Coreless Toilet Paper White T7 (also titled 'Tork OptiServe Coreless Toilet Paper - 2 ply')",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-rolls/472882",
+   "system_code_on_page": "T7 - Coreless toilet paper system",
+   "units_per_case": 36,
+   "unit_label": "rolls",
+   "per_unit": {
+    "text": "1,100 sheets per roll; roll length 366.67 ft; sheet length 4 in; roll diameter 4.80 in; roll width 3.66 in",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-rolls/472882"
+   },
+   "ply": 2,
+   "works_with_dispensers": [
+    {
+     "article": "473620",
+     "name": "Tork OptiServe 4-Roll Coreless Toilet Paper Dispenser White T7/T5",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-rolls/472882"
+    },
+    {
+     "article": "473628",
+     "name": "Tork OptiServe 4-Roll Coreless Toilet Paper Dispenser Black T7/T5",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/coreless-roll-dispenser/473628"
+    }
+   ],
+   "notes": "Universal quality. Full dispenser list on the refill page was not returned; 2-roll T7/T5 dispensers (473520/473528) were mentioned generically."
+  },
+  {
+   "article": "472884",
+   "name": "Tork OptiServe Soft Coreless Toilet Paper White T7 (also titled 'Tork OptiServe Coreless Toilet Paper - 2 ply')",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-rolls/472884",
+   "system_code_on_page": "T7",
+   "units_per_case": 36,
+   "unit_label": "rolls",
+   "per_unit": {
+    "text": "750 sheets per roll; roll length 250 ft; roll diameter 4.80 in",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-rolls/472884"
+   },
+   "ply": 2,
+   "works_with_dispensers": [
+    {
+     "article": "473620",
+     "name": "Tork OptiServe 4-Roll Coreless Toilet Paper Dispenser White T7/T5",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-rolls/472884"
+    },
+    {
+     "article": "473628",
+     "name": "Tork OptiServe 4-Roll Coreless Toilet Paper Dispenser Black T7/T5",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-rolls/472884"
+    },
+    {
+     "article": "473520",
+     "name": "Tork OptiServe 2-Roll Coreless Toilet Paper Dispenser White T7/T5",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-rolls/472884"
+    },
+    {
+     "article": "473528",
+     "name": "Tork OptiServe 2-Roll Coreless Toilet Paper Dispenser Black T7/T5",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-rolls/472884"
+    },
+    {
+     "article": "558060",
+     "name": "Tork OptiServe 2-Roll Coreless Toilet Paper Dispenser White T7",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-rolls/472884"
+    },
+    {
+     "article": "558068",
+     "name": "Tork OptiServe 2-Roll Coreless Toilet Paper Dispenser Black T7",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-rolls/472884"
+    },
+    {
+     "article": "473428",
+     "name": "Tork Elevation Coreless High Capacity Toilet Paper Dispenser, Vertical, Black",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-rolls/472884"
+    },
+    {
+     "article": "473208",
+     "name": "Tork OptiServe Coreless Toilet Paper Dispenser Black T7",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/coreless-roll-dispenser/473208"
+    }
+   ],
+   "notes": "Premium quality. Units per case 36 on its own page; the 473208 dispenser page shows it as 12 per case (conflict)."
+  },
+  {
+   "article": "472887",
+   "name": "Tork OptiServe Coreless High Capacity Toilet Paper",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-rolls/472887",
+   "system_code_on_page": "T5 - Coreless High-Capacity toilet paper system (another section of the same page says 'T5 - Jumbo roll maxi system')",
+   "units_per_case": 18,
+   "unit_label": "rolls",
+   "per_unit": {
+    "text": "1,500 sheets per roll; roll length 500 ft; roll width 3.66 in; roll diameter 5.60 in",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-rolls/472887"
+   },
+   "ply": 2,
+   "works_with_dispensers": [
+    {
+     "article": "473628",
+     "name": "Tork OptiServe 4-Roll Coreless Toilet Paper Dispenser Black T7/T5",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-rolls/472887"
+    },
+    {
+     "article": "473520",
+     "name": "Tork OptiServe 2-Roll Coreless Toilet Paper Dispenser White T7/T5",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-rolls/472887"
+    }
+   ],
+   "notes": "Page: serves up to 468 guests when used with a 4-roll dispenser. Result also said the list includes 2-roll and 4-roll OptiServe coreless dispensers in white and black (T7/T5) plus a 2-roll black T7 model, but only 473628 was confirmed by article number; 473520 matched by exact product name; 473528/473620/558068 not confirmed."
+  },
+  {
+   "article": "472889",
+   "name": "Tork OptiServe Coreless Toilet Paper - 1 ply",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-toilet-paper/472889",
+   "system_code_on_page": "T7/T5 not stated in result",
+   "units_per_case": 18,
+   "unit_label": "rolls",
+   "per_unit": {
+    "text": "2,600 sheets per roll; roll length 866.67 ft; sheet length 4 in; roll diameter 5.60 in",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/coreless-toilet-paper/472889"
+   },
+   "ply": 1,
+   "works_with_dispensers": [
+    {
+     "article": "558068",
+     "name": "Tork OptiServe 2-Roll Coreless Toilet Paper Dispenser Black T7",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/coreless-toilet-paper-dispensers/558068"
+    },
+    {
+     "article": "473208",
+     "name": "Tork OptiServe Coreless Toilet Paper Dispenser Black T7",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/coreless-roll-dispenser/473208"
+    }
+   ],
+   "notes": "Universal quality. The refill page's own compatibility list was not returned (one result said it only shows 2-roll T7 dispensers). 4-roll 473628/473620 NOT confirmed by article number."
+  },
+  {
+   "article": "112990",
+   "name": "Tork Universal Bath Tissue Roll with OptiCore / Tork OptiCore Mid-size Toilet Paper Roll White T11",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/other-toilet-paper-and-systems/112990",
+   "system_code_on_page": "T11 - Split-gap core toilet paper system",
+   "units_per_case": 36,
+   "unit_label": "rolls",
+   "per_unit": {
+    "text": "1,755 sheets per roll; roll length 585 ft; sheet length 4 in; core inner diameter 1.70 in",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/other-toilet-paper-and-systems/112990"
+   },
+   "ply": 1,
+   "works_with_dispensers": [
+    {
+     "article": "565728",
+     "name": "Tork OptiCore Twin Toilet Paper Roll Dispenser Black T11",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/other-toilet-paper-and-systems/112990"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "article": "162090",
+   "name": "Tork Advanced Bath Tissue Roll with OptiCore / Tork OptiCore Mid-size Toilet Paper Roll White T11",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/other-toilet-paper-and-systems/162090",
+   "system_code_on_page": "T11 - Split-gap core toilet paper system",
+   "units_per_case": 36,
+   "unit_label": "rolls",
+   "per_unit": {
+    "text": "865 sheets per roll; roll length 288.33 ft",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/other-toilet-paper-and-systems/162090"
+   },
+   "ply": 2,
+   "works_with_dispensers": [
+    {
+     "article": "565828",
+     "name": "Tork OptiCore 3-Roll Toilet Paper Roll Dispenser Black T11",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/mid-size-roll-dispensers/565828"
+    },
+    {
+     "article": "565728",
+     "name": "Tork OptiCore Twin Toilet Paper Roll Dispenser Black T11",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/other-toilet-paper-and-systems/162090"
+    }
+   ],
+   "notes": "565728 link is medium confidence (see conflicts)."
+  },
+  {
+   "article": "110292A",
+   "name": "Tork Advanced High Capacity Bath Tissue Roll",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/mid-size-rolls/110292A",
+   "system_code_on_page": "T26 - High-Capacity plugged core toilet paper system",
+   "units_per_case": 36,
+   "unit_label": "rolls",
+   "per_unit": {
+    "text": "1,000 sheets per roll; roll length 312.50 ft",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/mid-size-rolls/110292A"
+   },
+   "ply": 2,
+   "works_with_dispensers": [
+    {
+     "article": "555620",
+     "name": "Tork Twin Toilet Paper Roll Dispenser White T26",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/mid-size-rolls/110292A"
+    },
+    {
+     "article": "555628",
+     "name": "Tork Twin Toilet Paper Dispenser Black T26",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/mid-size-rolls/110292A"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "article": "12021502",
+   "name": "Tork Jumbo Toilet Paper Roll White T1 / Tork Advanced Jumbo Bath Tissue Roll, 2-Ply, 10 inch Dia.",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/jumbo-roll/12021502",
+   "system_code_on_page": "T1 - Jumbo",
+   "units_per_case": 6,
+   "unit_label": "rolls",
+   "per_unit": {
+    "text": "Roll length 1600 ft; roll width 3.36 in; roll diameter 10 in; core inner diameter 2.30 in",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/jumbo-roll/12021502"
+   },
+   "ply": 2,
+   "works_with_dispensers": [
+    {
+     "article": "247549A",
+     "name": "Tork Twin Jumbo Toilet Paper Roll Dispenser Black T1",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/jumbo-roll/12021502"
+    },
+    {
+     "article": "554028A",
+     "name": "Tork Jumbo Toilet Paper Roll Dispenser Black T1",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/jumbo-roll-dispensers/554028A"
+    }
+   ],
+   "notes": "Advanced quality. Page says it replaces 12021501 and 11020402 (rolls). 554020A appears only on the CA version of this page - not recorded."
+  },
+  {
+   "article": "12024402",
+   "name": "Tork Advanced Mini Jumbo Bath Tissue Roll, 2-Ply / Tork Mini Jumbo Toilet Paper Roll White T2",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/jumbo-toilet-papers/12024402",
+   "system_code_on_page": "T2 - Mini Jumbo",
+   "units_per_case": 12,
+   "unit_label": "rolls",
+   "per_unit": {
+    "text": "Roll length 751 ft; roll width 3.48 in; roll diameter 7.40 in; core inner diameter 2.30 in",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/jumbo-toilet-papers/12024402"
+   },
+   "ply": 2,
+   "works_with_dispensers": [
+    {
+     "article": "555020A",
+     "name": "Tork Mini Jumbo Toilet Paper Roll Dispenser White T2",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/jumbo-toilet-papers/12024402"
+    },
+    {
+     "article": "555028A",
+     "name": "Tork Mini Jumbo Toilet Paper Roll Dispenser Black T2",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/jumbo-toilet-papers/12024402"
+    }
+   ],
+   "notes": "5555200 (twin mini jumbo) not seen in the list."
+  },
+  {
+   "article": "12013903",
+   "name": "Tork Mini Jumbo Toilet Paper Roll White T2",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/jumbo-toilet-papers/12013903",
+   "system_code_on_page": "T2 (from product name)",
+   "units_per_case": null,
+   "unit_label": "rolls",
+   "per_unit": {
+    "text": "Roll length 1200 ft",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/jumbo-toilet-papers/12013903"
+   },
+   "ply": 1,
+   "works_with_dispensers": [],
+   "notes": "Single-ply per result; units per case and compatible dispensers not returned."
+  },
+  {
+   "article": "11020602",
+   "name": "Tork Advanced Soft Mini Jumbo Bath Tissue Roll",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/jumbo-toilet-papers/11020602",
+   "system_code_on_page": "T2 - Mini Jumbo",
+   "units_per_case": null,
+   "unit_label": "rolls",
+   "per_unit": {
+    "text": "1,075 sheets per roll",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/jumbo-toilet-papers/11020602"
+   },
+   "ply": 2,
+   "works_with_dispensers": [],
+   "notes": "Units per case and compatible dispensers not returned."
+  },
+  {
+   "article": "240123",
+   "name": "Tork Toilet Paper Roll White T34",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/conventional-rolls/240123",
+   "system_code_on_page": "T34",
+   "units_per_case": 48,
+   "unit_label": "rolls",
+   "per_unit": {
+    "text": "1,232 sheets per roll",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/conventional-rolls/240123"
+   },
+   "ply": 1,
+   "works_with_dispensers": [
+    {
+     "article": "88411",
+     "name": "Tork Toilet Paper Dispenser 4-Roll Black T34",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/conventional-rolls/240123"
+    }
+   ],
+   "notes": "Universal quality. Replaces WP12300."
+  },
+  {
+   "article": "240616",
+   "name": "Tork Toilet Paper Roll White T34",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/conventional-toilet-paper/240616",
+   "system_code_on_page": "T34",
+   "units_per_case": 48,
+   "unit_label": "rolls",
+   "per_unit": {
+    "text": "616 sheets per roll; roll length 205.33 ft; sheet length 4 in",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/conventional-toilet-paper/240616"
+   },
+   "ply": 2,
+   "works_with_dispensers": [
+    {
+     "article": "88411",
+     "name": "Tork Toilet Paper Dispenser 4-Roll Black T34",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/conventional-roll-dispensers/88411"
+    }
+   ],
+   "notes": "Compatibility from the 88411 dispenser page 'Works with' list."
+  },
+  {
+   "article": "TM1616S",
+   "name": "Tork Toilet Paper Roll White T24",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/conventional-rolls/TM1616S",
+   "system_code_on_page": "T24 - Conventional toilet paper system",
+   "units_per_case": 96,
+   "unit_label": "rolls",
+   "per_unit": {
+    "text": "500 sheets per roll; roll length 145.83 ft; sheet length 3.50 in; individually wrapped",
+    "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/conventional-rolls/TM1616S"
+   },
+   "ply": 2,
+   "works_with_dispensers": [
+    {
+     "article": "55TR",
+     "name": "Tork Bath Tissue Roll Twin Dispenser",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/conventional-rolls/TM1616S"
+    },
+    {
+     "article": "59TR",
+     "name": "Tork Twin Toilet Paper Roll Dispenser Smoke T24",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/conventional-rolls/TM1616S"
+    }
+   ],
+   "notes": "Universal quality. Replaces 154900 and WP54000. Dispenser list is medium confidence: two results said the page lists 55TR (one adding 59TR), one result saw an empty 'Works with' heading."
+  },
+  {
+   "article": "TM1601A",
+   "name": "Tork Universal Bath Tissue Roll, 2-Ply",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/conventional-rolls/TM1601A",
+   "system_code_on_page": "T24",
+   "units_per_case": 48,
+   "unit_label": "rolls",
+   "per_unit": null,
+   "ply": 2,
+   "works_with_dispensers": [
+    {
+     "article": "55TR",
+     "name": "Tork Bath Tissue Roll Twin Dispenser",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/conventional-rolls/TM1601A"
+    }
+   ],
+   "notes": "Sheets/feet per roll not returned."
+  },
+  {
+   "article": "TM6130S",
+   "name": "Tork Advanced Bath Tissue Roll, 2-Ply",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/conventional-rolls/TM6130S",
+   "system_code_on_page": "T24",
+   "units_per_case": 48,
+   "unit_label": "rolls",
+   "per_unit": null,
+   "ply": 2,
+   "works_with_dispensers": [
+    {
+     "article": "55TR",
+     "name": "Tork Bath Tissue Roll Twin Dispenser",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/conventional-rolls/TM6130S"
+    }
+   ],
+   "notes": "Sheets/feet per roll not returned."
+  },
+  {
+   "article": "2461200",
+   "name": "Tork Advanced Bath Tissue Roll, 2-Ply",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/conventional-toilet-paper/2461200",
+   "system_code_on_page": "T24",
+   "units_per_case": null,
+   "unit_label": "rolls",
+   "per_unit": null,
+   "ply": 2,
+   "works_with_dispensers": [
+    {
+     "article": "55TR",
+     "name": "Tork Bath Tissue Roll Twin Dispenser",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/conventional-roll-dispensers/55TR"
+    }
+   ],
+   "notes": "Units per case and sheets not returned from the US page."
+  },
+  {
+   "article": "2465100",
+   "name": "Tork Premium Soft Bath Tissue Roll, 2-Ply",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/conventional-toilet-paper/2465100",
+   "system_code_on_page": "T24",
+   "units_per_case": 80,
+   "unit_label": "rolls",
+   "per_unit": null,
+   "ply": 2,
+   "works_with_dispensers": [
+    {
+     "article": "55TR",
+     "name": "Tork Bath Tissue Roll Twin Dispenser",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/conventional-roll-dispensers/55TR"
+    }
+   ],
+   "notes": "Sheets/feet per roll not returned."
+  },
+  {
+   "article": "2465110",
+   "name": "Tork Premium Bath Tissue Roll, 2-Ply",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/conventional-toilet-paper/2465110",
+   "system_code_on_page": "T24",
+   "units_per_case": 80,
+   "unit_label": "rolls",
+   "per_unit": null,
+   "ply": 2,
+   "works_with_dispensers": [
+    {
+     "article": "55TR",
+     "name": "Tork Bath Tissue Roll Twin Dispenser",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/dispensers/conventional-roll-dispensers/55TR"
+    }
+   ],
+   "notes": "Sheets/feet per roll not returned."
+  },
+  {
+   "article": "2465120",
+   "name": "Tork Premium Bath Tissue Roll, 2-Ply",
+   "url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/conventional-rolls/2465120",
+   "system_code_on_page": "T24",
+   "units_per_case": 48,
+   "unit_label": "rolls",
+   "per_unit": null,
+   "ply": 2,
+   "works_with_dispensers": [
+    {
+     "article": "59TR",
+     "name": "Tork Twin Toilet Paper Roll Dispenser Smoke T24",
+     "source_url": "https://www.torkglobal.com/us/en/product/toilet-paper/refills/conventional-rolls/2465120"
+    }
+   ],
+   "notes": "48 per case per one result. One result grouped it among rolls listing 55TR, another found only 59TR on its page - 55TR not recorded."
+  }
+ ],
+ "guides": [
+  {
+   "url": "https://www.torkglobal.com/us/en/about/blog/how-to-open-and-maintain-a-toilet-paper-dispenser",
+   "title": "How to Open and Maintain a Toilet Paper Dispenser",
+   "facts": [
+    {
+     "topic": "opening",
+     "applies_to": "Tork toilet paper dispensers generally (page does not name models)",
+     "text": "The dispenser is opened with the key that ships with the unit: find the keyhole (the guide says it is on the front), insert the key and turn it clockwise to unlock."
+    },
+    {
+     "topic": "key",
+     "applies_to": "Any Tork dispenser",
+     "text": "If you have lost the key for any Tork dispenser: 'no need to worry. You can use a key from another Tork dispenser or contact us for support.' The page gives no keyless/forced-entry method."
+    },
+    {
+     "topic": "cleaning",
+     "applies_to": "Tork toilet paper dispensers generally",
+     "text": "Frequency: heavily used dispensers could require weekly internal cleaning; those in slower-traffic areas may only need inside cleaning once or twice a year. The outside should usually be cleaned every day."
+    },
+    {
+     "topic": "cleaning",
+     "applies_to": "Tork toilet paper dispensers generally",
+     "text": "Interior cleaning steps: open the unit, remove the roll, clear dust with a soft microfiber cloth (add mild detergent only if needed), close the dispenser, then wipe the outside."
+    },
+    {
+     "topic": "troubleshooting",
+     "applies_to": "Tork toilet paper dispensers generally",
+     "text": "If a unit malfunctions: note the date code inside the dispenser and call Essity at 1-866-722-8675. The section is brief and gives no jam-clearing steps."
+    }
+   ]
+  },
+  {
+   "url": "https://www.torkglobal.com/us/en/about/blog/how-to-refill-a-tork-coreless-toilet-paper-holder",
+   "title": "How to Refill a Tork Coreless Toilet Paper Holder",
+   "facts": [
+    {
+     "topic": "opening",
+     "applies_to": "Tork coreless toilet paper holders (horizontal and vertical 2-roll / 4-roll models)",
+     "text": "Step 1 - Unlock the dispenser: you first need to unlock the unit. The key is usually held by the facility manager or kept in a maintenance office. Turn the key in the lock on top of the unit and open the cover."
+    },
+    {
+     "topic": "loading",
+     "applies_to": "Tork coreless toilet paper holders",
+     "text": "Step 2 - Once the cover is open, check for any loose toilet paper pieces that may have got stuck inside the dispenser and remove them. (Coreless rolls leave no core to remove.)"
+    },
+    {
+     "topic": "loading",
+     "applies_to": "Horizontal coreless holder",
+     "text": "Step 3 - Slide the toilet roll shelf from the right side of the dispenser to the left side until it clicks in place; this is where the spare coreless roll sits until the primary roll runs out."
+    },
+    {
+     "topic": "loading",
+     "applies_to": "Vertical 2-roll and 4-roll coreless models",
+     "text": "Step 3 (vertical) - instead swing the lower spindle forward and extend the mandrel."
+    },
+    {
+     "topic": "loading",
+     "applies_to": "Horizontal coreless holder",
+     "text": "Step 4 - Slide the door to the empty side, load the new roll onto the spindle flat side of the roll first, and open the glue seal so the paper tail hangs down."
+    },
+    {
+     "topic": "loading",
+     "applies_to": "Vertical coreless models",
+     "text": "Step 4 (vertical) - Slide a new coreless roll onto the spindle; the paper should feed from the top and hang over the front, facing you. Push the spindle up until it clicks above the existing roll. If both rolls are empty: load the first roll on the spindle and insert it in the top slot, then add the second roll below."
+    },
+    {
+     "topic": "key",
+     "applies_to": "Tork coreless toilet paper holders",
+     "text": "Step 5 - Close and lock: push the cover up until it clicks into place, then insert the key and turn it counterclockwise until the unit is locked."
+    }
+   ]
+  }
+ ],
+ "accessories": [
+  {
+   "article": "473030",
+   "name": "Tork Spindle Kit for Coreless Toilet Paper White T7, Type A (for most ASI cabinets)",
+   "url": "https://www.torkglobal.com/us/en/product/473030",
+   "text": "Seen by title only in US results; lets T7 coreless rolls be used in recessed cabinets (title says 'for most ASI cabinets'). No compatibility list returned.",
+   "compatible_with": []
+  },
+  {
+   "article": "473040",
+   "name": "Tork Spindle Kit for Coreless Toilet Paper Gray T7, Type C",
+   "url": "https://www.torkglobal.com/us/en/product/473040",
+   "text": "Seen by title only in US results. No compatibility list returned.",
+   "compatible_with": []
+  },
+  {
+   "article": "473070",
+   "name": "Coreless Roll Adapter for Tork High Capacity Bath Tissue Dispenser",
+   "url": "https://www.torkglobal.com/us/en/product/dispenser/toilet-paper/midsize-coreless-roll/473070",
+   "text": "Seen by title only in US results. No compatibility list returned.",
+   "compatible_with": []
+  }
+ ],
+ "conflicts": [
+  "Guest capacity: 473628 dispenser page says 4 compact rolls serve up to 312 guests; 472887 refill page says up to 468 guests with a 4-roll dispenser (different refills, both on US pages).",
+  "472884 units per case: refill's own US page says 36; the US 473208 dispenser page compatible-products card shows 'Units per case: 12'.",
+  "472887 system text: same US page says 'T5 - Coreless High-Capacity toilet paper system' in one section and 'T5 - Jumbo roll maxi system' in another.",
+  "554028A: one result said the US dispenser 'Works with' section shows only the system name (T1 Jumbo); another said the US 554028A page lists 12021502 among compatible products. Recorded, medium confidence.",
+  "565728 <-> 162090: one result said the 162090 page lists the Twin dispenser as compatible; another could not see 162090 in the 565728 compatible list. Recorded, medium confidence.",
+  "TM1616S 'Works with': two results said its US page lists 55TR (one adds 59TR); one result saw the heading with no dispenser under it.",
+  "2465120: one result grouped it with rolls listing 55TR; another found only 59TR on its page and 48 units per case. 55TR page itself lists 2461200, 2465100, 2465110 (not 2465120).",
+  "88411 dimensions: spec table returned as '6 in, 15 in, 13.17 in (Length)' with unclear labels.",
+  "473428 is categorised on the US site both as a mid-size roll dispenser and as a coreless dispenser (two URLs).",
+  "US URL paths vary for the same article (e.g. /conventional-roll-dispensers/ vs /conventional-toilet-paper-dispensers/, /coreless-rolls/ vs /coreless-toilet-paper/); all resolve to the same article number."
+ ],
+ "not_found": [
+  "Tork SmartOne / SmartOne Mini / SmartOne Twin (T8/T9): NO US (/us/en/) product or category page found in three searches; only gb/ca/ae/nz/ie pages exist in results. Appears not to be sold on the US site - nothing recorded.",
+  "Key type / key article number: no US toilet-paper dispenser page returned a key article or key description; pages only say 'Lockable' / 'lock mechanism helps control misuse'.",
+  "Documents (manuals, spec sheets, install guides): none returned for any dispenser. A Tork Jumbo T1 instruction-video page exists at https://www.torkglobal.com/iv/t1/ele/na/ (loading, refilling, unpacking videos) but it is not a /us/en/ page and its steps were not retrievable.",
+  "Guide 'How to Open and Maintain a Toilet Paper Dispenser': no steps found for loading a new roll, removing an empty core or stub roll, or clearing a paper jam; no list of dispenser types. Only opening with key, lost-key advice, cleaning, and the Essity phone number.",
+  "Opening without a key: the toilet-paper guide only says to use a key from another Tork dispenser or contact Tork. (A separate US paper-towel blog, how-to-open-a-tork-paper-hand-towel-dispenser-without-a-key, advises not forcing locks - towel page, not recorded as a toilet-paper fact.)",
+  "554020A (Jumbo White T1): no US page lists a refill article against it; lock not confirmed.",
+  "5555200 (Twin Mini Jumbo White T2), 465500 (Mini Jumbo Stainless T2), 56TR (Twin Jumbo Smoke T22), 59TR (Twin Smoke T24), 555568 (Mini Jumbo 2-roll Black): US pages exist but works-with lists were not retrieved.",
+  "473620 (4-roll white): own-page dimensions/lock not returned. 473628: 'replaces' not returned.",
+  "472889 on the 4-roll dispensers (473628/473620): 473628 page lists 'a one-ply Universal refill, 18 per case' without a visible article number - not confirmed as 472889.",
+  "246325 (Premium NarrowRoll 2-ply T34) naming 88411: seen only on the CA site - ignored. 472880: only CA page - ignored.",
+  "Units per case missing: 2461200, 12013903, 11020602. Sheets/feet per roll missing: TM1601A, TM6130S, 2461200, 2465100, 2465110, 2465120.",
+  "WP80400 appears near 565728 on the US page but whether 565728 replaces it was ambiguous - not recorded. '558060 replaces 558040' was seen but source region unclear - not recorded.",
+  "Mounting details, battery/power: none on any toilet-paper dispenser page (all manual)."
+ ]
+}

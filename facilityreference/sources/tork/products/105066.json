@@ -1,0 +1,225 @@
+{
+ "id": "tork:product:105066",
+ "kind": "product",
+ "brand": "Tork",
+ "sku": "105066",
+ "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/continuous-hand-towels/105066",
+ "final_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/continuous-hand-towels/105066",
+ "fetched_at": "2026-12-23T01:55:48.999Z",
+ "http_status": 200,
+ "bytes": 739776,
+ "sha256": "8561156a53c76c78bc4054e40c85dc56b4fc7561054fc12266b386f756193894",
+ "title": "Tork PeakServe Continuous Hand Towel",
+ "record": {
+  "productSku": "105066",
+  "productName": "Tork PeakServe Continuous Hand Towel ",
+  "productType": "Refill",
+  "brand": "Tork",
+  "category": "Paper towels",
+  "subCategory": "Continuous Hand Towels",
+  "variants": null,
+  "successorProductIds": null,
+  "replacingProductIds": null,
+  "isDiscontinued": false,
+  "productStatus": "",
+  "localStatus": "ZA",
+  "validFrom": null,
+  "description": "Provide a pleasant restroom visit for your guests with the Advanced Tork PeakServe Continuous Hand Towel.  This highly absorbent refill provides quick and effective hand drying with a nice leaf décor embossing for improved user experience. Tork PeakServe is the latest innovation designed for high and peak-traffic washrooms where staff need to maximize cleaning time and ensure an efficient flow of people through the restroom. This refill is compatible with the Tork PeakServe family of dispensers and adapters, delivering very high capacity with up to 2,100 towels. Taking a towel is always smooth and easy with our innovative continuous hand towel system. The compressed refills are fast and easy to fill, can be topped up at any time and are easy to store and transport, enabling staff to focus on cleaning.  ",
+  "uniqueSellingPoints": [
+   "QuickDry™  – our strongest, most absorbent paper, for more efficient drying with less waste",
+   "Compressed hand towels for increased capacity, reducing maintenance time required",
+   "Continuous hand towels dispense smoothly, even between bundles, for a better restroom flow with no hold ups for guests",
+   "One-at-a-time dispensing for reduced consumption and increased hygiene",
+   "Attractive Tork Leaf décor: designed to make a great impression"
+  ],
+  "references": [],
+  "systemName": "H5 - Continuous Hand Towel System",
+  "systemCode": "H5",
+  "quality": "Premium",
+  "designLine": "",
+  "dispenserType": "",
+  "dispenserPlacement": null,
+  "dispenserSize": "",
+  "compatibleProducts": [
+   "552528",
+   "552520",
+   "552521",
+   "552522",
+   "552540",
+   "552548",
+   "552538",
+   "552530"
+  ],
+  "coN_Pieces": 270,
+  "coN_PackagingMaterial": "Banderole",
+  "trP_Pieces": 3240,
+  "trP_CON": 12,
+  "trP_Pieces_formatted": "3240 (12 CON)",
+  "trP_PackagingMaterial": "Poly",
+  "paL_TRP": 120,
+  "productPDPURL": "product/paper-hand-towels/refills/continuous-hand-towels/105066",
+  "formattedAttribute": "Premium, White",
+  "color": [
+   "White"
+  ],
+  "systems": [
+   {
+    "code": "H5",
+    "name": "H5 - Continuous Hand Towel System"
+   }
+  ],
+  "keyBenefits": [
+   {
+    "short": "Premium",
+    "long": "Experience exceptional softness and superior performance. Our top-tier products deliver both without compromising on style."
+   },
+   {
+    "short": "Fast refilling",
+    "long": "Fast refilling in less than 10 seconds."
+   },
+   {
+    "short": "High capacity",
+    "long": "Offers high capacity to serve more guests between refills. "
+   }
+  ],
+  "specialDemands": [
+   {
+    "code": "Tork Easy Handling ® Plastic Packaging",
+    "description": "Tork Easy Handling® Plastic Packaging – for easier carrying and disposing of packaging"
+   },
+   {
+    "code": "Tork Easy Handling ® Plastic Bag",
+    "description": "Tork Easy Handling® Plastic Bag – for easier carrying, opening and disposing of packaging"
+   }
+  ],
+  "productDataAttributes": [
+   {
+    "name": "System",
+    "value": "H5 - Continuous Hand Towel System"
+   },
+   {
+    "name": "Quality",
+    "value": "Premium"
+   },
+   {
+    "name": "Unfolded length",
+    "value": "8.90 in"
+   },
+   {
+    "name": "Unfolded width",
+    "value": "7.90 in"
+   },
+   {
+    "name": "Folded length",
+    "value": "3.10 in"
+   },
+   {
+    "name": "Ply",
+    "value": "1"
+   },
+   {
+    "name": "Print",
+    "value": "No"
+   },
+   {
+    "name": "Embossing",
+    "value": "Yes"
+   },
+   {
+    "name": "Color",
+    "value": "White"
+   },
+   {
+    "name": "Folding type",
+    "value": "Continuous"
+   },
+   {
+    "name": "Sheets per bundle",
+    "value": "270"
+   }
+  ],
+  "attributes": [
+   {
+    "code": "roll-net-weight",
+    "name": "Roll/Piece Net Weight",
+    "unit": "lb",
+    "value": "0.004063"
+   },
+   {
+    "code": "ply",
+    "name": "Ply",
+    "unit": null,
+    "value": "1"
+   },
+   {
+    "code": "print",
+    "name": "Print",
+    "unit": null,
+    "value": "false"
+   },
+   {
+    "code": "brightness",
+    "name": "Brightness",
+    "unit": null,
+    "value": "84"
+   },
+   {
+    "code": "fiber-type",
+    "name": "Fibre Type",
+    "unit": null,
+    "value": "Virgin"
+   },
+   {
+    "code": "piece-technology",
+    "name": "Piece technology",
+    "unit": null,
+    "value": "ATMOS"
+   },
+   {
+    "code": "total-grammage",
+    "name": "Total Grammage",
+    "unit": "lb/ft2",
+    "value": "0.0051"
+   },
+   {
+    "code": "folding-type",
+    "name": "Folding type",
+    "unit": null,
+    "value": "Continuous"
+   },
+   {
+    "code": "folded-length",
+    "name": "Folded length",
+    "unit": "in",
+    "value": "3.1"
+   },
+   {
+    "code": "folded-width",
+    "name": "Folded width",
+    "unit": "in",
+    "value": "7.9"
+   },
+   {
+    "code": "embossing",
+    "name": "Embossing",
+    "unit": null,
+    "value": "true"
+   },
+   {
+    "code": "unfolded-length",
+    "name": "Unfolded length",
+    "unit": "in",
+    "value": "8.9"
+   },
+   {
+    "code": "unfolded-width",
+    "name": "Unfolded Width",
+    "unit": "in",
+    "value": "7.9"
+   }
+  ],
+  "productDocuments": [],
+  "downloads": []
+ },
+ "page_text": "Back\nHome\n/\nPaper hand towels\n/\nRefills\n/\nContinuous hand towels\n/\nTork PeakServe Continuous Hand Towel\n1 / 9\n1 of 9\n105066\nTork PeakServe Continuous Hand Towel\nQuality\nPremium\nNumber of plies\n1\nUnits per case\n3240\nDownload data sheet\nCertified by\nLearn more\nFSC MIX Credit\nCMA\nTork Easy Handling ® Plastic Packaging\nTork Easy Handling ® Plastic Bag\nKey benefits\nDescription\nSpecs\nDelivery\nResources\nReviews\nKey benefits\nPremium\nExperience exceptional softness and superior performance. Our top-tier products deliver both without compromising on style.\nFast refilling\nFast refilling in less than 10 seconds.\nHigh capacity\nOffers high capacity to serve more guests between refills.\nDescription\nProvide a pleasant restroom visit for your guests with the Advanced Tork PeakServe Continuous Hand Towel. This highly absorbent refill provides quick and effective hand drying with a nice leaf décor embossing for improved user experience. Tork PeakServe is the latest innovation designed for high and peak-traffic washrooms where staff need to maximize cleaning time and ensure an efficient flow of people through the restroom. This refill is compatible with the Tork PeakServe family of dispensers and adapters, delivering very high capacity with up to 2,100 towels. Taking a towel is always smooth and easy with our innovative continuous hand towel system. The compressed refills are fast and easy to fill, can be topped up at any time and are easy to store and transport, enabling staff to focus on cleaning.\nQuickDry™ – our strongest, most absorbent paper, for more efficient drying with less waste\nCompressed hand towels for increased capacity, reducing maintenance time required\nContinuous hand towels dispense smoothly, even between bundles, for a better restroom flow with no hold ups for guests\nOne-at-a-time dispensing for reduced consumption and increased hygiene\nAttractive Tork Leaf décor: designed to make a great impression\nWorks with\n552520\nTork PeakServe® Continuous™ Paper Hand Towel Dispenser White H5\n552521\nTork PeakServe® Small Recessed Cabinet Paper Hand Towel Adapter H5\n552522\nTork PeakServe® Large Recessed Cabinet Paper Hand Towel Adapter H5\n552528\nTork PeakServe® Continuous™ Paper Hand Towel Dispenser Black H5\n552530\nTork PeakServe® Mini Continuous™ Paper Hand Towel Dispenser White H5\n552538\nTork PeakServe® Mini Continuous™ Paper Hand Towel Dispenser Black H5\n552540\nTork PeakServe® Automatic Continuous™ Paper Hand Towel Dispenser White H5\n552548\nTork PeakServe® Automatic Continuous™ Paper Hand Towel Dispenser Black H5\nProduct specifications\nSystem\nH5 - Continuous Hand Towel System\nQuality\nPremium\nUnfolded length\n8.90 in\nUnfolded width\n7.90 in\nFolded length\n3.10 in\nPly\n1\nPrint\nNo\nEmbossing\nYes\nColor\nWhite\nFolding type\nContinuous\nSheets per bundle\n270\nDelivery details\nConsumer units (CON)\nTransport Units (TRP)\nPallet (PAL)\nEAN\n73286661081\n10073286661088\n7322541351049\nPackage material\nBanderole\nPoly\n-\nUnits\n270\n3240 (12 CON)\n388800(120 TRP)\nGross weight\n1.10 lb\n13.29 lb\n1594.21 lb\nHeight\n8.86 in\n7.91 in\n79.13 in\nLength\n3.94 in\n15.75 in\n47.24 in\nWidth\n3.31 in\n9.80 in\n39.21 in\nNet weight\n1.10 lb\n13.17 lb\n1579.83 lb\nVolume\n0.07 ft3\n0.71 ft3\n84.84 ft3\nLayer per Pallet\n-\n-\n10\nTransport Units per Layer\n-\n-\n12\nConsumer units (CON)\nEAN\n73286661081\nPackage material\nBanderole\nUnits\n270\nGross weight\n1.10 lb\nHeight\n8.86 in\nLength\n3.94 in\nWidth\n3.31 in\nNet weight\n1.10 lb\nVolume\n0.07 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nTransport Units (TRP)\nEAN\n10073286661088\nPackage material\nPoly\nUnits\n3240 (12 CON)\nGross weight\n13.29 lb\nHeight\n7.91 in\nLength\n15.75 in\nWidth\n9.80 in\nNet weight\n13.17 lb\nVolume\n0.71 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nPallet (PAL)\nEAN\n7322541351049\nPackage material\n-\nUnits\n388800(120 TRP)\nGross weight\n1594.21 lb\nHeight\n79.13 in\nLength\n47.24 in\nWidth\n39.21 in\nNet weight\n1579.83 lb\nVolume\n84.84 ft3\nLayer per Pallet\n10\nTransport Units per Layer\n12\nResources\nReviews"
+}

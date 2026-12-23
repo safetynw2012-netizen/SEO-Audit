@@ -1,0 +1,206 @@
+{
+ "id": "tork:product:290088",
+ "kind": "product",
+ "brand": "Tork",
+ "sku": "290088",
+ "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290088",
+ "final_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/290088",
+ "fetched_at": "2026-12-23T01:56:05.753Z",
+ "http_status": 200,
+ "bytes": 738661,
+ "sha256": "cbe749dc5476291120437a8e32cd2a1e66f51e7fd57eb12c5999e671c55ea462",
+ "title": "Tork Universal Matic® Hand Towel Roll, 1-Py",
+ "record": {
+  "productSku": "290088",
+  "productName": "Tork Universal Matic® Hand Towel Roll, 1-Py",
+  "productType": "Refill",
+  "brand": "Tork",
+  "category": "Paper towels",
+  "subCategory": "Roll towel",
+  "variants": null,
+  "successorProductIds": null,
+  "replacingProductIds": null,
+  "isDiscontinued": false,
+  "productStatus": "",
+  "localStatus": "ZA",
+  "validFrom": null,
+  "description": "This towel offers the perfect combination of performance and value to control consumption. Designed specifically for the Tork Elevation® Matic® Hand Towel Roll Dispensers, this Tork Universal Matic Hand Towel offers a high performing product for no-touch, hygienic dispensing systems. Developed for easy maintenance in high traffic washrooms.",
+  "uniqueSellingPoints": [
+   "Embossing enhances hand feel and maximizes absorbency",
+   "Provides 884 towels/roll for the Tork Matic, 1,050 towels/roll with Intuition 8“ setting to meet high capacity needs.",
+   "One-at-a-time dispensing for reduced consumption and increased hygiene"
+  ],
+  "references": [],
+  "systemName": "H1 - Hand Towel Roll System",
+  "systemCode": "H1",
+  "quality": "Universal",
+  "designLine": "",
+  "dispenserType": "",
+  "dispenserPlacement": null,
+  "dispenserSize": "",
+  "compatibleProducts": [
+   "5510202",
+   "5510282",
+   "5511284",
+   "5511204",
+   "461002",
+   "461022",
+   "461023",
+   "309051",
+   "461202",
+   "461222",
+   "461223"
+  ],
+  "coN_Pieces": 1,
+  "coN_PackagingMaterial": "Roll",
+  "trP_Pieces": 6,
+  "trP_CON": 6,
+  "trP_Pieces_formatted": "6 (6 CON)",
+  "trP_PackagingMaterial": "Carton",
+  "paL_TRP": 55,
+  "productPDPURL": "product/paper-hand-towels/refills/hand-towel-rolls/290088",
+  "formattedAttribute": "Universal, Natural",
+  "color": [
+   "Natural"
+  ],
+  "systems": [
+   {
+    "code": "H1",
+    "name": "H1 - Hand Towel Roll System"
+   }
+  ],
+  "keyBenefits": [
+   {
+    "short": "Universal",
+    "long": "Meets the basic needs of customers, offering good value for money and low maintenance."
+   },
+   {
+    "short": "Tork Easy Handling ® Packaging",
+    "long": "Allows for easier carrying and disposal of packaging"
+   },
+   {
+    "short": "100 % Recycled",
+    "long": "Sustainable product made from 100% recycled fibers."
+   }
+  ],
+  "specialDemands": [
+   {
+    "code": "Environmental Label",
+    "description": "Environmental Label"
+   },
+   {
+    "code": "Tork Easy Handling ® Box",
+    "description": "Tork Easy Handling® Box – for easier carrying, opening and disposing of packaging"
+   }
+  ],
+  "productDataAttributes": [
+   {
+    "name": "System",
+    "value": "H1 - Hand Towel Roll System"
+   },
+   {
+    "name": "Quality",
+    "value": "Universal"
+   },
+   {
+    "name": "Roll Length",
+    "value": "700 ft"
+   },
+   {
+    "name": "Roll Width",
+    "value": "7.68 in"
+   },
+   {
+    "name": "Ply",
+    "value": "1"
+   },
+   {
+    "name": "Print",
+    "value": "No"
+   },
+   {
+    "name": "Embossing",
+    "value": "Yes"
+   },
+   {
+    "name": "Color",
+    "value": "Natural"
+   },
+   {
+    "name": "Folding type",
+    "value": "Roll"
+   }
+  ],
+  "attributes": [
+   {
+    "code": "roll-length",
+    "name": "Roll length",
+    "unit": "ft",
+    "value": "700"
+   },
+   {
+    "code": "roll-width",
+    "name": "Roll width",
+    "unit": "in",
+    "value": "7.67992"
+   },
+   {
+    "code": "roll-gross-weight",
+    "name": "Roll Gross Weight",
+    "unit": "lb",
+    "value": "4.032002"
+   },
+   {
+    "code": "roll-net-weight",
+    "name": "Roll/Piece Net Weight",
+    "unit": "lb",
+    "value": "4.032002"
+   },
+   {
+    "code": "ply",
+    "name": "Ply",
+    "unit": null,
+    "value": "1"
+   },
+   {
+    "code": "print",
+    "name": "Print",
+    "unit": null,
+    "value": "false"
+   },
+   {
+    "code": "fiber-type",
+    "name": "Fibre Type",
+    "unit": null,
+    "value": "Recycled"
+   },
+   {
+    "code": "piece-technology",
+    "name": "Piece technology",
+    "unit": null,
+    "value": "WC"
+   },
+   {
+    "code": "total-grammage",
+    "name": "Total Grammage",
+    "unit": "lb/ft2",
+    "value": "0.0055"
+   },
+   {
+    "code": "folding-type",
+    "name": "Folding type",
+    "unit": null,
+    "value": "Roll"
+   },
+   {
+    "code": "embossing",
+    "name": "Embossing",
+    "unit": null,
+    "value": "true"
+   }
+  ],
+  "productDocuments": [],
+  "downloads": []
+ },
+ "page_text": "Back\nHome\n/\nPaper hand towels\n/\nRefills\n/\nHand towel rolls\n/\nTork Universal Matic® Hand Towel Roll, 1-Py\n1 / 7\n1 of 7\n290088\nTork Universal Matic\n®\nHand Towel Roll, 1-Py\nQuality\nUniversal\nNumber of plies\n1\nUnits per case\n6\nDownload data sheet\nCertified by\nLearn more\nGreen Seal\nEcoLogo\nFSC Recycled credit\nCMA\nTork Easy Handling ® Box\nKey benefits\nDescription\nSpecs\nDelivery\nResources\nReviews\nKey benefits\nUniversal\nMeets the basic needs of customers, offering good value for money and low maintenance.\nTork Easy Handling ® Packaging\nAllows for easier carrying and disposal of packaging\n100 % Recycled\nSustainable product made from 100% recycled fibers.\nDescription\nThis towel offers the perfect combination of performance and value to control consumption. Designed specifically for the Tork Elevation® Matic® Hand Towel Roll Dispensers, this Tork Universal Matic Hand Towel offers a high performing product for no-touch, hygienic dispensing systems. Developed for easy maintenance in high traffic washrooms.\nEmbossing enhances hand feel and maximizes absorbency\nProvides 884 towels/roll for the Tork Matic, 1,050 towels/roll with Intuition 8“ setting to meet high capacity needs.\nOne-at-a-time dispensing for reduced consumption and increased hygiene\nWorks with\n309051\nTork Stainless Steel Recessed Frame and Waste Receptacle\n461002\nTork Matic® Hand Towel Dispenser\n461022\nTork Matic® Hand Towel Dispenser - Recessed\n461023\nTork Matic® Hand Towel Dispenser - In-wall Recessed\n5510202\nTork Matic® Paper Hand Towel Roll Dispenser White H1\n5510282\nTork Matic® Paper Hand Towel Roll Dispenser Black H1\n5511204\nTork Matic® Automatic Hand Towel Roll Dispenser - White\n5511284\nTork Matic® Automatic Hand Towel Roll Dispenser Black H1\nProduct specifications\nSystem\nH1 - Hand Towel Roll System\nQuality\nUniversal\nRoll Length\n700 ft\nRoll Width\n7.68 in\nPly\n1\nPrint\nNo\nEmbossing\nYes\nColor\nNatural\nFolding type\nRoll\nDelivery details\nConsumer units (CON)\nTransport Units (TRP)\nPallet (PAL)\nEAN\n73286613684\n10073286613681\n7322540844405\nPackage material\nRoll\nCarton\n-\nUnits\n1\n6 (6 CON)\n330(55 TRP)\nGross weight\n4.03 lb\n25.38 lb\n1395.64 lb\nHeight\n7.28 in\n9.13 in\n100.38 in\nLength\n7.72 in\n22.36 in\n45 in\nWidth\n7.28 in\n15 in\n37.38 in\nNet weight\n4.03 lb\n24.19 lb\n1330.56 lb\nVolume\n0.24 ft3\n1.77 ft3\n97.70 ft3\nLayer per Pallet\n-\n-\n11\nTransport Units per Layer\n-\n-\n5\nConsumer units (CON)\nEAN\n73286613684\nPackage material\nRoll\nUnits\n1\nGross weight\n4.03 lb\nHeight\n7.28 in\nLength\n7.72 in\nWidth\n7.28 in\nNet weight\n4.03 lb\nVolume\n0.24 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nTransport Units (TRP)\nEAN\n10073286613681\nPackage material\nCarton\nUnits\n6 (6 CON)\nGross weight\n25.38 lb\nHeight\n9.13 in\nLength\n22.36 in\nWidth\n15 in\nNet weight\n24.19 lb\nVolume\n1.77 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nPallet (PAL)\nEAN\n7322540844405\nPackage material\n-\nUnits\n330(55 TRP)\nGross weight\n1395.64 lb\nHeight\n100.38 in\nLength\n45 in\nWidth\n37.38 in\nNet weight\n1330.56 lb\nVolume\n97.70 ft3\nLayer per Pallet\n11\nTransport Units per Layer\n5\nResources\nReviews\nFAQs\nIs the Tork Matic Paper Hand Towel Roll compatible with a no-touch dispenser?\nYes, the Tork Matic Paper Hand Towel Roll is designed specifically for no-touch, hygienic dispensing systems."
+}

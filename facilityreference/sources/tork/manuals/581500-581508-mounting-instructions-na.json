@@ -1,0 +1,26 @@
+{
+ "id": "tork:manual:581500-581508-mounting-instructions-na",
+ "kind": "manual",
+ "brand": "Tork",
+ "url": "https://tork-images.essity.com/images-c5/629/520629/original/581500-581508-mounting-instructions-na.pdf",
+ "fetched_at": "2026-12-23T01:57:09.380Z",
+ "http_status": 200,
+ "bytes": 914325,
+ "sha256": "e04f156f0e202034a0145189151acdccdd2ac2f3127eb6a2ce3c88b5f1c13c18",
+ "pages": 8,
+ "words_in_text_layer": 0,
+ "linked_from": [
+  {
+   "sku": "581508",
+   "type": "Mounting Instructions",
+   "product_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/581508"
+  },
+  {
+   "sku": "581500",
+   "type": "Mounting Instructions",
+   "product_url": "https://www.torkglobal.com/us/en/product/soaps-sanitizers/dispensers/soaps-and-sanitizers-dispensers/581500"
+  }
+ ],
+ "title": "581500-581508-mounting-instructions-na",
+ "text": "\f\f\f\f\f\f\f\f"
+}

@@ -1,0 +1,256 @@
+{
+  "brand": "GOJO / PURELL (GOJO Industries) commercial soap and sanitizer dispensers",
+  "manufacturer_domains": ["gojo.com", "purell.com", "smartdispenser.gojo.com"],
+  "documentation": {
+    "a_refill_compatibility": {
+      "status": "yes",
+      "url": "https://www.gojo.com/en/productsku/2740-12",
+      "example": "gojo.com page for TFX dispenser 2740-12 lists compatible refills by SKU: 5361-02 GOJO Premium Foam Handwash with Skin Conditioners, 5362-02 Premium Foam Antibacterial Handwash, 5369-02 E2 Foam Handwash with PCMX, 6364-02 E2 Foam Handwash with BAK, 5665-02 Green Certified Foam Hand Cleaner. Refill pages list dispensers in the other direction (7772-02 page names ES8 soap dispensers 7730-01 and 7734-01; 5085-02 names ES4 dispensers 5034-01 and 5030-01)."
+    },
+    "b_key_part_numbers": {
+      "status": "partial",
+      "url": "https://www.gojo.com/en/Product/7749-18",
+      "example": "SKU 7749-18 is listed as a universal key for unlocking and locking PURELL ES and CS dispensers. A GOJO reply in the Q&A on a gojo.com product page (about 7 years old) says the LTX key is SKU 3000-018 and the FMX-12 key kit is 5100-02, and that 7749-18 does not fit the FMX-12. No dedicated gojo.com product page was found for 3000-018 or an ADX key; LTX-12 and ADX-7 pages only say 'converts to a locking dispenser - key included'."
+    },
+    "c_battery_type_quantity": {
+      "status": "yes",
+      "url": "https://www.gojo.com/en/productsku/2740-12",
+      "example": "TFX 2740-12 page: 3 'C' alkaline batteries (not included). LTX Behavioral Health dispenser 1926-01 page: 4 'D' cell (included). ES6 page 6430-01: four C batteries. ES8 pages 7720-01/7724-01: no dispenser batteries, each refill carries its own coin cell (Energy-on-the-Refill). Gap: the US LTX-12 page 1919-04 only says 'batteries not included' in what search showed; the '4 D-cell' figure for LTX-12 came from retailer listings and third-party copies of the GOJO LTX guide."
+    },
+    "d_indicator_led_meanings": {
+      "status": "partial",
+      "url": "https://www.gojo.com/-/media/DispenserHelp/Dispensers/InstallationFiles/8Series-TouchFree--Energy.pdf",
+      "example": "ES8 touch-free 'with Energy' installation and use PDF on gojo.com includes a status LED guide: red flash every 7 seconds = dispenser out of service; alternating red and green flashes = system fault, replace. smartdispenser.gojo.com/FAQs (per search summary): blinking green = ready, blinking red = no refill / incorrect refill / non-functioning refill, solid red = not enough power. An LTX-specific light chart was found only on third-party hosts (Webstaurant, Uline, Salsify), not on gojo.com."
+    },
+    "e_troubleshooting": {
+      "status": "partial",
+      "url": "https://www.gojo.com/-/media/DispenserHelp/Dispensers/InstallationFiles/8Series-TouchFree--Energy.pdf",
+      "example": "The ES8 PDF has a troubleshooting table: no dispense with motor not running = hands not under sensor, no refill, or wrong refill; no dispense with motor running = empty or incorrectly loaded refill, or pump not primed. The ES10 maintenance guide PDF is also on gojo.com. The GOJO 'LTX Troubleshooting Guide' PDF was found only as copies on argo.webstaurantstore.com and img.uline.com, not on gojo.com."
+    },
+    "f_opening_loading": {
+      "status": "yes",
+      "url": "https://www.gojo.com/product/5124-01",
+      "example": "Dispenser product pages link a 'Refill Loading' PDF alongside 'Dispenser Dimensions' and 'Dispenser Installation' PDFs (seen for CS4 5124-01 and LTX Behavioral Health 1926-01; LTX-12 page mentions a refill loading guide). Opening steps (side release buttons on ES4/ES6/ES8, key in top keyhole when locked) appear in the manuals; search surfaced these mainly through manualslib and Uline copies rather than the gojo.com PDFs."
+    },
+    "g_installation_mounting": {
+      "status": "yes",
+      "url": "https://www.gojo.com/en/Product-Catalog/Dispenser/Install",
+      "example": "The PURELL Dispenser Installation hub lists an Installation PDF and a Dimensions PDF per system (ES8, ES6, CS4 and others). Product pages state clearance: 8 in (20.32 cm) from bottom of dispenser to surface for ES8, ES6 and CS4; 6 in for LTX Behavioral Health 1926-01. The ES8 PDF says wait 24 hours after tape mounting before loading and leave at least 7 in above a countertop. Pages say 'fully ADA compliant' but search did not show a stated ADA mounting height."
+    },
+    "h_manuals_pdf": {
+      "status": "yes",
+      "url": "https://www.gojo.com/-/media/DispenserHelp/Dispensers/InstallationFiles/4-Series-Push-Style.pdf",
+      "example": "Public PDFs under gojo.com/-/media/: '4-Series-Push-Style.pdf' (Manual Push Style Dispenser Installation and Use Instructions), '8Series-TouchFree--Energy.pdf', '36328-PUR-ES10-MaintenanceGuide.pdf', and the MESSENGER stand setup sheet. They are indexed with their text, so they are public and reachable by search."
+    },
+    "i_replacement_parts": {
+      "status": "partial",
+      "url": "https://www.gojo.com/en/Product/8600-01-BAT",
+      "example": "Only accessories sold as SKUs were found: key 7749-18, FMX-12 key kit 5100-02 (named in Q&A), battery box 8600-01-BAT (4 D-cells, CXR fixtures), shield/splash guard 1045-WHT-12 for ADX and LTX, floor stands. No exploded parts list and no latch, cover, drip tray or motor service-part SKUs were found."
+    },
+    "j_discontinued_successors": {
+      "status": "partial",
+      "url": "https://www.gojo.com/en/productsku/2789-12",
+      "example": "Discontinued items keep a live page with 'DISCONTINUED' in the title: '2789-12 - GOJO TFX Dispenser - DISCONTINUED', '1925-01 - GOJO LTX Behavioral Health Dispenser - DISCONTINUED', LTX-12 1980-04, ADX-12 8881-06, refills 5169-03 and 5163-03. None of the pages seen names a successor model; only alternate colors and related dispensers are cross-referenced."
+    }
+  },
+  "documentation_notes": "gojo.com could not be fetched from this environment (host not in the allowed network list), so everything here comes from search results and search-engine summaries of gojo.com pages, not from reading the pages or PDFs directly. Every example should be re-checked against the live page before publication. What search does establish: gojo.com is heavily indexed with one page per SKU for both dispensers and refills, and each page carries compatible-refill or compatible-dispenser SKU lists, battery line, clearance, and links to Refill Loading / Dimensions / Installation PDFs. The same SKU is indexed under many URL patterns (/Product/<sku>, /en/productsku/<sku>, /en/product-catalog/product?sku=, /productdetail?sku=) and many regional prefixes (en-CA, en-AU, en-INT, en-US-int, en-EU, en-NZ) whose content differs (e.g. regional pages disagree on whether ES8 soap dispenser 7730-01 is Energy-on-the-Refill). purell.com returned no results in domain-restricted searches; all documentation found is on gojo.com. Weakest areas on the manufacturer site: keys for LTX/ADX/TFX/FMX, an LTX/ADX light chart and troubleshooting sheet, parts lists, and successor mapping.",
+  "models": [
+    {
+      "model": "7720-01 (white) / 7724-01 (graphite)",
+      "name": "PURELL ES8 Hand Sanitizer Dispenser",
+      "type": "Touch-free wall dispenser, 1200 mL, power from coin cell on the refill",
+      "refills": [
+        {"sku": "7753-02", "name": "PURELL Advanced Hand Sanitizer Foam, 1200 mL refill for ES8 touch-free dispensers", "source_url": "https://www.gojo.com/en/Product-Catalog/Hand-Sanitizer/PURELL-Advanced"},
+        {"sku": "7763-02", "name": "PURELL Advanced Hand Sanitizer Gel, 1200 mL, 2/carton (retailer listing, not confirmed on gojo.com)", "source_url": "https://www.quill.com/purell-healthcare-advanced-gel-hand-sanitizer-refill-es8-dispenser-1200-ml-2-ct-7763-02/cbs/55341897.html"},
+        {"sku": "7751-02", "name": "PURELL Advanced Hand Sanitizer Gentle & Free Foam, fragrance free, 1200 mL, 2/case (retailer listing, not confirmed on gojo.com)", "source_url": "https://argo.webstaurantstore.com/purell-7751-02-advanced-healthcare-es8-1200-ml-gentle-and-free-foaming-hand-sanitizer-case/381P775102.html"}
+      ],
+      "source_url": "https://www.gojo.com/Product/7720-01"
+    },
+    {
+      "model": "7730-01 (white) / 7734-01 (graphite)",
+      "name": "PURELL ES8 Soap Dispenser",
+      "type": "Touch-free wall soap dispenser, 1200 mL",
+      "refills": [
+        {"sku": "7772-02", "name": "PURELL HEALTHY SOAP Gentle & Free Foam, 1200 mL refill for ES8 touch-free soap dispensers (page names 7730-01 and 7734-01)", "source_url": "https://www.gojo.com/en/product-catalog/product?sku=7772-02"}
+      ],
+      "source_url": "https://www.gojo.com/Product/7730-01"
+    },
+    {
+      "model": "1919-04 (black); also 1984-04, 1986-04; 1980-04 discontinued",
+      "name": "GOJO LTX-12 Dispenser",
+      "type": "Touch-free wall foam soap dispenser, 1200 mL, battery powered (4 D-cell per retailer and third-party copies of the GOJO guide)",
+      "refills": [
+        {"sku": "1911-02", "name": "GOJO Clear & Mild Foam Handwash, 1200 mL refill for GOJO LTX-12 dispenser", "source_url": "https://gojo.com/product/1911-02"},
+        {"sku": "1912-02", "name": "GOJO Antibacterial Foam Handwash, Plum, 1200 mL refill for LTX-12", "source_url": "http://www.gojo.com/product-catalog/product.aspx?sc_lang=en&sku=1912-02"},
+        {"sku": "1916-02", "name": "GOJO Pomeberry Foam Handwash, 1200 mL refill for GOJO LTX-12 dispenser", "source_url": "https://www.gojo.com/en/product-catalog/productdetail?sku=1916-02"},
+        {"sku": "1940-02", "name": "GOJO foam handwash with PCMX, LTX-12 (name as summarized by search)", "source_url": "http://gojo.com/en/product-catalog/product?sc_lang=en&sku=1940-02"}
+      ],
+      "source_url": "https://www.gojo.com/en/Product/1919-04"
+    },
+    {
+      "model": "1920-04",
+      "name": "PURELL LTX-12 Dispenser (sanitizer)",
+      "type": "Touch-free wall sanitizer dispenser, 1200 mL",
+      "refills": [
+        {"sku": "1905-02", "name": "PURELL Advanced Foam Hand Sanitizer refill for LTX-12, 1200 mL (retailer listing)", "source_url": "https://homedepot.com/p/PURELL-40-oz-Advanced-Foam-Commercial-Hand-Sanitizer-Refill-LTX-12-1-200-mL-Fragrance-Free-GOJ190502EA/320347614"},
+        {"sku": "1904-02", "name": "PURELL fragrance-free hand sanitizer, 1200 mL refill for PURELL LTX-12 (distributor listing)", "source_url": "https://www.airgas.com/product/Safety-Products/First-Aid/Skin-Care/p/GOJ1904-02"},
+        {"sku": "1903-02", "name": "PURELL Advanced Green Certified hand sanitizer refill for LTX-12, 1200 mL, 2 pk (distributor listing)", "source_url": "https://zoro.com/gojo-1903-02-purell-ltx-12-advanced-grn-cert-clr-instant-hand-sanit-refill-1200ml-2pk-1128/i/G511231303"}
+      ],
+      "source_url": "https://www.gojo.com/en/Product/1920-04"
+    },
+    {
+      "model": "1380-04 (GOJO) / 1320-04 (PURELL)",
+      "name": "GOJO LTX-7 Dispenser / PURELL LTX-7 Dispenser",
+      "type": "Touch-free compact wall dispenser, 700 mL",
+      "refills": [
+        {"sku": "1311-03", "name": "GOJO Clear & Mild Foam Handwash, 700 mL refill for GOJO LTX-7 (marked discontinued on the en-CA page)", "source_url": "https://www.gojo.com/en-CA/product-catalog/product?sku=1311-03"}
+      ],
+      "source_url": "https://www.gojo.com/en-AU/Product/1380-04"
+    },
+    {
+      "model": "8880-06 (also 8888-06, 8882-06; 8881-06 discontinued)",
+      "name": "GOJO ADX-12 Dispenser",
+      "type": "Manual push-style wall foam soap dispenser, 1250 mL",
+      "refills": [
+        {"sku": "8811-03", "name": "GOJO Clear & Mild Foam Handwash, 1250 mL refill for ADX-12", "source_url": "https://www.gojo.com/en/productsku/8811-03"},
+        {"sku": "8816-03", "name": "ADX-12 refill indexed on gojo.com (product name not shown in search)", "source_url": "http://www.gojo.com/en-CA/product-catalog/product?sc_lang=en&sku=8816-03"}
+      ],
+      "source_url": "https://www.gojo.com/en-INT/product-catalog/product?sku=8880-06"
+    },
+    {
+      "model": "8780-06 / 8788-06",
+      "name": "GOJO ADX-7 Dispenser",
+      "type": "Manual push-style compact wall dispenser, 700 mL, converts to locking (key included)",
+      "refills": [
+        {"sku": "8711-04", "name": "GOJO Clear & Mild Foam Handwash, 700 mL refill for GOJO ADX-7 dispenser", "source_url": "https://www.gojo.com/en/Product/8711-04"}
+      ],
+      "source_url": "https://www.gojo.com/en/productsku/8780-06"
+    },
+    {
+      "model": "2740-12 (also 2730-12; 2789-12 discontinued)",
+      "name": "GOJO TFX Dispenser",
+      "type": "Touch-free wall foam soap dispenser, 1200 mL, 3 C alkaline batteries",
+      "refills": [
+        {"sku": "5361-02", "name": "GOJO Premium Foam Handwash with Skin Conditioners (cranberry), 1200 mL refill for TFX", "source_url": "https://www.gojo.com/product/5361-02"},
+        {"sku": "5362-02", "name": "GOJO Premium Foam Antibacterial Handwash", "source_url": "https://www.gojo.com/en/productsku/2740-12"},
+        {"sku": "5369-02", "name": "GOJO E2 Foam Handwash with PCMX", "source_url": "https://www.gojo.com/en/productsku/2740-12"},
+        {"sku": "6364-02", "name": "GOJO E2 Foam Handwash with BAK", "source_url": "https://www.gojo.com/en/productsku/2740-12"},
+        {"sku": "5665-02", "name": "GOJO Green Certified Foam Hand Cleaner", "source_url": "https://www.gojo.com/en/productsku/2740-12"}
+      ],
+      "source_url": "https://www.gojo.com/en/productsku/2740-12"
+    },
+    {
+      "model": "6430-01 (white) / 6434-01 (graphite)",
+      "name": "PURELL ES6 Soap Dispenser",
+      "type": "Touch-free wall soap dispenser, 1200 mL, four C batteries",
+      "refills": [
+        {"sku": "6472-02", "name": "PURELL HEALTHY SOAP Gentle & Free Foam, 1200 mL", "source_url": "https://www.gojo.com/en/product-catalog/productdetail?sku=6434-01"},
+        {"sku": "6477-02", "name": "PURELL HEALTHY SOAP Fresh Scent Foam, 1200 mL", "source_url": "https://www.gojo.com/en/product-catalog/productdetail?sku=6434-01"},
+        {"sku": "6480-02", "name": "PURELL HEALTHY SOAP 0.5% BAK Antimicrobial Foam, 1200 mL", "source_url": "https://www.gojo.com/en/product-catalog/productdetail?sku=6434-01"}
+      ],
+      "source_url": "https://www.gojo.com/Product/6430-01"
+    },
+    {
+      "model": "5030-01 (white) / 5034-01 (graphite)",
+      "name": "PURELL ES4 Soap Dispenser",
+      "type": "Manual push-style wall soap dispenser, 1200 mL",
+      "refills": [
+        {"sku": "5072-02", "name": "PURELL HEALTHY SOAP Gentle & Free Foam, 1200 mL", "source_url": "https://www.gojo.com/en/Product/5034-01"},
+        {"sku": "5085-02", "name": "1200 mL refill for ES4 push-style dispensers (page names 5034-01 and 5030-01)", "source_url": "https://www.gojo.com/en/product-catalog/productdetail?sku=5085-02"}
+      ],
+      "source_url": "https://www.gojo.com/en/Product/5034-01"
+    }
+  ],
+  "models_notes": "Also on gojo.com but with refill SKUs not confirmed in search: FMX-12 dispenser 5150-06 (push-style, 1250 mL, still listed as active; refills 5169-03 and 5163-03 are marked discontinued; SKUs 5161-04, 5163-04, 5165-04, 5167-04 are indexed without names shown); CS4 sanitizer dispenser 5121-01 / 5124-01 and CS4 soap dispenser 5134-01 (1250 mL; search associated 8353-02 and 5192-04 with 'FMX-12 and CS4', unverified); ES6 sanitizer dispenser 6420-01 / 6424-01; CS6 6534-01; CS8 7824-01 / 7830-01 (no CS8 refill SKU found). Known-demand terms: PURELL ES8 covered (two rows); GOJO LTX-12 covered; GOJO 5361-02 is documented on gojo.com as a 1200 mL TFX refill, not a dispenser. One distributor (Bunzl) describes 5361-02 as a 1250 mL FMX-12 refill and two retailers call it lavender instead of cranberry; gojo.com says TFX, 1200 mL, cranberry.",
+  "amazon": {
+    "dispensers": "Listed. Search shows amazon.com product pages for PURELL ES8 dispenser 7720-01 (two separate listings for the same model) and an ES8 floor stand 7318-DS-SLV, plus Amazon search pages for 'es8 dispenser', 'purell es8' and 'gojo ltx'. Seller (first-party vs third-party) and stock could not be determined from search results.",
+    "refills": "Listed, sold by the carton of 2 ('2ct x 1200 mL', 'Pack of 2', '2/Carton', 'Case of 2'). ES8: 7753-02, 7763-02, 7751-02. LTX-12: 1911-02, 1912-02, Pomeberry, and a Skilcraft-branded LTX-12 refill. Multiple duplicate listings per SKU (e.g. three for 1912-02, two for 7763-02); one 1911-02 listing was summarized as 'only one left in stock', and duplicate listings with different pack counts exist.",
+    "keys": "Listed, but every result is a third-party aftermarket key (KLIVYA, ORTREE, unbranded) in 1/2/3/5/10 packs, titled as compatible with ADX-7, ADX-12, LTX-7, LTX-12, CS4, CS6, CS8, ES4, ES6, ES8 and referencing OEM 7749-18. Brand names are obfuscated in titles ('Pur-ell', 'GO-JO', 'Pro-vo'). No genuine GOJO 7749-18 listing appeared.",
+    "examples": [
+      {"title": "Purell ES8 Automatic Hand Sanitizer Dispenser, White, 1200 mL - 7720-01", "url": "https://www.amazon.com/PURELL-Sanitizer-Touch-Free-Dispenser-Refills/dp/B075ND7N8Y"},
+      {"title": "PURELL ES8 Automatic Hand Sanitizer Dispenser with Energy-on-the-Refill, White, for 1200 mL PURELL ES8 Hand Sanitizer Refills (Pack of 1) - 7720-01", "url": "https://www.amazon.com/Automatic-Sanitizer-Dispenser-Energy-Refill/dp/B0D86V5G6R"},
+      {"title": "Purell ES8 Hand Sanitizer Foam Refill, Clean Scent, 2ct x 1200 mL - 7753-02", "url": "https://www.amazon.com/PURELL-Advanced-Sanitizer-Automatic-Dispenser/dp/B075NFPKFT"},
+      {"title": "PURELL Advanced Hand Sanitizer Gel, Clean Scent, 1200 mL Refill for PURELL ES8 Automatic Hand Sanitizer Dispenser (Pack of 2) - 7763-02", "url": "https://www.amazon.com/Healthcare-Advanced-Sanitizer-Touch-Free-Dispenser/dp/B075NMK967"},
+      {"title": "Purell ES8 Hand Sanitizer Foam Refill Fragrance Free, 2ct x 1200mL -7751-02", "url": "https://www.amazon.com/Healthcare-Sanitizer-Fragrance-Certified-Touch-Free/dp/B075NS6G5R"},
+      {"title": "GOJO 191102CT Foam Handwash LTX Refill, 1200ml, 2/CT, Clear/Mild", "url": "https://www.amazon.com/Industries-1911-02-Handwash-Refill-Fragrance-Free/dp/B07XTQ1PW1"},
+      {"title": "GOJO LTX-12 Antibacterial Foam Soap Refill Plum Scent, 2ct x 1200mL-1912-02", "url": "https://www.amazon.com/GOJO-Refill-Antibacterial-Handwash-1200/dp/B01C77D6KY"},
+      {"title": "KLIVYA Dispenser Key Replacement-Compatibles with Pur-ell, GO-JO and Pro-vo Dispensers - Universal Fit for Models ADX-7, ADX-12, LTX-7, LTX-12, CS4, CS6, CS8, ES4, ES6 and ES8. White, Pack of 3", "url": "https://us.amazon.com/KLIVYA-Dispenser-Replacement-Compatibles-Dispensers-Universal-ES8-White/dp/B0FH21ZKT3"},
+      {"title": "2 Pack Hand Sanitizer Soap Dispenser Key Compatible with Purell GOJO Provon ADX-7 ADX-12 LTX-7 LTX-12 CS4 CS6 CS8 ES4 ES6 ES8 Dispenser", "url": "https://www.amazon.com/Sanitizer-Dispenser-Compatible-Purell-Provon/dp/B0D56Q25SS"}
+    ],
+    "caveats": "Results are search-engine listings of amazon.com URLs only; Amazon pages were not opened. No ASIN, price, seller, stock status or pack size is verified. Aftermarket key listings claim one key fits both the ES/CS family and the ADX/LTX family, while GOJO's own Q&A gives a different SKU for the LTX key (3000-018) than for ES/CS (7749-18), so those fit claims conflict with the manufacturer. TFX, FMX, ADX and ES6/ES4/CS items on Amazon were not searched."
+  },
+  "competition": [
+    {
+      "query": "purell es8",
+      "results": [
+        {"domain": "walmart.com", "type": "marketplace", "note": "ES8 refill product listing"},
+        {"domain": "staples.com", "type": "distributor", "note": "ES8 dispenser listings 7724-01 and 7720-01"},
+        {"domain": "officedepot.com", "type": "distributor", "note": "ES8 refill listing"},
+        {"domain": "ebay.com", "type": "marketplace", "note": "product pages"},
+        {"domain": "zoro.com", "type": "distributor", "note": "7753-02 refill listing"},
+        {"domain": "fishersci.com", "type": "distributor", "note": "dispenser and refill listings"},
+        {"domain": "ferguson.com", "type": "distributor", "note": "refill listings"},
+        {"domain": "imperialdade.com", "type": "distributor", "note": "refill listings"},
+        {"domain": "gojo.com", "type": "manufacturer", "note": "ES8 dispensing system page (en-CA); a staging host sitecoremaster.gojo.com is also indexed"},
+        {"domain": "schoolhealth.com / webstaurantstore.com / newegg.com", "type": "distributor", "note": "product listings"}
+      ],
+      "reference_site_present": "no"
+    },
+    {
+      "query": "gojo ltx-12 refill",
+      "results": [
+        {"domain": "zoro.com", "type": "distributor", "note": "1911-02 and 1903-02 listings"},
+        {"domain": "walmart.com", "type": "marketplace", "note": "1911-02 and 1912-02 listings"},
+        {"domain": "quill.com", "type": "distributor", "note": "1912-02 listing"},
+        {"domain": "hdsupplysolutions.com", "type": "distributor", "note": "refill listings"},
+        {"domain": "homedepot.com", "type": "distributor", "note": "PURELL LTX-12 sanitizer refill 1905-02"},
+        {"domain": "airgas.com", "type": "distributor", "note": "refill and dispenser listings"},
+        {"domain": "vitalitymedical.com", "type": "distributor", "note": "page titled 'LTX-12 Refill Overview' attached to a product listing"},
+        {"domain": "zogics.com / jondon.com / imperialdade.com / bettymills.com / schoolspecialty.com", "type": "distributor", "note": "refill listings"},
+        {"domain": "gojo.com", "type": "manufacturer", "note": "1911-02 product page (en-CA), low in the list"},
+        {"domain": "partssource.com", "type": "distributor", "note": "OEM part listing for 1912-02"}
+      ],
+      "reference_site_present": "no"
+    },
+    {
+      "query": "purell dispenser flashing red",
+      "results": [
+        {"domain": "mobipalma.mobi / bit-a.jp / tutorials.newnewyorkers.org / nccrd.iitm.ac.in", "type": "spam / scraped doorway pages", "note": "auto-generated pages titled 'purell automatic dispenser blinking red light' and 'gojo soap dispenser reset button' on unrelated or hijacked domains"},
+        {"domain": "ifixit.com", "type": "forum", "note": "Q&A thread 'Purell TFX Dispenser - Motor Not Running'"},
+        {"domain": "manuals.online / manualedistruzioni.it", "type": "manual aggregator", "note": "PURELL ES8 operating manual copy with light meanings (blinking red = refill issue; solid red = dispenser or refill energy issue)"},
+        {"domain": "argo.webstaurantstore.com", "type": "distributor-hosted PDF", "note": "copy of GOJO 'LTX troubleshooting guide'; also a Lavex guide"},
+        {"domain": "d213yzj61vi89h.cloudfront.net (Bunzl)", "type": "distributor-hosted PDF", "note": "product data sheet with troubleshooting text"},
+        {"domain": "amazon.com help / simplehuman.com / manualslib.es (Uline)", "type": "other brands", "note": "off-brand results for Amazon, simplehuman and Uline dispensers"}
+      ],
+      "reference_site_present": "no",
+      "note": "No gojo.com page appeared for this query. The only model-specific troubleshooting content is manual copies on aggregators and distributor PDF hosts."
+    },
+    {
+      "query": "how to open purell dispenser",
+      "results": [
+        {"domain": "manualslib.com / manualslib.tech", "type": "manual aggregator", "note": "'Purell ES6 - Dispenser Manual'"},
+        {"domain": "ora.it.com / ova.it.com", "type": "thin Q&A content site", "note": "generic page 'how do you open a purell automatic soap dispenser', not model-by-model"},
+        {"domain": "images.salsify.com", "type": "distributor-hosted PDF", "note": "'GOJO LTX-7 and LTX-12 Dispenser' instruction sheet"},
+        {"domain": "img.uline.com", "type": "distributor-hosted PDF", "note": "Uline instruction sheets for PURELL dispensers (IH-9593, IH-10644, IH-11487, IH-4786)"},
+        {"domain": "manuals.online / manualedistruzioni.it / manualshive.com / manuals.plus", "type": "manual aggregator", "note": "ES8, ES6, ES4, FMX-20, LTX-7 manual copies"},
+        {"domain": "gojo.com", "type": "manufacturer", "note": "product pages for 8720-06 and key 7749-18, not a how-to page"}
+      ],
+      "reference_site_present": "no",
+      "note": "No video result was visible; the search tool does not show video carousels, so YouTube presence is unknown."
+    }
+  ],
+  "competition_notes": "No independent site doing model-by-model GOJO/PURELL refill, key, battery or light lookup appeared for any of the four queries. Product queries are dominated by large distributors and marketplaces; problem queries are held by manual aggregators (manualslib, manuals.online, manuals.plus), distributor PDF hosts (Uline, Webstaurant, Salsify, Bunzl), one iFixit thread and several spam doorway pages. The search tool returns an unranked-looking link list without ads, videos or featured snippets, so true Google positions are not known.",
+  "risks": [
+    "Nothing was read directly: gojo.com and all other hosts were unreachable by page fetch from this environment, so every fact is from search results and search-engine summaries and needs checking against the live page or PDF.",
+    "Very large SKU surface: each dispenser system has several color and brand variants (GOJO, PURELL, PROVON, MICRELL) and each SKU has many regional URLs with differing content; canonical US page per SKU must be chosen carefully.",
+    "Refill fit is system-locked and brand-locked (a distributor data sheet says GOJO refill into GOJO dispenser, PURELL refill into PURELL dispenser), so LTX-12 soap vs LTX-12 sanitizer refills must not be merged under one 'LTX-12' model.",
+    "Third-party sources contradict the manufacturer: 5361-02 is TFX 1200 mL cranberry on gojo.com but FMX-12 1250 mL at one distributor and 'lavender' at two retailers.",
+    "Key documentation is thin: only 7749-18 (ES/CS) has a gojo.com page; the LTX key SKU 3000-018 and FMX-12 key kit 5100-02 come from an old Q&A reply; no ADX or TFX key SKU found. Amazon keys are all aftermarket and claim cross-family fit that the manufacturer does not state.",
+    "LTX/ADX/TFX/FMX indicator-light and troubleshooting content was not found on gojo.com, only on distributor-hosted copies; ES8 light meanings differ between the gojo.com install PDF (red flash every 7 s = out of service) and the aggregator manual copy (blinking red = refill issue), so wording must be taken per document.",
+    "No successor mapping: discontinued pages are labeled but do not name replacements; legacy lines (TFX, FMX) have partly discontinued dispensers and refills, so availability data would age quickly.",
+    "No parts lists published, so a 'replacement parts' section would be limited to keys, battery boxes, shields and stands.",
+    "ES8 has no user-replaceable dispenser batteries (energy is on the refill), so the battery field needs a different treatment for that family.",
+    "Amazon presence is confirmed only at URL/title level; duplicate listings per SKU, unknown sellers and at least one low-stock signal mean availability is unverified."
+  ],
+  "searches_used": 26
+}

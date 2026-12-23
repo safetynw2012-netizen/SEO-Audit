@@ -1,0 +1,1671 @@
+{
+ "ran": "2026-12-23T02:16:15.031Z",
+ "browser": "Chromium (Playwright)",
+ "viewports": {
+  "desktop": {
+   "width": 1280,
+   "height": 800
+  },
+  "mobile": {
+   "width": 390,
+   "height": 844,
+   "isMobile": true,
+   "hasTouch": true
+  }
+ },
+ "checks": 330,
+ "passed": 330,
+ "failed": 0,
+ "results": [
+  {
+   "name": "desktop / loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "desktop / has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop / has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "desktop / shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop / text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "desktop /tork/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "desktop /tork/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "desktop /tork/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "desktop /tork/matic-hand-towel-roll-dispenser/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "desktop /tork/matic-hand-towel-roll-dispenser/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/matic-hand-towel-roll-dispenser/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "desktop /tork/matic-hand-towel-roll-dispenser/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/matic-hand-towel-roll-dispenser/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "desktop /tork/matic-automatic-hand-towel-roll-dispenser/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "desktop /tork/matic-automatic-hand-towel-roll-dispenser/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/matic-automatic-hand-towel-roll-dispenser/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "desktop /tork/matic-automatic-hand-towel-roll-dispenser/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/matic-automatic-hand-towel-roll-dispenser/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "desktop /tork/peakserve-continuous-hand-towel-dispenser/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "desktop /tork/peakserve-continuous-hand-towel-dispenser/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/peakserve-continuous-hand-towel-dispenser/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "desktop /tork/peakserve-continuous-hand-towel-dispenser/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/peakserve-continuous-hand-towel-dispenser/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "desktop /tork/peakserve-automatic-continuous-hand-towel-dispenser/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "desktop /tork/peakserve-automatic-continuous-hand-towel-dispenser/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/peakserve-automatic-continuous-hand-towel-dispenser/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "desktop /tork/peakserve-automatic-continuous-hand-towel-dispenser/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/peakserve-automatic-continuous-hand-towel-dispenser/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "desktop /tork/xpress-multifold-hand-towel-dispenser/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "desktop /tork/xpress-multifold-hand-towel-dispenser/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/xpress-multifold-hand-towel-dispenser/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "desktop /tork/xpress-multifold-hand-towel-dispenser/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/xpress-multifold-hand-towel-dispenser/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "desktop /tork/xpress-countertop-multifold-hand-towel-dispenser/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "desktop /tork/xpress-countertop-multifold-hand-towel-dispenser/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/xpress-countertop-multifold-hand-towel-dispenser/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "desktop /tork/xpress-countertop-multifold-hand-towel-dispenser/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/xpress-countertop-multifold-hand-towel-dispenser/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "desktop /tork/soap-and-sanitizer-dispenser-s4/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "desktop /tork/soap-and-sanitizer-dispenser-s4/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/soap-and-sanitizer-dispenser-s4/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "desktop /tork/soap-and-sanitizer-dispenser-s4/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/soap-and-sanitizer-dispenser-s4/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "desktop /tork/automatic-soap-and-sanitizer-dispenser-s4/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "desktop /tork/automatic-soap-and-sanitizer-dispenser-s4/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/automatic-soap-and-sanitizer-dispenser-s4/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "desktop /tork/automatic-soap-and-sanitizer-dispenser-s4/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/automatic-soap-and-sanitizer-dispenser-s4/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "desktop /tork/centerfeed-towel-dispenser-m2/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "desktop /tork/centerfeed-towel-dispenser-m2/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/centerfeed-towel-dispenser-m2/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "desktop /tork/centerfeed-towel-dispenser-m2/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/centerfeed-towel-dispenser-m2/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "desktop /tork/optiserve-4-roll-coreless-toilet-paper-dispenser/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "desktop /tork/optiserve-4-roll-coreless-toilet-paper-dispenser/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/optiserve-4-roll-coreless-toilet-paper-dispenser/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "desktop /tork/optiserve-4-roll-coreless-toilet-paper-dispenser/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/optiserve-4-roll-coreless-toilet-paper-dispenser/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "desktop /tork/twin-toilet-paper-dispenser-t26/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "desktop /tork/twin-toilet-paper-dispenser-t26/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/twin-toilet-paper-dispenser-t26/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "desktop /tork/twin-toilet-paper-dispenser-t26/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/twin-toilet-paper-dispenser-t26/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "desktop /tork/mini-jumbo-toilet-paper-dispenser-t2/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "desktop /tork/mini-jumbo-toilet-paper-dispenser-t2/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/mini-jumbo-toilet-paper-dispenser-t2/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "desktop /tork/mini-jumbo-toilet-paper-dispenser-t2/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/mini-jumbo-toilet-paper-dispenser-t2/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "desktop /tork/matic-hand-towel-roll-refills/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "desktop /tork/matic-hand-towel-roll-refills/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/matic-hand-towel-roll-refills/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "desktop /tork/matic-hand-towel-roll-refills/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/matic-hand-towel-roll-refills/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "desktop /tork/s4-soap-and-sanitizer-refills/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "desktop /tork/s4-soap-and-sanitizer-refills/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/s4-soap-and-sanitizer-refills/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "desktop /tork/s4-soap-and-sanitizer-refills/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/s4-soap-and-sanitizer-refills/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "desktop /tools/refill-finder/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "desktop /tools/refill-finder/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tools/refill-finder/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "desktop /tools/refill-finder/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tools/refill-finder/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "desktop /tools/case-calculator/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "desktop /tools/case-calculator/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tools/case-calculator/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "desktop /tools/case-calculator/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tools/case-calculator/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "desktop /tork/dispenser-keys/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "desktop /tork/dispenser-keys/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/dispenser-keys/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "desktop /tork/dispenser-keys/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/dispenser-keys/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "desktop /tork/system-codes/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "desktop /tork/system-codes/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/system-codes/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "desktop /tork/system-codes/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /tork/system-codes/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "desktop /about/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "desktop /about/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /about/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "desktop /about/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /about/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "desktop /methodology/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "desktop /methodology/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /methodology/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "desktop /methodology/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /methodology/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "desktop /affiliate-disclosure/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "desktop /affiliate-disclosure/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /affiliate-disclosure/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "desktop /affiliate-disclosure/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /affiliate-disclosure/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "desktop /privacy/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "desktop /privacy/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /privacy/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "desktop /privacy/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /privacy/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "desktop /contact/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "desktop /contact/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /contact/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "desktop /contact/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop /contact/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "mobile / loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "mobile / has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile / has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "mobile / shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile / text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "mobile / controls are finger sized",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "mobile /tork/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "mobile /tork/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "mobile /tork/ controls are finger sized",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/matic-hand-towel-roll-dispenser/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "mobile /tork/matic-hand-towel-roll-dispenser/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/matic-hand-towel-roll-dispenser/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "mobile /tork/matic-hand-towel-roll-dispenser/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/matic-hand-towel-roll-dispenser/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "mobile /tork/matic-hand-towel-roll-dispenser/ controls are finger sized",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/matic-automatic-hand-towel-roll-dispenser/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "mobile /tork/matic-automatic-hand-towel-roll-dispenser/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/matic-automatic-hand-towel-roll-dispenser/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "mobile /tork/matic-automatic-hand-towel-roll-dispenser/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/matic-automatic-hand-towel-roll-dispenser/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "mobile /tork/matic-automatic-hand-towel-roll-dispenser/ controls are finger sized",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/peakserve-continuous-hand-towel-dispenser/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "mobile /tork/peakserve-continuous-hand-towel-dispenser/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/peakserve-continuous-hand-towel-dispenser/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "mobile /tork/peakserve-continuous-hand-towel-dispenser/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/peakserve-continuous-hand-towel-dispenser/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "mobile /tork/peakserve-continuous-hand-towel-dispenser/ controls are finger sized",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/peakserve-automatic-continuous-hand-towel-dispenser/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "mobile /tork/peakserve-automatic-continuous-hand-towel-dispenser/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/peakserve-automatic-continuous-hand-towel-dispenser/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "mobile /tork/peakserve-automatic-continuous-hand-towel-dispenser/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/peakserve-automatic-continuous-hand-towel-dispenser/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "mobile /tork/peakserve-automatic-continuous-hand-towel-dispenser/ controls are finger sized",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/xpress-multifold-hand-towel-dispenser/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "mobile /tork/xpress-multifold-hand-towel-dispenser/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/xpress-multifold-hand-towel-dispenser/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "mobile /tork/xpress-multifold-hand-towel-dispenser/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/xpress-multifold-hand-towel-dispenser/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "mobile /tork/xpress-multifold-hand-towel-dispenser/ controls are finger sized",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/xpress-countertop-multifold-hand-towel-dispenser/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "mobile /tork/xpress-countertop-multifold-hand-towel-dispenser/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/xpress-countertop-multifold-hand-towel-dispenser/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "mobile /tork/xpress-countertop-multifold-hand-towel-dispenser/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/xpress-countertop-multifold-hand-towel-dispenser/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "mobile /tork/xpress-countertop-multifold-hand-towel-dispenser/ controls are finger sized",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/soap-and-sanitizer-dispenser-s4/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "mobile /tork/soap-and-sanitizer-dispenser-s4/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/soap-and-sanitizer-dispenser-s4/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "mobile /tork/soap-and-sanitizer-dispenser-s4/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/soap-and-sanitizer-dispenser-s4/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "mobile /tork/soap-and-sanitizer-dispenser-s4/ controls are finger sized",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/automatic-soap-and-sanitizer-dispenser-s4/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "mobile /tork/automatic-soap-and-sanitizer-dispenser-s4/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/automatic-soap-and-sanitizer-dispenser-s4/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "mobile /tork/automatic-soap-and-sanitizer-dispenser-s4/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/automatic-soap-and-sanitizer-dispenser-s4/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "mobile /tork/automatic-soap-and-sanitizer-dispenser-s4/ controls are finger sized",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/centerfeed-towel-dispenser-m2/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "mobile /tork/centerfeed-towel-dispenser-m2/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/centerfeed-towel-dispenser-m2/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "mobile /tork/centerfeed-towel-dispenser-m2/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/centerfeed-towel-dispenser-m2/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "mobile /tork/centerfeed-towel-dispenser-m2/ controls are finger sized",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/optiserve-4-roll-coreless-toilet-paper-dispenser/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "mobile /tork/optiserve-4-roll-coreless-toilet-paper-dispenser/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/optiserve-4-roll-coreless-toilet-paper-dispenser/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "mobile /tork/optiserve-4-roll-coreless-toilet-paper-dispenser/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/optiserve-4-roll-coreless-toilet-paper-dispenser/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "mobile /tork/optiserve-4-roll-coreless-toilet-paper-dispenser/ controls are finger sized",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/twin-toilet-paper-dispenser-t26/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "mobile /tork/twin-toilet-paper-dispenser-t26/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/twin-toilet-paper-dispenser-t26/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "mobile /tork/twin-toilet-paper-dispenser-t26/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/twin-toilet-paper-dispenser-t26/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "mobile /tork/twin-toilet-paper-dispenser-t26/ controls are finger sized",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/mini-jumbo-toilet-paper-dispenser-t2/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "mobile /tork/mini-jumbo-toilet-paper-dispenser-t2/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/mini-jumbo-toilet-paper-dispenser-t2/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "mobile /tork/mini-jumbo-toilet-paper-dispenser-t2/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/mini-jumbo-toilet-paper-dispenser-t2/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "mobile /tork/mini-jumbo-toilet-paper-dispenser-t2/ controls are finger sized",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/matic-hand-towel-roll-refills/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "mobile /tork/matic-hand-towel-roll-refills/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/matic-hand-towel-roll-refills/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "mobile /tork/matic-hand-towel-roll-refills/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/matic-hand-towel-roll-refills/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "mobile /tork/matic-hand-towel-roll-refills/ controls are finger sized",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/s4-soap-and-sanitizer-refills/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "mobile /tork/s4-soap-and-sanitizer-refills/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/s4-soap-and-sanitizer-refills/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "mobile /tork/s4-soap-and-sanitizer-refills/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/s4-soap-and-sanitizer-refills/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "mobile /tork/s4-soap-and-sanitizer-refills/ controls are finger sized",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tools/refill-finder/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "mobile /tools/refill-finder/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tools/refill-finder/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "mobile /tools/refill-finder/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tools/refill-finder/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "mobile /tools/refill-finder/ controls are finger sized",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tools/case-calculator/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "mobile /tools/case-calculator/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tools/case-calculator/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "mobile /tools/case-calculator/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tools/case-calculator/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "mobile /tools/case-calculator/ controls are finger sized",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/dispenser-keys/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "mobile /tork/dispenser-keys/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/dispenser-keys/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "mobile /tork/dispenser-keys/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/dispenser-keys/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "mobile /tork/dispenser-keys/ controls are finger sized",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/system-codes/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "mobile /tork/system-codes/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/system-codes/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "mobile /tork/system-codes/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /tork/system-codes/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "mobile /tork/system-codes/ controls are finger sized",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /about/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "mobile /about/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /about/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "mobile /about/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /about/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "mobile /about/ controls are finger sized",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /methodology/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "mobile /methodology/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /methodology/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "mobile /methodology/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /methodology/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "mobile /methodology/ controls are finger sized",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /affiliate-disclosure/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "mobile /affiliate-disclosure/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /affiliate-disclosure/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "mobile /affiliate-disclosure/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /affiliate-disclosure/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "mobile /affiliate-disclosure/ controls are finger sized",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /privacy/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "mobile /privacy/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /privacy/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "mobile /privacy/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /privacy/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "mobile /privacy/ controls are finger sized",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /contact/ loads",
+   "ok": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "mobile /contact/ has no console, script or network errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /contact/ has no sideways scrolling",
+   "ok": true,
+   "detail": "0px "
+  },
+  {
+   "name": "mobile /contact/ shows its heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile /contact/ text is readable size",
+   "ok": true,
+   "detail": "0 elements under 12px"
+  },
+  {
+   "name": "mobile /contact/ controls are finger sized",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop flow: dispenser number shows its refills",
+   "ok": true,
+   "detail": "290088,290089,290092A,290094,290095,290096"
+  },
+  {
+   "name": "desktop flow: spaced model number resolves to the same dispenser",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop flow: number without its suffix letter resolves",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop flow: refill number shows its dispensers",
+   "ok": true,
+   "detail": "5510202,5510282,5511204,5511284"
+  },
+  {
+   "name": "desktop flow: name search finds the PeakServe Mini",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop flow: unknown number says so instead of guessing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop flow: typed markup is shown as text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop flow: search is kept in the address",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop flow: a linked search opens with results",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop flow: result links to the dispenser page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop flow: two PeakServe dispensers share both refills",
+   "ok": true,
+   "detail": "105065,105066"
+  },
+  {
+   "name": "desktop flow: towel plus soap dispenser share nothing, and it says so",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop flow: home page search opens the finder with results",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop flow: 4 dispensers x 1 roll x 4 weeks at 6 per case = 3 cases",
+   "ok": true,
+   "detail": "Order 3 cases (18 rolls). Expected use is 16 rolls; you would have 2 left over, enough for about 4.5 weeks in total."
+  },
+  {
+   "name": "desktop flow: 10 x 2.5 x 4 minus 7 on hand at 6 per case = 16 cases",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop flow: enough stock on hand gives zero cases",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop flow: an empty box asks for a number instead of showing a result",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop flow: restock list totals 4 + 3 + 1 = 8 cases",
+   "ok": true,
+   "detail": "8"
+  },
+  {
+   "name": "desktop flow: re-adding a refill replaces its line",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop flow: copied list has article numbers and case counts",
+   "ok": true,
+   "detail": "8 cases - Tork 290095 Tork Advanced Soft Matic Hand Towel Roll, 1-Ply (6 rolls/case)\n3 cases - Tork 110292A Tork Advanced High Capacity Bath Tissue Roll (36 rolls/case)\n1 case - Tork 401811 Tork Extra Mild Hand Washing Foam Soap (6 bottles/case)"
+  },
+  {
+   "name": "desktop flow: removing a line updates the total",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop flow: clear empties the list",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop flow: main navigation works",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop flow: footnote jumps to its source",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop flow: no affiliate link on screen",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop flow: flows ran without errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile flow: dispenser number shows its refills",
+   "ok": true,
+   "detail": "290088,290089,290092A,290094,290095,290096"
+  },
+  {
+   "name": "mobile flow: spaced model number resolves to the same dispenser",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile flow: number without its suffix letter resolves",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile flow: refill number shows its dispensers",
+   "ok": true,
+   "detail": "5510202,5510282,5511204,5511284"
+  },
+  {
+   "name": "mobile flow: name search finds the PeakServe Mini",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile flow: unknown number says so instead of guessing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile flow: typed markup is shown as text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile flow: search is kept in the address",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile flow: a linked search opens with results",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile flow: result links to the dispenser page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile flow: two PeakServe dispensers share both refills",
+   "ok": true,
+   "detail": "105065,105066"
+  },
+  {
+   "name": "mobile flow: towel plus soap dispenser share nothing, and it says so",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile flow: home page search opens the finder with results",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile flow: 4 dispensers x 1 roll x 4 weeks at 6 per case = 3 cases",
+   "ok": true,
+   "detail": "Order 3 cases (18 rolls). Expected use is 16 rolls; you would have 2 left over, enough for about 4.5 weeks in total."
+  },
+  {
+   "name": "mobile flow: 10 x 2.5 x 4 minus 7 on hand at 6 per case = 16 cases",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile flow: enough stock on hand gives zero cases",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile flow: an empty box asks for a number instead of showing a result",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile flow: restock list totals 4 + 3 + 1 = 8 cases",
+   "ok": true,
+   "detail": "8"
+  },
+  {
+   "name": "mobile flow: re-adding a refill replaces its line",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile flow: copied list has article numbers and case counts",
+   "ok": true,
+   "detail": "8 cases - Tork 290095 Tork Advanced Soft Matic Hand Towel Roll, 1-Ply (6 rolls/case)\n3 cases - Tork 110292A Tork Advanced High Capacity Bath Tissue Roll (36 rolls/case)\n1 case - Tork 401811 Tork Extra Mild Hand Washing Foam Soap (6 bottles/case)"
+  },
+  {
+   "name": "mobile flow: removing a line updates the total",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile flow: clear empties the list",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile flow: main navigation works",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile flow: footnote jumps to its source",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile flow: no affiliate link on screen",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile flow: flows ran without errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no-JS: finder page still lists every dispenser with its refills",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no-JS: model page shows refills and the formula",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no-JS: home search still reaches the finder page",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

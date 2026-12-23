@@ -1,0 +1,934 @@
+{
+  "dispensers": [
+    {
+      "article": "552528",
+      "name": "Tork PeakServe® Continuous™ Paper Hand Towel Dispenser Black H5",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552528",
+      "color": "Black",
+      "system_code_on_page": "H5",
+      "works_with": [
+        {"article": "105065", "name": "Tork Advanced PeakServe Continuous Hand Towel", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552528"},
+        {"article": "105066", "name": "Tork PeakServe Continuous Hand Towel", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552528"}
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": {"text": "Capacity of over 2100 towels", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552528"},
+      "dimensions": {"text": "Height 28.74 in, Width 14.57 in, Depth 3.98 in; net weight 9.04 lb", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552528"},
+      "mounting": null,
+      "lock_or_key": null,
+      "indicator": null,
+      "documents": [],
+      "notes": "Page says it is compatible with Tork PeakServe Continuous hand towels, not Tork Xpress refills. Manual (non-electronic) model. Lock/key and documents not visible in search results."
+    },
+    {
+      "article": "552520",
+      "name": "Tork PeakServe® Continuous™ Paper Hand Towel Dispenser White H5",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552520",
+      "color": "White",
+      "system_code_on_page": "H5 - Continuous Hand Towel System",
+      "works_with": [
+        {"article": "105066", "name": "Tork PeakServe® Continuous™ Paper Hand Towels White H5", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/continuous-hand-towels/105066"}
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": {"text": "Market leading capacity of over 2100 towels per dispenser", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552520"},
+      "dimensions": {"text": "Height 28.74 in, Width 14.57 in, Length 3.98 in", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552520"},
+      "mounting": null,
+      "lock_or_key": null,
+      "indicator": null,
+      "documents": [],
+      "notes": "The 'Works with' section of the US 552520 page was not captured by search. 105066 is recorded from the refill page's compatible-dispenser list. 105065 against 552520 was only seen attributed to the CA page (ignored), so it is NOT recorded here."
+    },
+    {
+      "article": "552538",
+      "name": "Tork PeakServe® Mini Continuous™ Paper Hand Towel Dispenser Black H5",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552538",
+      "color": "Black",
+      "system_code_on_page": "H5",
+      "works_with": [
+        {"article": "105066", "name": "Tork PeakServe® Continuous™ Paper Hand Towels White H5", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/continuous-hand-towels/105066"}
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": {"text": "Capacity of 1230 towels", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552538"},
+      "dimensions": {"text": "Height 19.30 in, Width 14.44 in, Depth 3.97 in", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552538"},
+      "mounting": null,
+      "lock_or_key": null,
+      "indicator": null,
+      "documents": [],
+      "notes": "Dispenser page text says 'compatible with Tork PeakServe Continuous hand towels' but this run's search did not surface the article numbers in its Works-with list. 105066 recorded from the refill page. The earlier lead (105065 on this dispenser) was not re-confirmed in this run."
+    },
+    {
+      "article": "552530",
+      "name": "Tork PeakServe® Mini Continuous™ Paper Hand Towel Dispenser White H5",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552530",
+      "color": "White",
+      "system_code_on_page": "H5",
+      "works_with": [
+        {"article": "105065", "name": "Tork Advanced PeakServe Continuous Hand Towel", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552530"},
+        {"article": "105066", "name": "Tork PeakServe® Continuous™ Paper Hand Towels White H5", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552530"}
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": {"text": "Very high capacity of 1230 towels", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552530"},
+      "dimensions": {"text": "Height 19.30 in, Width 14.44 in, Length 3.97 in; plastic; net weight 6.04 lb", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552530"},
+      "mounting": null,
+      "lock_or_key": null,
+      "indicator": null,
+      "documents": [],
+      "notes": "Manual dispenser, Elevation design line (US category page). ADA compliant. Page says compressed refills are fast to fill and can be topped up at any time. 105066 refill page also lists 552530."
+    },
+    {
+      "article": "552548",
+      "name": "Tork PeakServe® Automatic Continuous™ Paper Hand Towel Dispenser Black H5",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552548",
+      "color": "Black",
+      "system_code_on_page": "H5",
+      "works_with": [
+        {"article": "105065", "name": "Tork Advanced PeakServe Continuous Hand Towel", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552548"},
+        {"article": "105066", "name": "Tork PeakServe Continuous Hand Towel", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552548"}
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": {"text": "Battery powered; page says it dispenses at least 500,000 paper hand towels per battery set using refill article 105065. Battery size/count NOT shown in search results.", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552548"},
+      "power_accessory": {"text": "AC Power Adapter 351004 (wall-plug alternative to batteries) lists 552548 as compatible", "source_url": "https://www.torkglobal.com/us/en/product/351004"},
+      "capacity": {"text": "1230 towels (as reported by search for the US page; see conflicts)", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552548"},
+      "dimensions": null,
+      "mounting": null,
+      "lock_or_key": null,
+      "indicator": null,
+      "documents": [],
+      "notes": "Dimensions for the black unit were not returned; the white twin 552540 lists 25.15 x 4.04 x 14.46 in."
+    },
+    {
+      "article": "552540",
+      "name": "Tork PeakServe® Automatic Continuous™ Paper Hand Towel Dispenser White H5",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552540",
+      "color": "White",
+      "system_code_on_page": "H5",
+      "works_with": [
+        {"article": "105066", "name": "Tork PeakServe® Continuous™ Paper Hand Towels White H5", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/continuous-hand-towels/105066"},
+        {"article": "105065", "name": "Tork Advanced PeakServe Continuous Hand Towel", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552540"}
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": {"text": "Battery powered ('longest battery lifetime'); dispenses at least 500,000 paper hand towels per battery set using refill article 105065. Battery size/count NOT shown in search results.", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552540"},
+      "power_accessory": {"text": "AC Power Adapter 351004 (wall-plug alternative to batteries) lists 552540 as compatible", "source_url": "https://www.torkglobal.com/us/en/product/351004"},
+      "capacity": {"text": "1230 towels (as reported by search for the US page; see conflicts)", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552540"},
+      "dimensions": {"text": "Height 25.15 in, Width 4.04 in, Length 14.46 in; plastic", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552540"},
+      "mounting": null,
+      "lock_or_key": null,
+      "indicator": null,
+      "documents": [],
+      "notes": "The page's Works-with table shows two H5 refills (one Advanced, one Premium) but the search result did not print their article numbers. 105066 is confirmed from the refill page; 105065 is recorded on the basis of the page's own battery-life statement naming refill article 105065 (weaker than a Works-with row)."
+    },
+    {
+      "article": "302028",
+      "name": "Tork Xpress® Countertop Multifold Hand Towel Dispenser Black H2",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/302028",
+      "color": "Black",
+      "system_code_on_page": "H23 - Standard Multifold Towel (page title says H2)",
+      "works_with": [
+        {"article": "420580", "name": "Tork Multifold Hand Towel White H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/420580"},
+        {"article": "MB579", "name": "Tork Premium Soft Xpress Multifold Hand Towel", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MB579"}
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": null,
+      "dimensions": {"text": "Height 7.92 in, Width 12.68 in, Depth 4.56 in; plastic; net weight 3.05 lb", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/302028"},
+      "mounting": {"text": "Countertop (per product name)", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/302028"},
+      "lock_or_key": null,
+      "indicator": null,
+      "documents": [],
+      "notes": "Quality field on page: Universal. The earlier lead that the 302028 page lists 101293 and 101298 was not directly re-confirmed in this run (one passing, hedged mention of 101293 against 302028); those two are confirmed only on the 302030 page. No towel capacity found."
+    },
+    {
+      "article": "302030",
+      "name": "Tork Xpress® Countertop Multifold Hand Towel Dispenser H2",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/302030",
+      "color": null,
+      "system_code_on_page": "H23 - Standard Multifold Towel (page title says H2)",
+      "works_with": [
+        {"article": "101293", "name": "Tork Advanced Xpress® Multifold Hand Towel, 3-Panel", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/302030"},
+        {"article": "101298", "name": "Tork Xpress Soft Multifold Hand Towel, 4 panel", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/302030"},
+        {"article": "420580", "name": "Tork Multifold Hand Towel White H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/420580"},
+        {"article": "MB579", "name": "Tork Premium Soft Xpress Multifold Hand Towel", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MB579"}
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": null,
+      "dimensions": {"text": "Same footprint as 302028 per search result (7.92 x 12.68 x 4.56 in) but different material and weight; exact figures not printed", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/302030"},
+      "mounting": {"text": "Countertop (per product name)", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/302030"},
+      "lock_or_key": null,
+      "indicator": null,
+      "documents": [],
+      "notes": "Colour not in the page title returned by search. One search summary called 302030 'the US stainless steel version' with a different material and weight from 302028; treat colour/material as unverified. 101293 refill page also lists 302030."
+    },
+    {
+      "article": "302020",
+      "name": "Tork Xpress® Countertop Multifold Hand Towel Dispenser White H2",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/302020",
+      "color": "White",
+      "system_code_on_page": "H23 - Standard Multifold Towel (page title says H2)",
+      "works_with": [
+        {"article": "101293", "name": "Tork Xpress® Soft Multifold Hand Towel White H2 (name as shown in the dispenser's table)", "source_url": "https://www.torkglobal.com/us/en/product/302020"},
+        {"article": "MB579", "name": "Tork Xpress® Soft Multifold Hand Towel White H2 / Tork Premium Soft Xpress Multifold Hand Towel", "source_url": "https://www.torkglobal.com/us/en/product/302020"}
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": null,
+      "dimensions": {"text": "Height 7.92 in, Width 12.68 in, Depth 4.56 in; plastic", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/302020"},
+      "mounting": {"text": "Countertop (per product name)", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/302020"},
+      "lock_or_key": null,
+      "indicator": {"text": "Refill indicator and viewing window", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/302020"},
+      "documents": [],
+      "notes": "White countertop variant found in addition to the leads. One-at-a-time dispensing, ADA compliant, rated for medium-traffic areas. Works-with table on the page has four refills (an Xpress Extra Soft Multifold premium 2-ply 16/case, a premium 1-ply Tork Multifold 12/case, an advanced 1-ply Xpress Multifold 16/case, an Xpress Soft Multifold premium 2-ply 16/case) but only 101293 and MB579 article numbers were attributed by search."
+    },
+    {
+      "article": "553020",
+      "name": "Tork Xpress Multifold Hand Towel Dispenser",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553020",
+      "color": null,
+      "system_code_on_page": "H2 - Multifold Hand Towel System",
+      "works_with": [
+        {"article": "420580", "name": "Tork Multifold Hand Towel White H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/420580"},
+        {"article": "420590", "name": "Tork Xpress® Compressed Multifold Hand Towel White H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/420590"},
+        {"article": "101298", "name": "Tork Xpress Soft Multifold Hand Towel, 4 panel", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/101298"},
+        {"article": "MB579", "name": "Tork Premium Soft Xpress Multifold Hand Towel", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MB579"}
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": null,
+      "dimensions": {"text": "About 18.50 in high, 12.24 in wide, 4.25 in deep (consumer-unit size); plastic", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553020"},
+      "mounting": null,
+      "lock_or_key": null,
+      "indicator": null,
+      "documents": [],
+      "notes": "This is the US wall-mounted Tork Xpress Multifold (Elevation) dispenser. Colour is not in the page title returned by search (553020 presumed the white sibling of 553028, unverified). Works-with entries all come from refill pages; the dispenser page's own list was not printed. Units made before 2019 with an oval mouth need adapter 555123 for compressed towels."
+    },
+    {
+      "article": "553028",
+      "name": "Tork Xpress Multifold Hand Towel Dispenser",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553028",
+      "color": null,
+      "system_code_on_page": "H2",
+      "works_with": [
+        {"article": "420580", "name": "Tork Multifold Hand Towel White H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553028"},
+        {"article": "420590", "name": "Tork Xpress Compressed Multifold Hand Towel 3-panel", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553028"},
+        {"article": "424824", "name": "Tork Multifold Hand Towel White H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553028"},
+        {"article": "424834", "name": "Tork Xpress Compressed Multifold Hand Towel 3-panel", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553028"},
+        {"article": "424835", "name": "Tork Xpress Compressed Multifold Hand Towel White H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553028"},
+        {"article": "MB540A", "name": "Tork Universal Multifold Hand Towel", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553028"},
+        {"article": "MK520A", "name": "Tork Multifold Hand Towel Natural H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553028"},
+        {"article": "MK530A", "name": "Tork Multifold Hand Towel Natural H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553028"},
+        {"article": "101298", "name": "Tork Xpress Soft Multifold Hand Towel, 4 panel", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/101298"},
+        {"article": "MB579", "name": "Tork Premium Soft Xpress Multifold Hand Towel", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MB579"}
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": null,
+      "dimensions": null,
+      "mounting": null,
+      "lock_or_key": {"text": "'Lockable' is listed as a key benefit; lock/key type not stated in the result", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553028"},
+      "indicator": null,
+      "documents": [],
+      "notes": "US wall-mounted Tork Xpress Multifold (Elevation) dispenser; colour not in the page title returned by search (presumed black sibling of 553020, unverified). On the dispenser page MB579 appears only in a certification footnote ('used in conjunction with articles 424824, MB579'), not in the Works-with rows; MB579 is recorded here from the MB579 refill page. 101293 was NOT found against 553028. Units made before 2019 with an oval mouth need adapter 555123 for compressed towels."
+    },
+    {
+      "article": "553128",
+      "name": "Tork Xpress® Mini Multifold Hand Towel Dispenser Black H2",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553128",
+      "color": "Black",
+      "system_code_on_page": "H2 - Multifold Hand Towel System",
+      "works_with": [
+        {"article": "101298", "name": "Tork Xpress Soft Multifold Hand Towel, 4 panel", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/101298"},
+        {"article": "MB540A", "name": "Tork Universal Multifold Hand Towel", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MB540A"},
+        {"article": "420580", "name": "Tork Multifold Hand Towel White H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/420580"}
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": null,
+      "dimensions": {"text": "Page lists Height 4.25 in, Width 12.25 in, Length 12.50 in (axis labels look swapped; consumer unit approx 12.24 x 12.52 x 4.25 in); plastic", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553128"},
+      "mounting": null,
+      "lock_or_key": null,
+      "indicator": null,
+      "documents": [],
+      "notes": "Current Elevation-line manual dispenser. Search reported the dispenser page's own Works-with section as empty in the captured text; entries come from refill pages. 420590 was described only vaguely as compatible with 'the Mini Black H2 line' and is not recorded. Pre-2019 oval-mouth units need adapter 555123 for compressed towels."
+    },
+    {
+      "article": "553120",
+      "name": "Tork Xpress® Mini Multifold Hand Towel Dispenser White H2",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553120",
+      "color": "White",
+      "system_code_on_page": "H2",
+      "works_with": [
+        {"article": "420580", "name": "Tork Multifold Hand Towel White H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553120"},
+        {"article": "420590", "name": "Tork Xpress® Compressed Multifold Hand Towel White H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553120"},
+        {"article": "424824", "name": "Tork Multifold Hand Towel White H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553120"},
+        {"article": "MB579", "name": "Tork Premium Soft Xpress Multifold Hand Towel", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MB579"}
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": null,
+      "dimensions": {"text": "Height 4.25 in, Width 12.25 in, Depth 12.50 in (axis labels as printed)", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553120"},
+      "mounting": null,
+      "lock_or_key": null,
+      "indicator": null,
+      "documents": [],
+      "notes": "Pre-2019 oval-mouth units need adapter 555123 for compressed towels."
+    },
+    {
+      "article": "552228",
+      "name": "Tork Xpress® Mini Multifold Hand Towel Dispenser Black H2",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/552228",
+      "color": "Black",
+      "system_code_on_page": "H2",
+      "works_with": [
+        {"article": "420590", "name": "Tork Xpress® Compressed Multifold Hand Towel White H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/552228"},
+        {"article": "424824", "name": "Tork Multifold Hand Towel White H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/552228"}
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": true,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": null,
+      "dimensions": {"text": "About 4 in high, 11.90 in wide, 11.60 in long (as printed)", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/552228"},
+      "mounting": null,
+      "lock_or_key": null,
+      "indicator": null,
+      "documents": [],
+      "notes": "US page says 'This product has been discontinued' and points to similar products; no specific replaced-by article was shown."
+    },
+    {
+      "article": "463002",
+      "name": "Tork Xpress® Multifold Hand Towel Dispenser Stainless Steel H2",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/463002",
+      "color": "Stainless Steel",
+      "system_code_on_page": "H2 - Multifold Hand Towel System",
+      "works_with": [
+        {"article": "420580", "name": "Tork Multifold Hand Towel White H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/463002"},
+        {"article": "420590", "name": "Tork Xpress® Compressed Multifold Hand Towel White H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/463002"},
+        {"article": "424824", "name": "Tork Multifold Hand Towel White H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/463002"},
+        {"article": "MK530A", "name": "Tork Multifold Hand Towel Natural H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/463002"}
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": {"text": "No towel count stated; page says bundles can be topped up easily to avoid paper run-outs", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/463002"},
+      "dimensions": {"text": "Height 18 in, Width 12 in, Depth 4 in (consumer unit 17.99 x 12.01 x 4.02 in); net weight 4.63 lb", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/463002"},
+      "mounting": null,
+      "lock_or_key": null,
+      "indicator": null,
+      "documents": [],
+      "notes": "Described as extra slim. Works-with list is partial (assembled across three search results; the MK530A refill page also lists 463002). 101293 against 463002 was seen only on the CA page and is not recorded."
+    },
+    {
+      "article": "772828",
+      "name": "Tork Mechanical Paper Hand Towel Roll Dispenser Black H80",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/772828",
+      "color": "Black",
+      "system_code_on_page": "H80",
+      "works_with": [
+        {"article": "8031000", "name": "Tork Universal Hand Towel Roll", "source_url": "https://www.torkglobal.com/us/en/product/refill/paper-towel/paper-towel-roll/8031000"},
+        {"article": "8031500", "name": "Tork Universal Hand Towel Roll", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/8031500"},
+        {"article": "8031050", "name": "Tork Advanced Hand Towel Roll", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/8031050"},
+        {"article": "8038050", "name": "Tork Advanced Hand Towel Roll", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/8038050"}
+      ],
+      "replaces": [{"article": "WP86800", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/772828"}],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": null,
+      "power_accessory": null,
+      "capacity": null,
+      "dimensions": {"text": "15.95 in tall, 12.32 in wide, 9.32 in deep; plastic", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/772828"},
+      "mounting": null,
+      "lock_or_key": null,
+      "indicator": {"text": "Viewing windows show when to refill", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/772828"},
+      "documents": [],
+      "notes": "Manual (mechanical) dispenser, ADA-compliant design, one-at-a-time dispensing, rated for medium-traffic areas such as office buildings. Works-with entries come from the US refill pages, each of which lists 772828."
+    },
+    {
+      "article": "86ECO",
+      "name": "Tork Electronic Paper Hand Towel Roll Dispenser Smoke H21 (also titled: Tork Hand Towel Roll Dispenser, Electronic, Touch-Free Auto Transfer)",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/86ECO",
+      "color": "Smoke",
+      "system_code_on_page": "H21 - hardwound roll hand towel system",
+      "works_with": [
+        {"article": "214405", "name": "Tork Advanced Hand Towel Roll", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/214405"},
+        {"article": "RK8002", "name": "Tork Universal Hand Towel Roll", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/RK8002"}
+      ],
+      "replaces": [],
+      "replaced_by": null,
+      "discontinued": null,
+      "battery": {"text": "Takes 4-D cell batteries (not included)", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/86ECO"},
+      "power_accessory": null,
+      "capacity": null,
+      "dimensions": {"text": "Height 14.39 in, Width 11.78 in, Length 9.12 in; plastic", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/86ECO"},
+      "mounting": null,
+      "lock_or_key": null,
+      "indicator": null,
+      "documents": [],
+      "notes": "Touch-free auto-transfer system; a 10 inch towel is ready for the user at all times; ADA compliant. Works-with entries come from US refill pages. RB800 and RK800E were also reported as listing 86ECO but only via CA pages, so they are not recorded."
+    },
+    {
+      "article": "772728",
+      "name": "Tork Mechanical Hand Towel Roll Dispenser (Black H71)",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/772728",
+      "color": "Black",
+      "system_code_on_page": "H71",
+      "works_with": [
+        {"article": "7178050", "name": "Tork Advanced Hand Towel Roll", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/7178050"},
+        {"article": "7171300", "name": "Tork Paper Hand Towel Roll Natural H71", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/7171300"}
+      ],
+      "notes": "Incidental find; colour/system taken from the name shown in the 7171300 refill page's compatible list ('Tork Mechanical Paper Hand Towel Roll Dispenser Black H71, 772728'). Dispenser page itself not searched."
+    },
+    {
+      "article": "771728",
+      "name": "Tork Electronic Hand Towel Roll Dispenser",
+      "url": null,
+      "color": null,
+      "system_code_on_page": null,
+      "works_with": [
+        {"article": "7178050", "name": "Tork Advanced Hand Towel Roll", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/7178050"}
+      ],
+      "notes": "Incidental find from the US 7178050 refill page's Works-with list. No US dispenser URL seen (only a CA URL appeared)."
+    },
+    {
+      "article": "771828",
+      "name": "Tork Electronic Hand Towel Roll Dispenser Black H80",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/771828",
+      "color": "Black",
+      "system_code_on_page": "H80",
+      "works_with": [],
+      "notes": "Incidental find: US page exists (title/URL only). No US-attributed works-with data captured."
+    },
+    {
+      "article": "83TR",
+      "name": "Tork Hand Towel Roll Dispenser, Lever",
+      "url": null,
+      "color": null,
+      "system_code_on_page": null,
+      "works_with": [
+        {"article": "RK8002", "name": "Tork Universal Hand Towel Roll", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/RK8002"}
+      ],
+      "notes": "Incidental find from the US RK8002 refill page. No US dispenser URL seen."
+    },
+    {
+      "article": "84TR",
+      "name": "Tork Hand Towel Roll Dispenser, Lever Auto Transfer",
+      "url": null,
+      "color": null,
+      "system_code_on_page": null,
+      "works_with": [
+        {"article": "RK8002", "name": "Tork Universal Hand Towel Roll", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/RK8002"}
+      ],
+      "notes": "Incidental find from the US RK8002 refill page. No US dispenser URL seen."
+    },
+    {
+      "article": "73TR",
+      "name": "Tork Multifold Hand Towel Dispenser Smoke H2",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/73TR",
+      "color": "Smoke",
+      "system_code_on_page": "H2",
+      "works_with": [
+        {"article": "MK520A", "name": "Tork Multifold Hand Towel Natural H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MK520A"}
+      ],
+      "notes": "Incidental find (non-Xpress folded towel dispenser). MK520A refill page was reported as working with this Smoke H2 dispenser."
+    }
+  ],
+  "refills": [
+    {
+      "article": "105065",
+      "name": "Tork Advanced PeakServe Continuous Hand Towel (also titled Tork PeakServe® Continuous™ Hand Towel White H5)",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/continuous-hand-towels/105065",
+      "system_code_on_page": "H5",
+      "units_per_case": 12,
+      "unit_label": "packs",
+      "per_unit": {"text": "410 sheets per bundle; page 'Units per case' = 4920 towels (12 consumer units)", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/continuous-hand-towels/105065"},
+      "ply": 1,
+      "works_with_dispensers": [
+        {"article": "552528", "name": "Tork PeakServe® Continuous™ Paper Hand Towel Dispenser Black H5", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552528"},
+        {"article": "552530", "name": "Tork PeakServe® Mini Continuous™ Paper Hand Towel Dispenser White H5", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552530"},
+        {"article": "552548", "name": "Tork PeakServe® Automatic Continuous™ Paper Hand Towel Dispenser Black H5", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552548"},
+        {"article": "552540", "name": "Tork PeakServe® Automatic Continuous™ Paper Hand Towel Dispenser White H5", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552540"}
+      ],
+      "notes": "Advanced quality, continuous-folded, white. Refill page says the PeakServe dispenser holds over 2000 towels. The refill page's own compatible-dispenser list was not printed by search; entries above come from dispenser pages (552540 via its battery-life statement naming 105065). 552520, 552538 and 552521 against 105065 were not confirmed on US pages."
+    },
+    {
+      "article": "105066",
+      "name": "Tork PeakServe® Continuous™ Paper Hand Towels White H5",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/continuous-hand-towels/105066",
+      "system_code_on_page": "H5",
+      "units_per_case": 12,
+      "unit_label": "packs",
+      "per_unit": {"text": "270 towels per consumer unit (bundle); page 'Units per case' = 3240 towels", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/continuous-hand-towels/105066"},
+      "ply": 1,
+      "works_with_dispensers": [
+        {"article": "552520", "name": "Tork PeakServe® Continuous™ Paper Hand Towel Dispenser White H5", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/continuous-hand-towels/105066"},
+        {"article": "552521", "name": "Tork PeakServe® Small Recessed Cabinet Paper Hand Towel Adapter H5", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/continuous-hand-towels/105066"},
+        {"article": "552530", "name": "Tork PeakServe® Mini Continuous™ Paper Hand Towel Dispenser White H5", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/continuous-hand-towels/105066"},
+        {"article": "552538", "name": "Tork PeakServe® Mini Continuous™ Paper Hand Towel Dispenser Black H5", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/continuous-hand-towels/105066"},
+        {"article": "552540", "name": "Tork PeakServe® Automatic Continuous™ Paper Hand Towel Dispenser White H5", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/continuous-hand-towels/105066"},
+        {"article": "552548", "name": "Tork PeakServe® Automatic Continuous™ Paper Hand Towel Dispenser Black H5", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/continuous-hand-towels/105066"},
+        {"article": "552528", "name": "Tork PeakServe® Continuous™ Paper Hand Towel Dispenser Black H5", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552528"},
+        {"article": "552522", "name": "Tork PeakServe® Large Recessed Cabinet Paper Hand Towel Adapter H5", "source_url": "https://www.torkglobal.com/us/en/product/552522"}
+      ],
+      "notes": "Premium quality. Page: 'compatible with the Tork PeakServe family of dispensers and adapters, delivering very high capacity with up to 2,100 towels'. The 12 packs/case figure is 3240 / 270 (the adapter pages show 'Units per case: 12' for this refill); the refill page does not print 'sheets per bundle' explicitly."
+    },
+    {
+      "article": "101293",
+      "name": "Tork Advanced Xpress® Multifold Hand Towel, 3-Panel",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/101293",
+      "system_code_on_page": "H2 - Multifold Hand Towel System",
+      "units_per_case": 16,
+      "unit_label": "packs",
+      "per_unit": {"text": "189 towels per pack; page 'Units per case' = 3024 (16 CON)", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/101293"},
+      "ply": 2,
+      "works_with_dispensers": [
+        {"article": "302030", "name": "Tork Xpress® Countertop Multifold Hand Towel Dispenser H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/101293"},
+        {"article": "302020", "name": "Tork Xpress® Countertop Multifold Hand Towel Dispenser White H2", "source_url": "https://www.torkglobal.com/us/en/product/302020"}
+      ],
+      "notes": "Named 'Tork Xpress® Soft Multifold Hand Towel White H2 101293' in dispenser compatibility tables. Not found against 553020/553028/553120/553128/463002 on US pages."
+    },
+    {
+      "article": "101298",
+      "name": "Tork Xpress Soft Multifold Hand Towel, 4 panel",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/101298",
+      "system_code_on_page": "H2 - Multifold Hand Towel System",
+      "units_per_case": 16,
+      "unit_label": "packs",
+      "per_unit": {"text": "94 sheets per bundle; page 'Units per case' = 1504", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/101298"},
+      "ply": 2,
+      "works_with_dispensers": [
+        {"article": "553020", "name": "Tork Xpress Multifold Hand Towel Dispenser", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/101298"},
+        {"article": "553028", "name": "Tork Xpress Multifold Hand Towel Dispenser", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/101298"},
+        {"article": "553128", "name": "Tork Xpress® Mini Multifold Hand Towel Dispenser Black H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/101298"},
+        {"article": "302030", "name": "Tork Xpress® Countertop Multifold Hand Towel Dispenser H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/302030"}
+      ],
+      "notes": "Premium quality, Multifold M fold."
+    },
+    {
+      "article": "MB579",
+      "name": "Tork Premium Soft Xpress Multifold Hand Towel (also titled Tork Xpress® Soft Multifold Hand Towel White H2)",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MB579",
+      "system_code_on_page": "H2",
+      "units_per_case": 16,
+      "unit_label": "packs",
+      "per_unit": {"text": "135 sheets per bundle; page 'Units per case' = 2160", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MB579"},
+      "ply": 2,
+      "works_with_dispensers": [
+        {"article": "553020", "name": "Tork Xpress Multifold Hand Towel Dispenser", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MB579"},
+        {"article": "553028", "name": "Tork Xpress Multifold Hand Towel Dispenser", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MB579"},
+        {"article": "302028", "name": "Tork Xpress® Countertop Multifold Hand Towel Dispenser Black H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MB579"},
+        {"article": "302030", "name": "Tork Xpress® Countertop Multifold Hand Towel Dispenser H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MB579"},
+        {"article": "553120", "name": "Tork Xpress® Mini Multifold Hand Towel Dispenser White H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MB579"},
+        {"article": "302020", "name": "Tork Xpress® Countertop Multifold Hand Towel Dispenser White H2", "source_url": "https://www.torkglobal.com/us/en/product/302020"}
+      ],
+      "notes": "A second US URL for the same article (https://www.torkglobal.com/us/en/product/MB579) was reported with a header showing 1 ply / 12 units per case and only 553028 as compatible; see conflicts."
+    },
+    {
+      "article": "420580",
+      "name": "Tork Multifold Hand Towel White H2",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/420580",
+      "system_code_on_page": "H2",
+      "units_per_case": 12,
+      "unit_label": "packs",
+      "per_unit": {"text": "250 towels per pack; page 'Units per case' = 3000 (12 CON)", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/420580"},
+      "ply": 1,
+      "works_with_dispensers": [
+        {"article": "302028", "name": "Tork Xpress® Countertop Multifold Hand Towel Dispenser Black H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/420580"},
+        {"article": "302030", "name": "Tork Xpress® Countertop Multifold Hand Towel Dispenser H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/420580"},
+        {"article": "553020", "name": "Tork Xpress Multifold Hand Towel Dispenser", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/420580"},
+        {"article": "553120", "name": "Tork Xpress® Mini Multifold Hand Towel Dispenser White H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/420580"},
+        {"article": "553128", "name": "Tork Xpress® Mini Multifold Hand Towel Dispenser Black H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/420580"},
+        {"article": "553028", "name": "Tork Xpress Multifold Hand Towel Dispenser", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553028"},
+        {"article": "463002", "name": "Tork Xpress® Multifold Hand Towel Dispenser Stainless Steel H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/463002"}
+      ],
+      "notes": "Premium quality. Reported as replacing MB570, 420570 and MB571 (the same replaces-list was also attributed to 424824; see conflicts). Two different searches returned different partial slices of the refill page's dispenser list."
+    },
+    {
+      "article": "424824",
+      "name": "Tork Multifold Hand Towel White H2",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/424824",
+      "system_code_on_page": "H2",
+      "units_per_case": 16,
+      "unit_label": "packs",
+      "per_unit": {"text": "250 towels per pack; page 'Units per case' = 4000 (16 CON)", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/424824"},
+      "ply": 1,
+      "works_with_dispensers": [
+        {"article": "553028", "name": "Tork Xpress Multifold Hand Towel Dispenser", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553028"},
+        {"article": "553120", "name": "Tork Xpress® Mini Multifold Hand Towel Dispenser White H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553120"},
+        {"article": "552228", "name": "Tork Xpress® Mini Multifold Hand Towel Dispenser Black H2 (discontinued)", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/552228"},
+        {"article": "463002", "name": "Tork Xpress® Multifold Hand Towel Dispenser Stainless Steel H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/463002"}
+      ],
+      "notes": "Advanced quality. Other snippets of the same SKU showed 16 or 12 'units per case' (pack counts in compatibility tables). Reported as replacing 420570, MB570, MB571 (see conflicts)."
+    },
+    {
+      "article": "420590",
+      "name": "Tork Xpress® Compressed Multifold Hand Towel White H2",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/420590",
+      "system_code_on_page": "H2",
+      "units_per_case": 12,
+      "unit_label": "packs",
+      "per_unit": {"text": "200 towels per pack; page 'Units per case' = 2400 (12 CON); unfolded size 9.50 in x 8.30 in", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/420590"},
+      "ply": 1,
+      "works_with_dispensers": [
+        {"article": "553020", "name": "Tork Xpress Multifold Hand Towel Dispenser", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/420590"},
+        {"article": "553028", "name": "Tork Xpress Multifold Hand Towel Dispenser", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553028"},
+        {"article": "553120", "name": "Tork Xpress® Mini Multifold Hand Towel Dispenser White H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553120"},
+        {"article": "552228", "name": "Tork Xpress® Mini Multifold Hand Towel Dispenser Black H2 (discontinued)", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/552228"},
+        {"article": "463002", "name": "Tork Xpress® Multifold Hand Towel Dispenser Stainless Steel H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/463002"}
+      ],
+      "notes": "Premium quality, compressed. Pre-2019 oval-mouth Elevation H2 dispensers need adapter 555123 for this towel. Some snippets showed other case counts / 2-ply for this SKU (see conflicts)."
+    },
+    {
+      "article": "424834",
+      "name": "Tork Xpress® Compressed Multifold Hand Towel White H2 (3-panel)",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/424834",
+      "system_code_on_page": "H2",
+      "units_per_case": null,
+      "unit_label": "packs",
+      "per_unit": null,
+      "ply": null,
+      "works_with_dispensers": [
+        {"article": "553028", "name": "Tork Xpress Multifold Hand Towel Dispenser", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553028"}
+      ],
+      "notes": "Case/pack data not searched. Named with 420590 as the compressed towels the 555123 adapter is meant for."
+    },
+    {
+      "article": "424835",
+      "name": "Tork Xpress Compressed Multifold Hand Towel White H2",
+      "url": null,
+      "system_code_on_page": "H2",
+      "units_per_case": null,
+      "unit_label": "packs",
+      "per_unit": null,
+      "ply": null,
+      "works_with_dispensers": [
+        {"article": "553028", "name": "Tork Xpress Multifold Hand Towel Dispenser", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553028"}
+      ],
+      "notes": "Seen only in the 553028 Works-with list; no US refill URL or pack data captured."
+    },
+    {
+      "article": "MB540A",
+      "name": "Tork Universal Multifold Hand Towel",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MB540A",
+      "system_code_on_page": null,
+      "units_per_case": null,
+      "unit_label": "packs",
+      "per_unit": {"text": "250 sheets per bundle", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MB540A"},
+      "ply": 1,
+      "works_with_dispensers": [
+        {"article": "553128", "name": "Tork Xpress® Mini Multifold Hand Towel Dispenser Black H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MB540A"},
+        {"article": "553028", "name": "Tork Xpress Multifold Hand Towel Dispenser", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553028"}
+      ],
+      "notes": "Refill page's list also includes Xpress recessed cabinet towel adapters (articles not printed). Packs per case not captured."
+    },
+    {
+      "article": "MK530A",
+      "name": "Tork Multifold Hand Towel Natural H2",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MK530A",
+      "system_code_on_page": "H2",
+      "units_per_case": null,
+      "unit_label": "packs",
+      "per_unit": null,
+      "ply": null,
+      "works_with_dispensers": [
+        {"article": "463002", "name": "Tork Xpress® Multifold Hand Towel Dispenser Stainless Steel H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MK530A"},
+        {"article": "553028", "name": "Tork Xpress Multifold Hand Towel Dispenser", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553028"}
+      ],
+      "notes": "Pack/case data not captured."
+    },
+    {
+      "article": "MK520A",
+      "name": "Tork Multifold Hand Towel Natural H2",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MK520A",
+      "system_code_on_page": "H2",
+      "units_per_case": null,
+      "unit_label": "packs",
+      "per_unit": null,
+      "ply": null,
+      "works_with_dispensers": [
+        {"article": "553028", "name": "Tork Xpress Multifold Hand Towel Dispenser", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/553028"},
+        {"article": "73TR", "name": "Tork Multifold Hand Towel Dispenser Smoke H2", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/MK520A"}
+      ],
+      "notes": "Pack/case data not captured."
+    },
+    {
+      "article": "8031000",
+      "name": "Tork Universal Hand Towel Roll",
+      "url": "https://www.torkglobal.com/us/en/product/refill/paper-towel/paper-towel-roll/8031000",
+      "system_code_on_page": null,
+      "units_per_case": null,
+      "unit_label": "rolls",
+      "per_unit": {"text": "Roll length 1000 ft, roll width 7.94 in, core 1.90 in", "source_url": "https://www.torkglobal.com/us/en/product/refill/paper-towel/paper-towel-roll/8031000"},
+      "ply": null,
+      "works_with_dispensers": [
+        {"article": "772828", "name": "Tork Mechanical Paper Hand Towel Roll Dispenser Black H80", "source_url": "https://www.torkglobal.com/us/en/product/refill/paper-towel/paper-towel-roll/8031000"}
+      ],
+      "notes": "Rolls per case and ply not captured."
+    },
+    {
+      "article": "8031500",
+      "name": "Tork Universal Hand Towel Roll",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/8031500",
+      "system_code_on_page": null,
+      "units_per_case": null,
+      "unit_label": "rolls",
+      "per_unit": {"text": "Roll length 630 ft, roll width 8 in", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/8031500"},
+      "ply": null,
+      "works_with_dispensers": [
+        {"article": "772828", "name": "Tork Mechanical Paper Hand Towel Roll Dispenser Black H80", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/8031500"}
+      ],
+      "notes": "Rolls per case and ply not captured."
+    },
+    {
+      "article": "8031050",
+      "name": "Tork Advanced Hand Towel Roll",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/8031050",
+      "system_code_on_page": null,
+      "units_per_case": null,
+      "unit_label": "rolls",
+      "per_unit": {"text": "Roll length 1000 ft, roll width 7.94 in", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/8031050"},
+      "ply": null,
+      "works_with_dispensers": [
+        {"article": "772828", "name": "Tork Mechanical Paper Hand Towel Roll Dispenser Black H80", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/8031050"}
+      ],
+      "notes": "Rolls per case and ply not captured."
+    },
+    {
+      "article": "8038050",
+      "name": "Tork Advanced Hand Towel Roll",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/8038050",
+      "system_code_on_page": null,
+      "units_per_case": null,
+      "unit_label": "rolls",
+      "per_unit": {"text": "Roll length 800 ft", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/8038050"},
+      "ply": null,
+      "works_with_dispensers": [
+        {"article": "772828", "name": "Tork Mechanical Paper Hand Towel Roll Dispenser Black H80", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/8038050"}
+      ],
+      "notes": "Rolls per case and ply not captured."
+    },
+    {
+      "article": "214405",
+      "name": "Tork Advanced Hand Towel Roll",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/214405",
+      "system_code_on_page": null,
+      "units_per_case": null,
+      "unit_label": "rolls",
+      "per_unit": {"text": "1,000 ft roll", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/214405"},
+      "ply": null,
+      "works_with_dispensers": [
+        {"article": "86ECO", "name": "Tork Hand Towel Roll Dispenser, Electronic, Touch-Free Auto Transfer", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/214405"}
+      ],
+      "notes": "Rolls per case and ply not captured."
+    },
+    {
+      "article": "RK8002",
+      "name": "Tork Universal Hand Towel Roll",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/RK8002",
+      "system_code_on_page": "H21",
+      "units_per_case": null,
+      "unit_label": "rolls",
+      "per_unit": null,
+      "ply": null,
+      "works_with_dispensers": [
+        {"article": "83TR", "name": "Tork Hand Towel Roll Dispenser, Lever", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/RK8002"},
+        {"article": "84TR", "name": "Tork Hand Towel Roll Dispenser, Lever Auto Transfer", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/RK8002"},
+        {"article": "86ECO", "name": "Tork Hand Towel Roll Dispenser, Electronic, Touch-Free Auto Transfer", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/RK8002"}
+      ],
+      "notes": "Page says it replaces WP45800, 214250 and 214650. Roll length / rolls per case not captured."
+    },
+    {
+      "article": "7178050",
+      "name": "Tork Advanced Hand Towel Roll (H71)",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/7178050",
+      "system_code_on_page": "H71",
+      "units_per_case": null,
+      "unit_label": "rolls",
+      "per_unit": null,
+      "ply": null,
+      "works_with_dispensers": [
+        {"article": "771728", "name": "Tork Electronic Hand Towel Roll Dispenser", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/7178050"},
+        {"article": "772728", "name": "Tork Mechanical Hand Towel Roll Dispenser", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/7178050"}
+      ],
+      "notes": "Incidental find."
+    },
+    {
+      "article": "7171300",
+      "name": "Tork Paper Hand Towel Roll Natural H71",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/7171300",
+      "system_code_on_page": "H71",
+      "units_per_case": null,
+      "unit_label": "rolls",
+      "per_unit": null,
+      "ply": null,
+      "works_with_dispensers": [
+        {"article": "772728", "name": "Tork Mechanical Paper Hand Towel Roll Dispenser Black H71", "source_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/hand-towel-rolls/7171300"}
+      ],
+      "notes": "Incidental find."
+    }
+  ],
+  "guides": [
+    {
+      "url": "https://www.torkglobal.com/us/en/about/blog/how-to-open-and-maintain-a-paper-towel-dispenser",
+      "title": "How to Open and Maintain a Paper Towel Dispenser",
+      "facts": [
+        {"topic": "opening", "applies_to": "Tork paper towel dispensers generally (key method)", "text": "To open your paper towel dispenser while keeping it locked, insert the dispenser key into the unit's keyhole and turn it clockwise; return the key to its start position to close."},
+        {"topic": "opening", "applies_to": "Tork paper towel dispensers generally (push-button method)", "text": "Insert the key into the dispenser keyhole, turn it counter-clockwise, remove the key, then push in the lock to open; the dispenser is left unlocked so it opens whenever the lock button is pressed."},
+        {"topic": "cleaning", "applies_to": "Tork paper towel dispensers generally", "text": "Clean about once a year or whenever paper dust builds up, since dust can cause jams: remove the roll, vacuum or wipe loose paper and dust from the feed assembly, reload, close, and wipe the exterior."},
+        {"topic": "loading", "applies_to": "Tork Matic models (not folded/PeakServe)", "text": "Follow the arrows on the cassette cover, seat the towels between the rollers, and push the bar to feed them through."},
+        {"topic": "troubleshooting", "applies_to": "Tork Matic models (not folded/PeakServe)", "text": "For jams, open the cassette cover and clear any paper. If the dispenser does not work at all, the cassette must be replaced."},
+        {"topic": "troubleshooting", "applies_to": "Tork paper towel dispensers generally", "text": "Some fixes do not apply to every model; the post recommends scanning the QR code on the dispenser for model-specific videos. For towels that are not fully cut or feed poorly, check internal components, which are often the problem in older or high-traffic units."}
+      ]
+    },
+    {
+      "url": "https://www.torkglobal.com/us/en/about/blog/how-to-open-a-tork-paper-hand-towel-dispenser-without-a-key",
+      "title": "How to open a Tork paper hand towel dispenser without a key",
+      "facts": [
+        {"topic": "key", "applies_to": "Tork paper hand towel dispensers generally", "text": "The post advises against forcing the lock or taking the dispenser apart, and suggests trying a key from another Tork dispenser in your facility (or contacting Tork support). No model-specific keyless procedure was shown in the result."},
+        {"topic": "troubleshooting", "applies_to": "Touchless (sensor) Tork towel dispensers", "text": "Forcing a touchless dispenser could damage its sensors, which may mean replacing the whole unit."}
+      ]
+    },
+    {
+      "url": "https://www.torkglobal.com/us/en/about/blog/how-to-open-and-maintain-a-toilet-paper-dispenser",
+      "title": "How to Open and Maintain a Toilet Paper Dispenser",
+      "facts": [
+        {"topic": "key", "applies_to": "Any Tork dispenser (statement on the toilet paper post)", "text": "If you have lost the key for any of our dispensers, no need to worry. You can use a key from another Tork dispenser or contact us for support."}
+      ]
+    },
+    {
+      "url": "https://www.torkglobal.com/us/en/products-and-services/shop-by-category/paper-hand-towels/about-our-peakserve-range",
+      "title": "Tork PeakServe range is expanding",
+      "facts": []
+    }
+  ],
+  "accessories": [
+    {
+      "article": "351004",
+      "name": "AC Power Adapter for Tork Matic Dispenser with Intuition Sensor and Tork PeakServe Automatic Dispenser",
+      "url": "https://www.torkglobal.com/us/en/product/351004",
+      "text": "Wall-plug alternative to battery power for Elevation-design Tork Matic and Tork PeakServe automatic dispensers. Page says it replaces 351000.",
+      "compatible_with": ["552540", "552548", "5511284", "5511204"]
+    },
+    {
+      "article": "555123",
+      "name": "Tork Xpress Adapter for Compressed Multifold Hand Towels",
+      "url": "https://www.torkglobal.com/us/en/product/555123",
+      "text": "Compatible with H2 Elevation dispensers 553020, 553028, 553120, 553128 manufactured before 2019 that feature an oval mouth; meant for compressed towels 424834 and 420590.",
+      "compatible_with": ["553020", "553028", "553120", "553128"]
+    },
+    {
+      "article": "552521",
+      "name": "Tork PeakServe® Small Recessed Cabinet Paper Hand Towel Adapter H5",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/continuous-hand-towel-dispensers/552521",
+      "text": "Recessed-cabinet adapter in the PeakServe H5 family; listed as a compatible unit on the US 105066 refill page.",
+      "compatible_with": ["105066"]
+    },
+    {
+      "article": "552522",
+      "name": "Tork PeakServe® Large Recessed Cabinet Paper Hand Towel Adapter H5",
+      "url": "https://www.torkglobal.com/us/en/product/552522",
+      "text": "Recessed-cabinet adapter in the PeakServe H5 family; its page lists refill 105066 as compatible.",
+      "compatible_with": ["105066"]
+    },
+    {
+      "article": "652847",
+      "name": "Sensor Pack 3.0 for Tork PeakServe Mini",
+      "url": "https://www.torkglobal.com/us/en/product/652847",
+      "text": "Captures refill status and consumption and alerts through the Tork Vision Cleaning app when a dispenser needs refilling.",
+      "compatible_with": ["Tork PeakServe Mini (article numbers not printed)"]
+    },
+    {
+      "article": "684120",
+      "name": "Sensor Pack for Tork PeakServe Standard",
+      "url": "https://www.torkglobal.com/us/en/product/684120",
+      "text": "US page exists (title only seen).",
+      "compatible_with": []
+    },
+    {
+      "article": "309697",
+      "name": "Tork Xpress® Small Recessed Cabinet Towel Adapter White H2",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/309697",
+      "text": "US page exists (title only seen on the US URL; refill compatibility 420580/420590 was attributed to the CA page and is not recorded).",
+      "compatible_with": []
+    },
+    {
+      "article": "309696",
+      "name": "Tork Xpress® Medium Recessed Cabinet Towel Adapter White H2",
+      "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/multifold-hand-towel-dispensers/309696",
+      "text": "US page exists (title only seen).",
+      "compatible_with": []
+    }
+  ],
+  "conflicts": [
+    "System label for Xpress Countertop dispensers 302028 / 302030 / 302020: page title says 'H2' but the page's system field reads 'H23 - Standard Multifold Towel'; the refills they list (101293, 101298, MB579, 420580) carry 'H2 - Multifold Hand Towel System'.",
+    "PeakServe Automatic 552540/552548: search reported capacity '1230 towels' for the US pages, the same figure as the Mini (552530/552538, 19.30 in tall), although the Automatic is listed at 25.15 in tall. Could be a genuine page value or a search mix-up; verify on the page before using.",
+    "PeakServe capacity wording differs by page: 552528/552520 dispenser pages 'over 2100 towels'; 105065 refill page 'over 2000 towels'; 105066 refill page 'up to 2,100 towels'.",
+    "552540 dimension labels: Height 25.15 in, Width 4.04 in, Length 14.46 in (width/length appear swapped relative to the other PeakServe pages, which give width ~14.5 in and depth ~4 in).",
+    "MB579: the long US URL shows 2 ply, 2160 towels/case, 135 per bundle (16 packs) and five compatible dispensers; the short US URL (/us/en/product/MB579) was reported with a header showing 1 ply and 12 units per case and only 553028 as compatible.",
+    "Opening direction in the 'How to Open and Maintain a Paper Towel Dispenser' post: key method says turn clockwise; push-button method says turn counter-clockwise (may simply be the two lock modes, but as summarised they read as opposite).",
+    "Replaces-list MB570 / 420570 / MB571 was attributed to refill 420580 in one search and to refill 424824 in another; the 302020 dispenser page was also reported as carrying a 'replaces' list with MB570, MB571, MB573 (these are refill codes, probably from its works-with table). Not recorded as dispenser replacements.",
+    "420590 case count: US product page 2400 (12 x 200, 1 ply); other snippets showed 2160 (2-ply), 3000 (category page) and 4000.",
+    "Units-per-case display: refill pages give towels per case (e.g. 3240, 4920, 3024) while dispenser/adapter works-with tables show packs per case (12 or 16) for the same articles.",
+    "101293 naming: refill page title 'Tork Advanced Xpress® Multifold Hand Towel, 3-Panel' vs 'Tork Xpress® Soft Multifold Hand Towel White H2 101293' in dispenser tables.",
+    "553128 dispenser page: search reported its 'works with' section as empty and quality as 'Advanced', while three refill pages (101298, MB540A, 420580) list 553128 as compatible."
+  ],
+  "not_found": [
+    "No US pages exist in search for 552028 / 552020 (those are not US wall-mounted Xpress numbers); the US wall-mounted Xpress Multifold dispensers are 553020 and 553028 (plus Mini 553120 / 553128 and discontinued Mini 552228).",
+    "Colour of 553020, 553028 and 302030 is not in the page titles returned by search (553020 presumed white, 553028 presumed black, 302030 described once as stainless steel) - unverified.",
+    "552520 (PeakServe white): dispenser-page Works-with article list not captured; 105065 not confirmed against 552520 on a US page.",
+    "552538 (PeakServe Mini black): dispenser-page Works-with article numbers not captured in this run; 105065 not re-confirmed against 552538.",
+    "302028: dispenser-page Works-with list (lead: 101293, 101298) not directly re-confirmed in this run.",
+    "553020: dispenser-page Works-with article list not printed (system text only).",
+    "PeakServe Automatic 552540/552548: battery type and quantity not shown; only the '500,000 towels per battery set' statement.",
+    "Lock / key details: nothing found for any PeakServe, Xpress countertop, 463002, 772828 or 86ECO page; only 'Lockable' as a key benefit on 553028.",
+    "Towel capacity not found for 302020 / 302028 / 302030, 553020 / 553028, 553120 / 553128, 463002, 772828, 86ECO.",
+    "Replaces / replaced-by: none found for PeakServe or Xpress dispensers; 772828 replaces WP86800; 552228 discontinued with no named successor.",
+    "Mounting height, installation instructions and downloadable documents (manuals, spec sheets) were not visible in any search result.",
+    "No US /us/en/ guide page with PeakServe or folded-towel loading steps was found. Search surfaced an H5 PeakServe instruction-video page at https://www.torkglobal.com/iv/h5/ele/ (How to refill / Installation / Loading for Standard and Mini) but it is outside /us/en/ and its text carries no steps, so nothing was recorded from it.",
+    "The US towel-dispenser blog posts do not cover batteries or sensor indicator lights for towel dispensers (the red-light / 4 C battery guidance seen is on the soap-dispenser post and applies to soap dispensers).",
+    "Pack/case data not captured for 424834, 424835, MB540A (packs per case), MK530A, MK520A and the hand towel roll refills (8031000, 8031500, 8031050, 8038050, 214405, RK8002).",
+    "Dispenser-page works-with lists for 86ECO and 772828 were not printed; their refills are recorded from US refill pages. RB800 and RK800E list 86ECO only on CA pages (ignored).",
+    "Search budget (30) fully used; all facts are from search-result summaries of /us/en/ pages, not direct page reads."
+  ]
+}

@@ -1,0 +1,241 @@
+{
+ "id": "tork:product:420580",
+ "kind": "product",
+ "brand": "Tork",
+ "sku": "420580",
+ "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/420580",
+ "final_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/refills/multifold-hand-towels/420580",
+ "fetched_at": "2026-12-23T01:56:26.085Z",
+ "http_status": 200,
+ "bytes": 747402,
+ "sha256": "81808a88365ec8ff7b6bbdc7a59b80d17213d1cc774365d007c1211597d6d26d",
+ "title": "Tork Multifold Hand Towel White H2",
+ "record": {
+  "productSku": "420580",
+  "productName": "Tork Multifold Hand Towel White H2",
+  "productType": "Refill",
+  "brand": "Tork",
+  "category": "Paper towels",
+  "subCategory": "Multifold Hand Towels",
+  "variants": null,
+  "successorProductIds": null,
+  "replacingProductIds": [
+   "MB570",
+   "420570",
+   "MB571"
+  ],
+  "isDiscontinued": false,
+  "productStatus": "",
+  "localStatus": "ZA",
+  "validFrom": null,
+  "description": "Tork Premium 3-Panel Multifold Hand Towels are designed to fit wide range of folded towel dispensers while allowing faster hand drying thanks to greater absorbency and overall better performance. Ideal for medium traffic washrooms, fits small spaces and provides both comfort and hygiene to your guests. High-performance towels mean customers use less, resulting in greater cost savings and reduced waste.",
+  "uniqueSellingPoints": [
+   "A large, soft hand towel with a high quality feel that leaves a lasting impression",
+   "Fast absorbency helps to control usage: Reduces waste and maintenance time",
+   "With high-performance towels customers use fewer, resulting in greater cost savings",
+   "Easy Handling USP "
+  ],
+  "references": [],
+  "systemName": "H2 - Multifold Hand Towel System",
+  "systemCode": "H2",
+  "quality": "Premium",
+  "designLine": "",
+  "dispenserType": "",
+  "dispenserPlacement": null,
+  "dispenserSize": "",
+  "compatibleProducts": [
+   "553028",
+   "553020",
+   "553120",
+   "553128",
+   "302028",
+   "302020",
+   "309696",
+   "302030",
+   "309697",
+   "463002",
+   "73TR"
+  ],
+  "coN_Pieces": 250,
+  "coN_PackagingMaterial": "Sleeve",
+  "trP_Pieces": 3000,
+  "trP_CON": 12,
+  "trP_Pieces_formatted": "3000 (12 CON)",
+  "trP_PackagingMaterial": "Carton",
+  "paL_TRP": 70,
+  "productPDPURL": "product/paper-hand-towels/refills/multifold-hand-towels/420580",
+  "formattedAttribute": "Premium, White",
+  "color": [
+   "White"
+  ],
+  "systems": [
+   {
+    "code": "H2",
+    "name": "H2 - Multifold Hand Towel System"
+   }
+  ],
+  "keyBenefits": [
+   {
+    "short": "Embossing",
+    "long": "Attractive Tork Leaf décor: designed to make a great impression."
+   },
+   {
+    "short": "Super absorbent",
+    "long": "Superior absorption to save time and reduce waste."
+   },
+   {
+    "short": "Tork Easy Handling ® Packaging",
+    "long": "Allows for easier carrying and disposal of packaging"
+   },
+   {
+    "short": "Premium",
+    "long": "Experience exceptional softness and superior performance. Our top-tier products deliver both without compromising on style."
+   }
+  ],
+  "specialDemands": [
+   {
+    "code": "Environmental Label",
+    "description": "Environmental Label"
+   },
+   {
+    "code": "Tork Easy Handling ® Box",
+    "description": "Tork Easy Handling® Box – for easier carrying, opening and disposing of packaging"
+   }
+  ],
+  "productDataAttributes": [
+   {
+    "name": "System",
+    "value": "H2 - Multifold Hand Towel System"
+   },
+   {
+    "name": "Quality",
+    "value": "Premium"
+   },
+   {
+    "name": "Unfolded length",
+    "value": "9.50 in"
+   },
+   {
+    "name": "Unfolded width",
+    "value": "9 in"
+   },
+   {
+    "name": "Folded length",
+    "value": "3.20 in"
+   },
+   {
+    "name": "Ply",
+    "value": "1"
+   },
+   {
+    "name": "Print",
+    "value": "No"
+   },
+   {
+    "name": "Embossing",
+    "value": "No"
+   },
+   {
+    "name": "Color",
+    "value": "White"
+   },
+   {
+    "name": "Folding type",
+    "value": "Multifold Z"
+   },
+   {
+    "name": "Sheets per bundle",
+    "value": "250"
+   }
+  ],
+  "attributes": [
+   {
+    "code": "roll-net-weight",
+    "name": "Roll/Piece Net Weight",
+    "unit": "lb",
+    "value": "0.00425"
+   },
+   {
+    "code": "ply",
+    "name": "Ply",
+    "unit": null,
+    "value": "1"
+   },
+   {
+    "code": "print",
+    "name": "Print",
+    "unit": null,
+    "value": "false"
+   },
+   {
+    "code": "brightness",
+    "name": "Brightness",
+    "unit": null,
+    "value": "85"
+   },
+   {
+    "code": "fiber-type",
+    "name": "Fibre Type",
+    "unit": null,
+    "value": "Virgin"
+   },
+   {
+    "code": "piece-technology",
+    "name": "Piece technology",
+    "unit": null,
+    "value": "ATMOS"
+   },
+   {
+    "code": "total-grammage",
+    "name": "Total Grammage",
+    "unit": "lb/ft2",
+    "value": "0.0044"
+   },
+   {
+    "code": "folding-type",
+    "name": "Folding type",
+    "unit": null,
+    "value": "Multifold Z"
+   },
+   {
+    "code": "folded-length",
+    "name": "Folded length",
+    "unit": "in",
+    "value": "3.2"
+   },
+   {
+    "code": "folded-width",
+    "name": "Folded width",
+    "unit": "in",
+    "value": "9"
+   },
+   {
+    "code": "embossing",
+    "name": "Embossing",
+    "unit": null,
+    "value": "false"
+   },
+   {
+    "code": "unfolded-length",
+    "name": "Unfolded length",
+    "unit": "in",
+    "value": "9.5"
+   },
+   {
+    "code": "unfolded-width",
+    "name": "Unfolded Width",
+    "unit": "in",
+    "value": "9"
+   },
+   {
+    "code": "panel",
+    "name": "Panel",
+    "unit": null,
+    "value": "3"
+   }
+  ],
+  "productDocuments": [],
+  "downloads": []
+ },
+ "page_text": "Back\nHome\n/\nPaper hand towels\n/\nRefills\n/\nMultifold hand towels\n/\nTork Multifold Hand Towel White H2\nThis product replaces\nMB570\n,\n420570\n and\nMB571\n1 / 10\n1 of 10\n420580\nTork Multifold Hand Towel White H2\nQuality\nPremium\nNumber of plies\n1\nUnits per case\n3000\nDownload data sheet\nCertified by\nLearn more\nFSC MIX Credit\nCMA\nTork Easy Handling ® Box\nKey benefits\nDescription\nSpecs\nDelivery\nResources\nReviews\nKey benefits\nEmbossing\nAttractive Tork Leaf décor: designed to make a great impression.\nSuper absorbent\nSuperior absorption to save time and reduce waste.\nTork Easy Handling ® Packaging\nAllows for easier carrying and disposal of packaging\nPremium\nExperience exceptional softness and superior performance. Our top-tier products deliver both without compromising on style.\nDescription\nTork Premium 3-Panel Multifold Hand Towels are designed to fit wide range of folded towel dispensers while allowing faster hand drying thanks to greater absorbency and overall better performance. Ideal for medium traffic washrooms, fits small spaces and provides both comfort and hygiene to your guests. High-performance towels mean customers use less, resulting in greater cost savings and reduced waste.\nA large, soft hand towel with a high quality feel that leaves a lasting impression\nFast absorbency helps to control usage: Reduces waste and maintenance time\nWith high-performance towels customers use fewer, resulting in greater cost savings\nEasy Handling USP\nWorks with\n302020\nTork Xpress® Countertop Multifold Hand Towel Dispenser White H2\n302028\nTork Xpress® Countertop Multifold Hand Towel Dispenser Black H2\n302030\nTork Xpress® Countertop Multifold Hand Towel Dispenser H2\n309696\nTork Xpress® Medium Recessed Cabinet Towel Adapter White H2\n553020\nTork Xpress Multifold Hand Towel Dispenser\n553028\nTork Xpress Multifold Hand Towel Dispenser\n553120\nTork Xpress® Mini Multifold Hand Towel Dispenser White H2\n553128\nTork Xpress® Mini Multifold Hand Towel Dispenser Black H2\nProduct specifications\nSystem\nH2 - Multifold Hand Towel System\nQuality\nPremium\nUnfolded length\n9.50 in\nUnfolded width\n9 in\nFolded length\n3.20 in\nPly\n1\nPrint\nNo\nEmbossing\nNo\nColor\nWhite\nFolding type\nMultifold Z\nSheets per bundle\n250\nDelivery details\nConsumer units (CON)\nTransport Units (TRP)\nPallet (PAL)\nEAN\n73286656285\n10073286656282\n7322541151731\nPackage material\nSleeve\nCarton\n-\nUnits\n250\n3000 (12 CON)\n210000(70 TRP)\nGross weight\n1.06 lb\n13.94 lb\n975.94 lb\nHeight\n9.09 in\n9.76 in\n97.50 in\nLength\n6.77 in\n19.88 in\n46.62 in\nWidth\n3.31 in\n13.39 in\n40.12 in\nNet weight\n1.06 lb\n12.77 lb\n893.62 lb\nVolume\n0.12 ft3\n1.50 ft3\n105.56 ft3\nLayer per Pallet\n-\n-\n10\nTransport Units per Layer\n-\n-\n7\nConsumer units (CON)\nEAN\n73286656285\nPackage material\nSleeve\nUnits\n250\nGross weight\n1.06 lb\nHeight\n9.09 in\nLength\n6.77 in\nWidth\n3.31 in\nNet weight\n1.06 lb\nVolume\n0.12 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nTransport Units (TRP)\nEAN\n10073286656282\nPackage material\nCarton\nUnits\n3000 (12 CON)\nGross weight\n13.94 lb\nHeight\n9.76 in\nLength\n19.88 in\nWidth\n13.39 in\nNet weight\n12.77 lb\nVolume\n1.50 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nPallet (PAL)\nEAN\n7322541151731\nPackage material\n-\nUnits\n210000(70 TRP)\nGross weight\n975.94 lb\nHeight\n97.50 in\nLength\n46.62 in\nWidth\n40.12 in\nNet weight\n893.62 lb\nVolume\n105.56 ft3\nLayer per Pallet\n10\nTransport Units per Layer\n7\nResources\nReviews"
+}

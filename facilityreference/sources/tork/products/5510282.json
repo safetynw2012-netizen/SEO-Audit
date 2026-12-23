@@ -1,0 +1,201 @@
+{
+ "id": "tork:product:5510282",
+ "kind": "product",
+ "brand": "Tork",
+ "sku": "5510282",
+ "url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5510282",
+ "final_url": "https://www.torkglobal.com/us/en/product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5510282",
+ "fetched_at": "2026-12-23T01:55:04.649Z",
+ "http_status": 200,
+ "bytes": 734036,
+ "sha256": "1376d5fe65c403086fdd2dc86d2160208f39635e0d675d447d0af5f447aff7bf",
+ "title": "Tork Matic® Paper Hand Towel Roll Dispenser Black H1",
+ "record": {
+  "productSku": "5510282",
+  "productName": "Tork Matic® Paper Hand Towel Roll Dispenser Black H1",
+  "productType": "Dispenser",
+  "brand": "Tork",
+  "category": "Paper towels",
+  "subCategory": "Roll towel",
+  "variants": [
+   "5510202",
+   "5510282"
+  ],
+  "successorProductIds": null,
+  "replacingProductIds": null,
+  "isDiscontinued": false,
+  "productStatus": "",
+  "localStatus": "ZA",
+  "validFrom": "2012-11-01T23:00:00Z",
+  "description": "The Tork Matic® Hand Towel Roll Dispenser in Elevation Design delivers easy maintenance to keep busy washrooms functioning and reduces consumption with one-at-a-time towel dispensing. Tork Elevation dispensers have a modern design, that makes a lasting impression on your guests. Hygienic because guests touch only the towel they use. Reliable performance and intuitive maintenance gives you peace of mind.",
+  "uniqueSellingPoints": [
+   "Effortless cleaning and intuitive refilling saves time",
+   "High capacity: less maintenance and reduced risk of paper shortage"
+  ],
+  "references": [],
+  "systemName": "H1 - Hand Towel Roll System",
+  "systemCode": "H1",
+  "quality": "Universal",
+  "designLine": "Elevation",
+  "dispenserType": "Manual",
+  "dispenserPlacement": [
+   "Wall"
+  ],
+  "dispenserSize": "Medium",
+  "compatibleProducts": [
+   "290089",
+   "290088",
+   "290095",
+   "290094",
+   "290096",
+   "290092A"
+  ],
+  "coN_Pieces": 1,
+  "coN_PackagingMaterial": "Box",
+  "trP_Pieces": 1,
+  "trP_CON": 1,
+  "trP_Pieces_formatted": "1 (1 CON)",
+  "trP_PackagingMaterial": "Carton",
+  "paL_TRP": 75,
+  "productPDPURL": "product/paper-hand-towels/dispensers/hand-towel-roll-dispensers/5510282",
+  "formattedAttribute": "Manual, Black",
+  "color": [
+   "Black"
+  ],
+  "systems": [
+   {
+    "code": "H1",
+    "name": "H1 - Hand Towel Roll System"
+   }
+  ],
+  "keyBenefits": [
+   {
+    "short": "ADA compliant",
+    "long": "Adheres to Americans with Disabilities Act (ADA) standards and regulations"
+   },
+   {
+    "short": "Refill indicator",
+    "long": "Easy to use and maintain, this dispenser comes with a refill indicator and a viewing window"
+   },
+   {
+    "short": "Medium Traffic",
+    "long": "Suitable for medium traffic areas such as office buildings"
+   },
+   {
+    "short": "Tork Vision Cleaning enabled",
+    "long": "Make restroom maintenance easy and efficient with real-time data from Tork Vision Cleaning."
+   }
+  ],
+  "specialDemands": [
+   {
+    "code": "ADA compliant",
+    "description": "Meets the accessibility requirements of the U.S. Americans with Disabilities Act (ADA), helping ensure the dispenser can be used by people with a wide range of abilities."
+   },
+   {
+    "code": "Tork Vision Cleaning Enabled",
+    "description": "Tork Vision Cleaning Enabled"
+   }
+  ],
+  "productDataAttributes": [
+   {
+    "name": "System",
+    "value": "H1 - Hand Towel Roll System"
+   },
+   {
+    "name": "Quality",
+    "value": "Universal"
+   },
+   {
+    "name": "Height",
+    "value": "14.65 in"
+   },
+   {
+    "name": "Width",
+    "value": "13.20 in"
+   },
+   {
+    "name": "Depth",
+    "value": "8.10 in"
+   },
+   {
+    "name": "Material",
+    "value": "Plastic"
+   },
+   {
+    "name": "Color",
+    "value": "Black"
+   }
+  ],
+  "attributes": [
+   {
+    "code": "roll-net-weight",
+    "name": "Roll/Piece Net Weight",
+    "unit": "lb",
+    "value": "6.55012"
+   },
+   {
+    "code": "kind-of-material",
+    "name": "Dispenser Material",
+    "unit": null,
+    "value": "Plastic"
+   },
+   {
+    "code": "product-size",
+    "name": "Size",
+    "unit": null,
+    "value": "Medium"
+   },
+   {
+    "code": "dispenser-placement",
+    "name": "Dispenser Placement",
+    "unit": null,
+    "value": "Wall"
+   },
+   {
+    "code": "dispenser-type",
+    "name": "Dispenser Type",
+    "unit": null,
+    "value": "Manual"
+   },
+   {
+    "code": "length-without-packaging",
+    "name": "Product length/depth (without packaging)",
+    "unit": "in",
+    "value": "8.1"
+   },
+   {
+    "code": "width-without-packaging",
+    "name": "Product width (without packaging)",
+    "unit": "in",
+    "value": "13.2"
+   },
+   {
+    "code": "height-without-packaging",
+    "name": "Product height (without packaging)",
+    "unit": "in",
+    "value": "14.65"
+   }
+  ],
+  "productDocuments": [
+   {
+    "type": "Drilling Template",
+    "url": "https://tork-images.essity.com/images-c5/659/362659/original/5510202-5510282-dispenser-mounting-template.pdf"
+   },
+   {
+    "type": "Mounting Instructions",
+    "url": "https://tork-images.essity.com/images-c5/50/510050/original/tork-level-sensor-30-instruction-manual-va.pdf"
+   }
+  ],
+  "downloads": [
+   {
+    "title": "BIM OBJECT",
+    "url": "https://www.bimobject.com/en-us/essity-na/product/5510282/essity-na/northamerica"
+   },
+   {
+    "title": "MOUNTING INSTRUCTIONS VIDEO",
+    "url": "http://www.torkglobal.com/iv/h1/na/mat/"
+   }
+  ]
+ },
+ "page_text": "Back\nHome\n/\nPaper hand towels\n/\nDispensers\n/\nHand Towel roll dispensers\n/\nTork Matic® Paper Hand Towel Roll Dispenser Black H1\n1 / 7\n1 of 7\n5510282\nTork Matic\n®\nPaper Hand Towel Roll Dispenser Black H1\nColor\n+ More\nDesign Line\nElevation\nDispenser Type\nManual\nSub Category\nRoll towel\nDownload data sheet\nCertified by\nLearn more\nADA compliant\nTork Vision Cleaning Enabled\nKey benefits\nDescription\nSpecs\nDelivery\nResources\nReviews\nKey benefits\nADA compliant\nAdheres to Americans with Disabilities Act (ADA) standards and regulations\nRefill indicator\nEasy to use and maintain, this dispenser comes with a refill indicator and a viewing window\nMedium Traffic\nSuitable for medium traffic areas such as office buildings\nTork Vision Cleaning enabled\nMake restroom maintenance easy and efficient with real-time data from Tork Vision Cleaning.\nDescription\nThe Tork Matic® Hand Towel Roll Dispenser in Elevation Design delivers easy maintenance to keep busy washrooms functioning and reduces consumption with one-at-a-time towel dispensing. Tork Elevation dispensers have a modern design, that makes a lasting impression on your guests. Hygienic because guests touch only the towel they use. Reliable performance and intuitive maintenance gives you peace of mind.\nEffortless cleaning and intuitive refilling saves time\nHigh capacity: less maintenance and reduced risk of paper shortage\nWorks with\n290088\nTork Universal Matic® Hand Towel Roll, 1-Py\n290089\nTork Universal Matic® Hand Towel Roll, 1-Ply\n290092A\nTork Advanced Matic® Hand Towel Roll, 2-Ply\n290094\nTork Premium Extra Soft Matic® Hand Towel Roll\n290095\nTork Advanced Soft Matic® Hand Towel Roll, 1-Ply\n290096\nTork Premium Soft Matic® Hand Towel Roll, 2-Ply\nProduct specifications\nSystem\nH1 - Hand Towel Roll System\nQuality\nUniversal\nHeight\n14.65 in\nWidth\n13.20 in\nDepth\n8.10 in\nMaterial\nPlastic\nColor\nBlack\nDelivery details\nConsumer units (CON)\nTransport Units (TRP)\nPallet (PAL)\nEAN\n10073286625134\n10073286625134\n7322540847642\nPackage material\nBox\nCarton\n-\nUnits\n1\n1 (1 CON)\n75(75 TRP)\nGross weight\n7.28 lb\n7.28 lb\n545.64 lb\nHeight\n18.82 in\n18.82 in\n95 in\nLength\n8.27 in\n13.50 in\n43.12 in\nWidth\n13.50 in\n8.27 in\n41.62 in\nNet weight\n6.55 lb\n6.55 lb\n491.26 lb\nVolume\n1.22 ft3\n1.22 ft3\n98.69 ft3\nLayer per Pallet\n-\n-\n5\nTransport Units per Layer\n-\n-\n15\nConsumer units (CON)\nEAN\n10073286625134\nPackage material\nBox\nUnits\n1\nGross weight\n7.28 lb\nHeight\n18.82 in\nLength\n8.27 in\nWidth\n13.50 in\nNet weight\n6.55 lb\nVolume\n1.22 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nTransport Units (TRP)\nEAN\n10073286625134\nPackage material\nCarton\nUnits\n1 (1 CON)\nGross weight\n7.28 lb\nHeight\n18.82 in\nLength\n13.50 in\nWidth\n8.27 in\nNet weight\n6.55 lb\nVolume\n1.22 ft3\nLayer per Pallet\n-\nTransport Units per Layer\n-\nPallet (PAL)\nEAN\n7322540847642\nPackage material\n-\nUnits\n75(75 TRP)\nGross weight\n545.64 lb\nHeight\n95 in\nLength\n43.12 in\nWidth\n41.62 in\nNet weight\n491.26 lb\nVolume\n98.69 ft3\nLayer per Pallet\n5\nTransport Units per Layer\n15\nResources\nReviews"
+}
